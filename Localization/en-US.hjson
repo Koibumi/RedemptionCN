@@ -2708,6 +2708,21 @@ Mods: {
 				DisplayName: Rallying Flag Cooldown
 				Description: You cannot place another flag
 			}
+
+			CorruptedSentryBaseBuff: {
+				DisplayName: Omega Sentry Stand
+				Description: A platform for sentries
+			}
+
+			HoneycombStaffBuff: {
+				DisplayName: Honeycomb Hive
+				Description: Tell your enemies to buzz off!
+			}
+
+			CosmosChainsDebuff: {
+				DisplayName: Cosmos Chains Tag
+				Description: ""
+			}
 		}
 
 		Biomes: {
@@ -4542,16 +4557,31 @@ Mods: {
 			SkySquiresGreaves: {
 				DisplayName: Sky Squire's Greaves
 				Tooltip: ""
+				Lore:
+					'''
+					'Greaves made of Kanite, worn by the Sky Squires of Ithon. The metal has a blue hue and a cold touch,
+					being used as a replacement for iron which is lacking in southern Ithon.'
+					'''
 			}
 
 			SkySquiresHelm: {
 				DisplayName: Sky Squire's Helm
 				Tooltip: ""
+				Lore:
+					'''
+					'A sallet helm made of Kanite, worn by the Sky Squires of Ithon. The Sky Squires are a unit of the south,
+					protecting the kingdoms of Yln, Klycub, and Norapass.'
+					'''
 			}
 
 			SkySquiresTabard: {
 				DisplayName: Sky Squire's Tabard
 				Tooltip: ""
+				Lore:
+					'''
+					'A tabard made of Kanite and cloth in a checkered pattern, worn by the Sky Squires of Ithon. The armour
+					allows better flexibility than most, useful for marching to the rescue swiftly.'
+					'''
 			}
 
 			SwordHeadband: {
@@ -6697,12 +6727,12 @@ Mods: {
 
 			OmegaBox2: {
 				DisplayName: Music Box (Omega Obliterator)
-				Tooltip: Universe - Hailfire
+				Tooltip: TYESKI - Hailfire
 			}
 
 			PZMusicBox: {
 				DisplayName: Music Box (Patient Zero)
-				Tooltip: Universe - Xenostate
+				Tooltip: TYESKI - Xenostate
 			}
 
 			SlayerShipBox: {
@@ -8122,9 +8152,10 @@ Mods: {
 				DisplayName: Self-Sufficient Lightning Rod
 				Tooltip:
 					'''
-					Hold left-click to charge up electricity, release to fire a shock of lightning at the cursor
-					Lightning arcs to more enemies and does more damage as it is charged
-					Overcharging causes it to do less damage but have a wider radius
+					Right-click to place a conductor rod at your position
+					The conductor has an aura that will passively zap enemies
+					Left-click to shoot electricity at the conductor, increasing its range
+					Overcharging the conductor causes an explosion and resets its range
 					'''
 			}
 
@@ -8205,7 +8236,6 @@ Mods: {
 					'''
 					Hold left-click to charge a Radiance Spin Slash
 					Right-click the moment you're about to be hit by a physical attack (contact damage or weapon) to perform a parry, granting immunity frames
-					Contact damage parries will not take effect if the enemy is stationary or moving twice as slow as you
 					After a successful parry, left-click to counter with an instant Radiance Spin Slash
 					Deals double damage against demonic enemies
 					'''
@@ -8286,7 +8316,7 @@ Mods: {
 
 			InfectiousGlaive: {
 				DisplayName: Infectious Glaive
-				Tooltip: Fires a spread of xenomite shards every two swings
+				Tooltip: Does a swinging combo ending in a deadly spin
 			}
 
 			Midnight: {
@@ -8765,7 +8795,7 @@ Mods: {
 				Tooltip:
 					'''
 					Left click to do a close ranged combo attack
-					Right-click to thrust forward, doing more damage at the tail-end of the thrust
+					Right-click to do a supersonic thrust, granting immunity frames
 					Hitting with the thrust allows chaining the right-click, while missing gives a 5 second cooldown
 					'''
 			}
@@ -9333,7 +9363,7 @@ Mods: {
 					'''
 			}
 
-			SilverwoodBow: {
+			DaerelsSilverwoodBow: {
 				DisplayName: Daerel's Silverwood Bow
 				Tooltip:
 					'''
@@ -9416,7 +9446,11 @@ Mods: {
 
 			AntlerStaff: {
 				DisplayName: Antler Staff
-				Tooltip: Summons a Forret to fight for you
+				Tooltip:
+					'''
+					Summons a Forret to fight for you
+					Doubles their speed upon whipping an enemy
+					'''
 			}
 
 			CorpseWalkerStaff: {
@@ -10532,7 +10566,11 @@ Mods: {
 
 			PureIronBow: {
 				DisplayName: Iron Realm Bow
-				Tooltip: Fired arrows leave lingering mist to chill enemies
+				Tooltip:
+					'''
+					Fired arrows leave lingering mist to chill enemies
+					Lights wooden arrows with frostburn
+					'''
 			}
 
 			ElderWoodToilet: {
@@ -11088,6 +11126,61 @@ Mods: {
 			InfectedEye: {
 				DisplayName: Infected Eye
 				Tooltip: ""
+			}
+
+			LostSoulBottle: {
+				DisplayName: Lost Soul in a Bottle
+				Tooltip: ""
+			}
+
+			EpidotraMusicBox: {
+				DisplayName: Music Box (Epidotra)
+				Tooltip: musicman - Epidotra
+			}
+
+			WeirdBloomPainting: {
+				DisplayName: Perfektionsstreben
+				Tooltip: "'M. John'"
+			}
+
+			AncientFlowerSeeds: {
+				DisplayName: Ancient Flower Seeds
+				Tooltip: ""
+			}
+
+			TallAncientGrassSeeds: {
+				DisplayName: Tall Ancient Grass Seeds
+				Tooltip: ""
+			}
+
+			HolyAllianceStatue: {
+				DisplayName: Holy Alliance Statue
+				Tooltip: ""
+			}
+
+			HolyAllianceStatue2: {
+				DisplayName: Holy Alliance Crucible Statue
+				Tooltip: ""
+			}
+
+			CorruptedSentryBase: {
+				DisplayName: Omega Sentry Stand
+				Tooltip:
+					'''
+					{$CommonItemTooltip.Sentry}
+					Summons a platform to place other sentries atop
+					50% increased damage to sentries placed on the platform
+					'''
+			}
+
+			HoneycombStaff: {
+				DisplayName: Honeycomb Staff
+				Tooltip:
+					'''
+					{$CommonItemTooltip.Sentry}
+					Summons a hive that produces friendly bees
+					Whip the hive to produce giant bees, but be careful to not make it angry!
+					'''
 			}
 		}
 
@@ -11828,6 +11921,12 @@ Mods: {
 			SunPalmFlare_Proj.DisplayName: Sun Palm Flare
 			Blisterface_GirusTalk.DisplayName: Ominous Voice
 			Blisterface_Drip_Proj.DisplayName: Sludge Droplet
+			ErhanMagnifyingGlass_HoldOut.DisplayName: "{$Mods.Redemption.Items.ErhanMagnifyingGlass.DisplayName}"
+			LightningRod_Conductor.DisplayName: Conductor Rod
+			LightningRod_Discharge.DisplayName: "{$Mods.Redemption.Items.LightningRod.DisplayName}"
+			CorruptedSentryBase_Proj.DisplayName: Corrupted Sentry Base_ Proj
+			HoneycombStaff_Proj.DisplayName: Honeycomb Hive
+			XenoSplat_Small.DisplayName: Xeno Splat
 		}
 
 		NPCs: {
@@ -12603,6 +12702,7 @@ Mods: {
 			ClayStatuetteTile.MapEntry: Clay Statuette
 			DesertStatuetteTile.MapEntry: Desert Statuette
 			ObsidianStatuetteTile.MapEntry: Obsidian Statuette
+			LostSoulBottleTile.MapEntry: Lost Soul in a Bottle
 		}
 
 		Keybinds: {

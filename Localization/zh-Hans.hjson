@@ -240,7 +240,7 @@ Mods: {
 		}
 
 		FlavorTextBestiary: {
-			Multiplier: 元素倍率
+			Multiplier: 元素抗性
 			Daerel: 一名来自埃庇多特大陆的旅行者，与泽弗斯是好友。最擅长箭术与隐身术。
 			Zephos: 一名来自埃庇多特大陆的旅行者，与戴雷尔是好友。最擅长剑术。
 			Fallen: 堕落者是一个有着强大灵魂的亡灵，强大到足以形成一具浅棕色的血肉之躯。与大多数对人类极具攻击性的亡灵相比，他是个少见的可以交易魂仪设施与修复远古武器碎片的存在。
@@ -397,6 +397,7 @@ Mods: {
 			}
 
 			Event: {
+				ChickBegin: 皇家鸡军冲了过来！
 				ChickRetreat: 鸡群撤退了！
 				SkeletonParty1: 骷髅们在策划黄昏时的派对……
 				SkeletonParty2: 骷髅们在开派对！
@@ -539,12 +540,12 @@ Mods: {
 					Bonus2: “在玩家周围释放有毒气体，造成沸腾酸液减益”
 				}
 
-				Xenium.Bonus:
+				Xenium:
 					'''
 					物品栏内存在能量罐时增加能量回复速度
-					双击“下”键激活[c/BCF160:肩炮模式]:
+					按{0}键激活[c/BCF160:肩炮模式]:
 					在肩炮模式下，无法使用任何武器，攻击时发射可以辅助瞄准的炮弹
-					炮弹会给所有命中的敌人施加易伤效果
+					炮弹会给所有命中的敌人施加易伤效果，造成{2}{1}伤害
 					'''
 				ElderWood:
 					'''
@@ -2576,7 +2577,7 @@ Mods: {
 
 			LizzyPetBuff: {
 				DisplayName: 利兹
-				Description: “w”
+				Description: “长角的绿色生物”
 			}
 
 			LegoPetBuff: {
@@ -2855,7 +2856,10 @@ Mods: {
 				DryadDialogue: "{0}告诉了我你们世界中的“腐化”。那究竟是什么？是在世界上播撒疯狂与仇恨的瘟疫，抑或是大自然造就的更加怪诞骇人之物？这有点类似我认知中的“腐化”概念，确切来说，是“同化”。我的同类也会被同化，同化成一具没有自由思想与个性的空壳，只对吉鲁斯唯命是从。"
 				NurseDialogue: 那个护士，{0}，对辐射以及如何治疗辐射一无所知。如果你不幸患上了ARS（急性放射病），她根本无力帮助你。我建议你从我这儿买个盖格辐射计，或者从什么地方捡一个，来检测可能导致ARS的辐射威胁。
 				ArmsDealerDialogue: "{0}的武器对我而言毫无用处。我已经拥有了众多破坏性枪支以及近战武器，我不会对生物动武，这违背了机器人第一定律。"
-				CyborgDialogue: 虽然其他住户都以白眼待我，{0}好像和我相处的不错。我不会责怪其他人，我的同类往往也会对生物非常厌恶；更重要的是像你这样的人，与我的创造者惊人的相似。
+				CyborgDialogue: 那个…东西，机器侠，让我深感不安。
+				PrincessDialogue: "{0}每次和我对话都会找我要棒棒糖。这让我想起了某个我曾关心过的人，嘿嘿。"
+				MechanicDialogue: "我和{0}都擅长摆弄机械。我们相处的不错。"
+				TruffleDialogue: "{0}的生理状况令我困惑。"
 				Morning: 早上
 				Afternoon: 下午
 				Evening: 晚上
@@ -8494,7 +8498,7 @@ Mods: {
 				DisplayName: 原型·原子步枪
 				Tooltip:
 					'''
-					(4[i:Redemption/EnergyCell]) 将普通子弹转化为等离子射击
+					(4[i:Redemption/EnergyCell]) 将子弹转化为等离子射击
 					需要玩家物品栏内存在能量罐
 					'''
 				Lore:
@@ -8722,6 +8726,8 @@ Mods: {
 					伸出机械臂以在掌心蓄能一颗能量球
 					能量球达到一定尺寸后能摧毁大部分弹幕
 					松开左键会减小能量球的尺寸，过载充能会引起爆炸并点燃玩家
+					长按右键为拳冲蓄力
+					拳冲时免疫碰撞伤害
 					“太阳的力量，就在我的手掌心”
 					'''
 				Lore:
@@ -8769,7 +8775,7 @@ Mods: {
 					'''
 					左键进行近身连击
 					右键向前冲刺，在冲刺结尾造成更高伤害
-					右键击中敌人立刻刷新冷却，未命中则进入20秒冷却
+					右键击中敌人立刻刷新冷却，未命中则进入5秒冷却
 					'''
 			}
 
@@ -11082,6 +11088,16 @@ Mods: {
 				DisplayName: 远古殿堂砖墙
 				Tooltip: ""
 			}
+
+			EnergizedGathicStone: {
+				DisplayName: 注能加苏石
+				Tooltip: ""
+			}
+
+			InfectedEye: {
+				DisplayName: 感染之眼
+				Tooltip: ""
+			}
 		}
 
 		Projectiles: {
@@ -11814,6 +11830,13 @@ Mods: {
 			TerraBombaDirt_Proj.DisplayName: "{$Mods.Redemption.Items.TerraBombaCorruption.DisplayName}"
 			TerraBombaSand_Proj.DisplayName: "{$Mods.Redemption.Items.TerraBombaCorruption.DisplayName}"
 			TerraBombaSnow_Proj.DisplayName: "{$Mods.Redemption.Items.TerraBombaCorruption.DisplayName}"
+			InfectedEye_Ball.DisplayName: "{$Mods.Redemption.Items.InfectedEye.DisplayName}"
+			InfectedEye_Ball2.DisplayName: "{$Mods.Redemption.Items.InfectedEye.DisplayName}"
+			SunInThePalm_Explosion.DisplayName: 爆炸
+			SunInThePalm_Proj2.DisplayName: "{$Mods.Redemption.Items.SunInThePalm.DisplayName}"
+			SunPalmFlare_Proj.DisplayName: 掌中日火
+			Blisterface_GirusTalk.DisplayName: 不详之音
+			Blisterface_Drip_Proj.DisplayName: 污泥液滴
 		}
 
 		NPCs: {
@@ -11919,6 +11942,7 @@ Mods: {
 
 			Nebuleus: {
 				DisplayName: 星宇天使，涅布琉斯
+				Transform: 涅布琉斯转换阶段！
 
 				BossChecklistIntegration: {
 					SpawnInfo: 在夜间使用[i:Redemption/NebSummon]，由天空中的星蟒掉落。
@@ -12628,6 +12652,7 @@ Mods: {
 			IsNotFinlandDay: 且当天现实日期不是芬兰独立日时
 			InMoonlight: 在月光下
 			RepairedByFallen: 由堕落者修复
+			ForgedByCalavia: 由卡拉维亚锻造
 			DownedEarlyGameBossAndMoR: 击败任何早期困难模式前Boss时
 			DownedEoCOrBoCOrKeeper: 击败任何中期困难模式前Boss时
 			DownedSkeletronOrSeed: 击败任何后期困难模式前Boss时
@@ -12788,7 +12813,7 @@ Mods: {
 
 		BossChecklistIntegration: {
 			AbandonedLaboratory: {
-				SpawnInfo: 找到深埋于地下的实验室，击败其中的两个迷你Boss。进入实验室的要求是已击败所有的机械Boss
+				SpawnInfo: 找到深埋于地下的实验室，击败其中的3个迷你Boss。进入实验室的要求是已击败所有的机械Boss
 				EntryName: 实验室
 			}
 
