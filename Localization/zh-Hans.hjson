@@ -2709,6 +2709,21 @@ Mods: {
 				DisplayName: 集结旗帜冷却
 				Description: 你不能放置另一面旗帜
 			}
+
+			CorruptedSentryBaseBuff: {
+				DisplayName: 欧米茄哨兵支架
+				Description: 一个承载哨兵的平台
+			}
+
+			HoneycombStaffBuff: {
+				DisplayName: Honeycomb Hive
+				Description: 告诉你的敌人快滚开！
+			}
+
+			CosmosChainsDebuff: {
+				DisplayName: 星宇锁链标签
+				Description: ""
+			}
 		}
 
 		Biomes: {
@@ -4550,16 +4565,31 @@ Mods: {
 			SkySquiresGreaves: {
 				DisplayName: 天空侍卫护胫
 				Tooltip: ""
+				Lore:
+					'''
+					'由靛钢制成的胫甲，为以桑的天空侍卫所佩戴。这种金属呈蓝色调，触感冰冷
+					在南部以桑地区被用作铁的替代品——那里铁资源匮乏。'
+					'''
 			}
 
 			SkySquiresHelm: {
 				DisplayName: 天空侍卫头盔
 				Tooltip: ""
+				Lore:
+					'''
+					'一顶由靛钢制成的萨利特盔，为以桑的天空侍卫所佩戴。天空侍卫是南方的一支部队，
+					负责保护伊林、克吕库与诺拉帕斯诸王国。'
+					'''
 			}
 
 			SkySquiresTabard: {
 				DisplayName: 天空侍卫制服
 				Tooltip: ""
+				Lore:
+					'''
+					'一件由靛钢和布料制成的方格纹战袍，为以桑的天空侍卫所穿戴。
+					这套护甲比大多数装备具有更好的灵活性，便于快速奔赴救援。'
+					'''
 			}
 
 			SwordHeadband: {
@@ -6711,12 +6741,12 @@ Mods: {
 
 			OmegaBox2: {
 				DisplayName: 音乐盒（欧米伽歼灭者）
-				Tooltip: Universe - Hailfire（火焰风暴）
+				Tooltip: TYESKI - Hailfire（火焰风暴）
 			}
 
 			PZMusicBox: {
 				DisplayName: 音乐盒（零号病患）
-				Tooltip: Universe - Xenostate（异辉态）
+				Tooltip: TYESKI - Xenostate（异辉态）
 			}
 
 			SlayerShipBox: {
@@ -8132,9 +8162,10 @@ Mods: {
 				DisplayName: 自给型避雷针
 				Tooltip:
 					'''
-					长按左键可充电，松开后向光标处发射一道闪电
-					电弧可以攻击多个敌人，在充能完毕后造成更多伤害
-					过载充能会导致电流伤害减小，但范围增大
+					右键点击可在你所在位置放置一根导体棒
+					导体带有能够电击敌人的光环
+					左键点击可向导体发射电流，增加其范围
+					导体过度充电会引发爆炸并重置其范围
 					'''
 			}
 
@@ -8295,7 +8326,7 @@ Mods: {
 
 			InfectiousGlaive: {
 				DisplayName: 疫染关刀
-				Tooltip: 每两次挥舞发射一排异辉碎片
+				Tooltip: 打出一套挥砍连招，以致命回旋结尾
 			}
 
 			Midnight: {
@@ -8774,7 +8805,7 @@ Mods: {
 				Tooltip:
 					'''
 					左键进行近身连击
-					右键向前冲刺，在冲刺结尾造成更高伤害
+					右键向前冲刺并获得无敌帧
 					右键击中敌人立刻刷新冷却，未命中则进入5秒冷却
 					'''
 			}
@@ -9342,7 +9373,7 @@ Mods: {
 					'''
 			}
 
-			SilverwoodBow: {
+			DaerelsSilverwoodBow: {
 				DisplayName: 戴雷尔的银木弓
 				Tooltip:
 					'''
@@ -9425,7 +9456,11 @@ Mods: {
 
 			AntlerStaff: {
 				DisplayName: 鹿角法杖
-				Tooltip: 召唤一只鹿角雪貂为你而战
+				Tooltip:
+					'''
+					召唤一只鹿角雪貂为你而战
+					使用鞭子击中敌人会使它们的速度翻倍
+					'''
 			}
 
 			CorpseWalkerStaff: {
@@ -10541,7 +10576,11 @@ Mods: {
 
 			PureIronBow: {
 				DisplayName: 钢铁联邦弓
-				Tooltip: 箭矢飞行途中会留下冰雾尾迹，对敌人施加净寒
+				Tooltip:
+					'''
+					箭矢飞行途中会留下冰雾尾迹，对敌人施加净寒
+					用霜火点燃木箭
+					'''
 			}
 
 			ElderWoodToilet: {
@@ -11097,6 +11136,61 @@ Mods: {
 			InfectedEye: {
 				DisplayName: 感染之眼
 				Tooltip: ""
+			}
+
+			LostSoulBottle: {
+				DisplayName: 瓶中迷失灵魂
+				Tooltip: ""
+			}
+
+			EpidotraMusicBox: {
+				DisplayName: 音乐盒(埃庇多特)
+				Tooltip: musicman - 埃庇多特
+			}
+
+			WeirdBloomPainting: {
+				DisplayName: 追求完美
+				Tooltip: "'M. John'"
+			}
+
+			AncientFlowerSeeds: {
+				DisplayName: 远古花种子
+				Tooltip: ""
+			}
+
+			TallAncientGrassSeeds: {
+				DisplayName: 高远古草种子
+				Tooltip: ""
+			}
+
+			HolyAllianceStatue: {
+				DisplayName: 神圣联盟雕像
+				Tooltip: ""
+			}
+
+			HolyAllianceStatue2: {
+				DisplayName: 神圣联盟花盆雕像
+				Tooltip: ""
+			}
+
+			CorruptedSentryBase: {
+				DisplayName: 欧米茄哨兵支架
+				Tooltip:
+					'''
+					{$CommonItemTooltip.Sentry}
+					召唤一个放置其他哨兵的平台
+					平台上的哨兵增加50%伤害
+					'''
+			}
+
+			HoneycombStaff: {
+				DisplayName: 蜂窝法杖
+				Tooltip:
+					'''
+					{$CommonItemTooltip.Sentry}
+					召唤一个释放友好蜜蜂的蜂窝
+					鞭打蜂窝会放出巨型蜜蜂，但小心不要惹怒他！
+					'''
 			}
 		}
 
@@ -11837,6 +11931,12 @@ Mods: {
 			SunPalmFlare_Proj.DisplayName: 掌中日火
 			Blisterface_GirusTalk.DisplayName: 不详之音
 			Blisterface_Drip_Proj.DisplayName: 污泥液滴
+			ErhanMagnifyingGlass_HoldOut.DisplayName: "{$Mods.Redemption.Items.ErhanMagnifyingGlass.DisplayName}"
+			LightningRod_Conductor.DisplayName: 导体棒
+			LightningRod_Discharge.DisplayName: "{$Mods.Redemption.Items.LightningRod.DisplayName}"
+			CorruptedSentryBase_Proj.DisplayName: 腐化哨兵底座
+			HoneycombStaff_Proj.DisplayName: 蜂巢
+			XenoSplat_Small.DisplayName: 异辉溅射
 		}
 
 		NPCs: {
@@ -12613,6 +12713,7 @@ Mods: {
 			ClayStatuetteTile.MapEntry: 粘土雕像
 			DesertStatuetteTile.MapEntry: 沙漠雕像
 			ObsidianStatuetteTile.MapEntry: 黑曜石雕像
+			LostSoulBottleTile.MapEntry: 瓶中迷失灵魂
 		}
 
 		Keybinds: {
