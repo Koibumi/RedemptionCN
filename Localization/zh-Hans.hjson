@@ -350,6 +350,7 @@ Mods: {
 			StarSerpent: 来自以桑高空中的稀有蛇类。它们好像对某人情有独钟，跟着她穿过了那个金色的大门。
 			KS3_Magnet: 这种无人机能把弹幕转化为能量，对敌方目标进行反击。
 			KS3_MissileDrone: 弑君者III在百万年的航行中制造的一架导弹无人机。
+			HollowfireSmith: 一位绅士般的浮焰恶魔，被委以保护废弃的炽焰堡垒的重任。因其哲学倾向被指控渎神，如今在魔窟已不再受欢迎。现在他只能靠打铁维持生计。
 		}
 
 		Bestiary.Android: Api机械战士是用一个遥远恒星系的一种高度耐用金属制造的实验品。这种金属被弑君者III称为“玫瑰钛”——在银河系中发现的最坚固的材料之一。然而弑君者III讨厌它的粉红色调，所以在用它制作了几个机器人之后，他顽固地拒绝使用它。
@@ -452,12 +453,12 @@ Mods: {
 				EarthBonus: 对地面上的敌人造成额外伤害并概率眩晕
 				FireBonus: 有概率对敌人施加更加强力的‘着火了’减益
 				HolyBonus: 增加对亡灵与恶魔敌人的伤害
-				IceBonus: 概率冻结史莱姆，降低敌人的速度
+				IceBonus: 概率冻结史莱姆和潮湿的敌人，降低敌人的速度
 				NatureBonus: 攻击带有非火系减益的敌人时，概率掉落能增加防御的自然恩惠
 				PoisonBonus: 增加对中毒的敌人的伤害
 				PsychicBonus: 无视敌人的格挡值
-				ShadowBonus: 杀死敌人概率掉落增加暗影伤害的暗影燃料
-				ThunderBonus: 敌人在水中时，使其触电并造成更多伤害
+				ShadowBonus: 杀死敌人概率掉落短暂增加暗影伤害的暗影燃料
+				ThunderBonus: 攻击在水中或潮湿的敌人时，使其触电并造成更多伤害
 				WaterBonus: 增加对恶魔的伤害，让机器人触电
 				WindBonus: 对空中的敌人造成更高的击退
 			}
@@ -1497,6 +1498,13 @@ Mods: {
 			}
 
 			LabDrone: 检测到入侵者……
+
+			HollowfireSmith: {
+				0: 嗯？[1] 敢踏足这样一个破败之地，得需要多大的勇气啊。
+				1: 如果你想找麻烦，[0.2]恐怕你在这里找不到，[0.4]至少从一个聪明的战士这里找不到。
+				2: 很久以前，[0.2]一群恶魔曾建造并守卫过这个地方。[1]他们很久以前就都离开了。[0.5]现在只剩下我了。
+				3: 继续前行，[0.1]旅行者。[0.5]我不会阻止你。
+			}
 		}
 
 		GenericTerms: {
@@ -1893,6 +1901,15 @@ Mods: {
 				2: 其他T-机器人？
 				3: 守卫者伏特？
 				4: MACE工程？
+			}
+
+			HollowfireSmith: {
+				A0: 你从哪来的？
+				A1: 你留下来了？
+				A2: 所以，你不是铁匠？
+				B0: 你是什么？
+				B1: 你是个恶魔？
+				B2: 你在这里做什么？
 			}
 		}
 
@@ -2724,6 +2741,11 @@ Mods: {
 				DisplayName: 星宇锁链标签
 				Description: ""
 			}
+
+			AkkaRoseSentryBuff: {
+				DisplayName: 红玫瑰
+				Description: 每朵玫瑰都有刺，而这朵刺尤其多！
+			}
 		}
 
 		Biomes: {
@@ -2853,6 +2875,7 @@ Mods: {
 				UnconsciousStatus2: "{0}被打晕{1}分钟(秒)了。"
 				Lad: 小伙子
 				Lass: 女孩
+				Lassy: 丫头
 			}
 
 			Angler: {
@@ -3555,6 +3578,19 @@ Mods: {
 			Toaster: {
 				2: 哦吼，你还好吗？因！为！我！是！烤！面！包！机！！！
 				1: 只是一个普通的烤面包机。
+			}
+
+			HollowfireSmith: {
+				Chat0: 你看起来很好奇啊，{0}。嗯，就像我说的，其他人都走光啦。把我撇下倒也好，反正我回去也不招人待见。咳呵呵呵——咳咳，就说我这恶魔语吧，也早就不比当年喽。
+				Chat7: 需要什么吗？我现在金属材料不多了，抱歉让你失望了。
+				Chat8: 怎么了？我脸上有东西吗？
+				Chat9: 我劝你赶紧动身吧。除非你想被暗影焰魔法轰成筛子。
+				A0: 魔窟，你们埃皮多特拉的人肯定也听说过吧？恶魔的故乡，他们发誓要向埃庇多特，那个该死的教会，复仇，对吗？啊，真是不敢想。这些日子里，我尽量不去想这些。
+				A1: 哈！你这么一说，倒显得像是有的选似的。实话跟你讲，要是我说了算，我一眨眼就回去了。可惜事实并非如此，所以纠结这个也没用！那个……怎么说呢，本来是个哲学家，结果成了铁匠。
+				A2: 嗨，我这不是正打着铁呢吗？要说我不是铁匠，那叫见识浅薄。可说到底吧，我弄这些个活儿，不过是想让自己有点用处，总好过闲着等死。现如今啊，就那一块烧红的铁疙瘩，差不多是唯一能让我动弹起来、脑子不发浑的东西了。想想也怪可悲的……
+				B0: 怎么，没见过浮焰恶魔？想来也是。我，呃，来自魔窟。我们恶魔跟这座岛上那些野兽模样的家伙可大不一样。你说会不会有个共同祖先什么的？呃，算了……浮焰恶魔，我就是这么个东西。
+				B1: "大概算是吧，嗯。呃，得再说一遍，我们可不是这岛上的恶魔那种德性。文明多了——呃，理论上说。咳咳。跟他们混熟了，其实也不是什么坏人。咳呵呵——咳咳。"
+				B2: 哈哈，我就知道你会接着问这个。如果你要问我是不是自愿来这儿的，那答案是否定的。我问了太多问题，惹了我们的祭司。大概的来龙去脉听够了？我也没打算当铁匠，可到头来还是干上了。
 			}
 		}
 
@@ -8903,8 +8939,7 @@ Mods: {
 				DisplayName: 星宇锁链
 				Tooltip:
 					'''
-					20点召唤标记伤害
-					10%召唤标记暴击率
+					20%的召唤标记暴击率
 					{$CommonItemTooltip.Whips}
 					击中敌人召唤友好的星宇之眼
 					'''
@@ -10630,7 +10665,7 @@ Mods: {
 				Tooltip:
 					'''
 					蜘蛛蜂拥者变为被动生物
-					免疫“被网住”
+					免疫“野性撕咬”
 					'''
 			}
 
@@ -11191,6 +11226,94 @@ Mods: {
 					召唤一个释放友好蜜蜂的蜂窝
 					鞭打蜂窝会放出巨型蜜蜂，但小心不要惹怒他！
 					'''
+			}
+
+			AkkaRoseSentry: {
+				DisplayName: 劳尼的玫瑰
+				Tooltip:
+					'''
+					{$CommonItemTooltip.Sentry}
+					召唤一朵发射荆棘的红玫瑰
+					'''
+			}
+
+			GaiaBoots: {
+				DisplayName: 盖亚之靴
+				Tooltip:
+					'''
+					可飞行、飞速奔跑，在蛛网中提供额外行动力
+					你走过的草地上会长出花朵
+					提高跳跃速度，并可自动跳跃
+					提高掉落抗性
+					免疫“被网住”
+					50%概率无视陷阱
+					增加10%{0}元素抗性
+					'''
+			}
+
+			SpiderBoots: {
+				DisplayName: 蜘蛛靴
+				Tooltip:
+					'''
+					在蛛网中提供额外行动力
+					免疫“被网住”
+					50%概率无视陷阱
+					'''
+			}
+
+			AshWoodBarrel: {
+				DisplayName: Ash Wood Barrel
+				Tooltip: ""
+			}
+
+			AshWoodBarrelWide: {
+				DisplayName: Wide Ash Wood Barrel
+				Tooltip: ""
+			}
+
+			AshWoodSign: {
+				DisplayName: Ash Wood Sign
+				Tooltip: ""
+			}
+
+			BlazingThrone: {
+				DisplayName: Blazing Throne
+				Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
+			}
+
+			BrokenHellstoneBallista: {
+				DisplayName: Broken Hellstone Ballista
+				Tooltip: ""
+			}
+
+			NozaSign: {
+				DisplayName: Heart-Signed Ash Wood Sign
+				Tooltip: ""
+			}
+
+			DarkShinkiteBrick: {
+				DisplayName: Dark Shinkite Brick
+				Tooltip: ""
+			}
+
+			BastionGate: {
+				DisplayName: Bastion Gate
+				Tooltip: ""
+			}
+
+			DemonForgeTent: {
+				DisplayName: Demon Forge Tent
+				Tooltip: ""
+			}
+
+			DemonShopTent: {
+				DisplayName: Demon Shop Tent
+				Tooltip: ""
+			}
+
+			DemonTailorTent: {
+				DisplayName: Demon Tailor Tent
+				Tooltip: ""
 			}
 		}
 
