@@ -24,105 +24,105 @@ Emotes: {
 }
 
 Currencies: {
-	// AntiqueDorulCurrency: antique doruls
+	AntiqueDorulCurrency: 古老金币
 	// RuneChipCurrency: rune chips
 }
 
 GenericTerms: {
 	Words: {
-		// Fighting: fighting
-		// Slaying: slaying
+		Fighting: 战斗
+		Slaying: 击杀
 		// Herb: Herb
 	}
 
 	Choice: {
-		// Yes: Yes
-		// No: No
-		// CallDraw: Call Draw
-		// Continue: Continue
-		// Spare: Spare
-		// Fight: Fight
-		// Refuse: Refuse
-		// Accept: Accept
-		// Decline: Decline
+		Yes: 是
+		No: 否
+		CallDraw: 平局
+		Continue: 继续
+		Spare: 放弃
+		Fight: 战斗
+		Refuse: 拒绝
+		Accept: 接受
+		Decline: 拒绝
 		// Sorry: Sorry
 	}
 }
 
 Biomes: {
 	WastelandPurityBiome: {
-		// DisplayName: Wasteland
-		// TownNPCDialogueName: the Wasteland
+		DisplayName: 废土
+		TownNPCDialogueName: 废土
 	}
 
 	WastelandSnowBiome: {
-		// DisplayName: Snow Wasteland
-		// TownNPCDialogueName: the snowy Wasteland
+		DisplayName: 雪原废土
+		TownNPCDialogueName: 雪原废土
 	}
 
 	WastelandDesertBiome: {
-		// DisplayName: Desert Wasteland
-		// TownNPCDialogueName: the Desert Wasteland
+		DisplayName: 沙漠废土
+		TownNPCDialogueName: 沙漠废土
 	}
 
 	WastelandCorruptionBiome: {
-		// DisplayName: Corrupt Wasteland
-		// TownNPCDialogueName: the Corrupt Wasteland
+		DisplayName: 腐化废土
+		TownNPCDialogueName: 腐化废土
 	}
 
 	WastelandCrimsonBiome: {
-		// DisplayName: Crimson Wasteland
-		// TownNPCDialogueName: the Crimson Wasteland
+		DisplayName: 猩红废土
+		TownNPCDialogueName: 猩红废土
 	}
 
 	LabBiome: {
-		// DisplayName: Abandoned Laboratory
-		// TownNPCDialogueName: the Abandoned Laboratory
+		DisplayName: 废弃实验室
+		TownNPCDialogueName: 废弃实验室
 	}
 
 	SlayerShipBiome: {
-		// DisplayName: Slayer's Crashed Cruiser
-		// TownNPCDialogueName: Slayer's Crashed Cruiser
+		DisplayName: 弑君者的坠毁飞船
+		TownNPCDialogueName: 弑君者的坠毁飞船
 	}
 
 	LidenBiome: {
-		// DisplayName: Liden
-		// TownNPCDialogueName: Liden
+		DisplayName: 利登
+		TownNPCDialogueName: 利登
 	}
 
 	LidenBiomeAlpha: {
-		// DisplayName: The Alpha
-		// TownNPCDialogueName: The Alpha
+		DisplayName: 阿尔法
+		TownNPCDialogueName: 阿尔法
 	}
 
 	LidenBiomeOmega: {
-		// DisplayName: The Omega
-		// TownNPCDialogueName: The Omega
+		DisplayName: 欧米伽
+		TownNPCDialogueName: 欧米伽
 	}
 
 	FowlMorningBiome: {
-		// DisplayName: Fowl Morning
-		// TownNPCDialogueName: the Fowl Morning
+		DisplayName: 鸡晓
+		TownNPCDialogueName: 鸡晓
 	}
 
 	BlazingBastionBiome: {
-		// DisplayName: Blazing Bastion
-		// TownNPCDialogueName: the Blazing Bastion
+		DisplayName: 炽热堡垒
+		TownNPCDialogueName: 炽热堡垒
 	}
 
 	SoullessBiome: {
-		// DisplayName: Soulless Caverns
-		// TownNPCDialogueName: the Soulless Caverns
+		DisplayName: 失魂洞窟
+		TownNPCDialogueName: 失魂洞窟
 	}
 
 	SpaceBiome: {
-		// DisplayName: Deep Space
-		// TownNPCDialogueName: Deep Space
+		DisplayName: 深空
+		TownNPCDialogueName: 深空
 	}
 
 	RuinedKingdomBiome: {
-		// DisplayName: Ruined Kingdom
-		// TownNPCDialogueName: the Ruined Kingdom
+		DisplayName: 失落王国
+		TownNPCDialogueName: 失落王国
 	}
 
 	TemplarCampBiome: {
@@ -142,44 +142,44 @@ Biomes: {
 }
 
 Prefixes: {
-	// CruxHealthTooltip: "{0:+0;-#}% health"
-	// CruxDefenseTooltip: "{0:+0;-#}% defense"
+	CruxHealthTooltip: "{0:+0;-#}%生命"
+	CruxDefenseTooltip: "{0:+0;-#}%防御"
 	// SpiritExtractTooltip: "{0:+0;-#}% spirit extraction scale"
-	// HealthyPrefix.DisplayName: Healthy
-	// DepressedPrefix.DisplayName: Depressed
-	// CrestfallenPrefix.DisplayName: Crestfallen
-	// DeterminedPrefix.DisplayName: Determined
-	// FrenziedPrefix.DisplayName: Frenzied
-	// GladPrefix.DisplayName: Glad
-	// GlumPrefix.DisplayName: Glum
-	// HardyPrefix.DisplayName: Hardy
-	// IrkedPrefix.DisplayName: Irked
-	// JovialPrefix.DisplayName: Jovial
-	// LoyalPrefix.DisplayName: Loyal
-	// StalwartPrefix.DisplayName: Stalwart
-	// UnyieldingPrefix.DisplayName: Unyielding
-	// VexedPrefix.DisplayName: Vexed
-	// BlasphemousPrefix.DisplayName: Blasphemous
-	// CovertPrefix.DisplayName: Covert
-	// ForbiddenPrefix.DisplayName: Forbidden
-	// OccultPrefix.DisplayName: Occult
-	// RustedPrefix.DisplayName: Rusted
-	// SpectralPrefix.DisplayName: Spectral
-	// SpellbindingPrefix.DisplayName: Spellbinding
-	// StainedPrefix.DisplayName: Stained
-	// VerbotenPrefix.DisplayName: Verboten
-	// BloodthirstyPrefix.DisplayName: Bloodthirsty
-	// ChillingPrefix.DisplayName: Chilling
-	// ClandestinePrefix.DisplayName: Clandestine
-	// EtherealPrefix.DisplayName: Ethereal
-	// ForgottenPrefix.DisplayName: Forgotten
-	// HauntingPrefix.DisplayName: Haunting
-	// ProfanePrefix.DisplayName: Profane
-	// ReverentPrefix.DisplayName: Reverent
-	// RunicPrefix.DisplayName: Runic
-	// SacrilegiousPrefix.DisplayName: Sacrilegious
-	// SinisterPrefix.DisplayName: Sinister
-	// UncannyPrefix.DisplayName: Uncanny
+	HealthyPrefix.DisplayName: 健壮
+	DepressedPrefix.DisplayName: 抑郁
+	CrestfallenPrefix.DisplayName: 沮丧
+	DeterminedPrefix.DisplayName: 坚毅
+	FrenziedPrefix.DisplayName: 狂乱
+	GladPrefix.DisplayName: 愉悦
+	GlumPrefix.DisplayName: 阴沉
+	HardyPrefix.DisplayName: 坚忍
+	IrkedPrefix.DisplayName: 恼火
+	JovialPrefix.DisplayName: 快活
+	LoyalPrefix.DisplayName: 忠诚
+	StalwartPrefix.DisplayName: 坚定
+	UnyieldingPrefix.DisplayName: 不屈
+	VexedPrefix.DisplayName: 烦恼
+	BlasphemousPrefix.DisplayName: 渎神
+	CovertPrefix.DisplayName: 隐蔽
+	ForbiddenPrefix.DisplayName: 忌讳
+	OccultPrefix.DisplayName: 玄妙
+	RustedPrefix.DisplayName: 锈蚀
+	SpectralPrefix.DisplayName: 鬼魅
+	SpellbindingPrefix.DisplayName: 着魔
+	StainedPrefix.DisplayName: 玷污
+	VerbotenPrefix.DisplayName: 违禁
+	BloodthirstyPrefix.DisplayName: 嗜血
+	ChillingPrefix.DisplayName: 恐怖
+	ClandestinePrefix.DisplayName: 秘密
+	EtherealPrefix.DisplayName: 空灵
+	ForgottenPrefix.DisplayName: 遗忘
+	HauntingPrefix.DisplayName: 作祟
+	ProfanePrefix.DisplayName: 亵圣
+	ReverentPrefix.DisplayName: 虔敬
+	RunicPrefix.DisplayName: 符文
+	SacrilegiousPrefix.DisplayName: 亵渎
+	SinisterPrefix.DisplayName: 阴险
+	UncannyPrefix.DisplayName: 异常
 }
 
 Subworlds: {
@@ -189,7 +189,7 @@ Subworlds: {
 		// LoadingName2: Ryoga - 2nd Chaos Plane
 	}
 
-	// SpaceSub.DisplayName: Deep Space
+	SpaceSub.DisplayName: 深空
 	// CSub.DisplayName: Purgatory
 	// Memory: Entering a memory...
 
@@ -214,67 +214,67 @@ Subworlds: {
 }
 
 DamageClasses: {
-	// RitualistClass.DisplayName: ritual damage
-	// RitualistDaggerClass.DisplayName: ritual damage
+	RitualistClass.DisplayName: 仪式伤害
+	RitualistDaggerClass.DisplayName: 仪式伤害
 	// HikaritePickaxeClass.DisplayName: melee damage
 }
 
 Keybinds: {
-	// SpecialAbilityKey.DisplayName: Special Ability Key
-	// SpiritWalkerKey.DisplayName: Spirit Walker Key
+	SpecialAbilityKey.DisplayName: 特殊能力按键
+	SpiritWalkerKey.DisplayName: 灵魂行者按键
 	// SkipDialogueKey.DisplayName: "[DEBUG] Skip Dialogue Key"
 	// DashAbilityKey.DisplayName: Dash Ability Key
 }
 
 Conditions: {
-	// DownedThorn: After Thorn is defeated
-	// DownedErhan: After Erhan is defeated
-	// DownedADD: After Ancient Diety Duo is defeated
-	// DownedBehemoth: After Irradiated Behemoth is defeated
-	// DownedBlisterface: After Blisterface is defeated
-	// DownedEaglecrestGolem: After Eaglecrest Golem is defeated
-	// DownedFowlEmperor: After Fowl Emperor is defeated
-	// DownedFowlMorning: After Fowl Morning is defeated
-	// DownedJanitor: After Janitor is defeated
-	// DownedKeeper: After the Keeper is defeated
-	// DownedMACE: After MACE Project is defeated
-	// DownedNebuleus: After Nebuleus is defeated
-	// DownedOmega1: After Omega Cleaver is defeated
-	// DownedOmega2: After Omega Gigapora is defeated
-	// DownedOmega3: After Omega Obliterator is defeated
-	// DownedPZ: After Patient Zero is defeated
-	// DownedSeed: After Seed of Infection is defeated
-	// DownedSkullDigger: After Skull Digger is defeated
-	// DownedVolt: After Protector Volt is defeated
-	// DownedSlayer: After King Slayer is defeated
+	DownedThorn: 击败荆棘掉落
+	DownedErhan: 击败埃尔罕掉落
+	DownedADD: 击败远古双神掉落
+	DownedBehemoth: 击败辐射巨兽掉落
+	DownedBlisterface: 击败脓疱疮脸掉落
+	DownedEaglecrestGolem: 击败鹰冠魔像掉落
+	DownedFowlEmperor: 击败鸡皇掉落
+	DownedFowlMorning: 完成鸡晨事件掉落
+	DownedJanitor: 击败清洁工掉落
+	DownedKeeper: 击败守夜人掉落
+	DownedMACE: 击败MACE工程掉落
+	DownedNebuleus: 击败涅布琉斯掉落
+	DownedOmega1: 击败欧米伽斩切刃掉落
+	DownedOmega2: 击败欧米伽千兆钻机掉落
+	DownedOmega3: 击败欧米伽歼灭者掉落
+	DownedPZ: 击败零号病患掉落
+	DownedSeed: 击败感染之种掉落
+	DownedSkullDigger: 击败掘颅者掉落
+	DownedVolt: 击败守卫者伏特掉落
+	DownedSlayer: 击败弑君者掉落
 	// DownedBuck: If Impaler Buck is slain
-	// BroughtCat: While owning a cat
-	// IsTBotHead: While wearing a T-Bot head
-	// IsJanitor: While wearing the Janitor outfit
-	// KeycardGiven: After receiving a Keycard
-	// NukeDropped: After creating a Wasteland
-	// NukeDroppedOrDownedMechBossAll: After creating a Wasteland or Lab is available
-	// IsFinlandDay: While it's Finland Independance Day
-	// IsNotFinlandDay: While it isn't Finland Independance Day
-	// InMoonlight: While in moonlight
-	// RepairedByFallen: Repaired by the Fallen
+	BroughtCat: 当有一只猫的时候
+	IsTBotHead: 戴着T机器人的头
+	IsJanitor: 穿着清洁工的衣服
+	KeycardGiven: 收到钥匙卡后
+	NukeDropped: 在创造了一片废土后
+	NukeDroppedOrDownedMechBossAll: 在创造了一片废土，或在可进入实验室后
+	IsFinlandDay: 且当天现实日期是芬兰独立日时
+	IsNotFinlandDay: 且当天现实日期不是芬兰独立日时
+	InMoonlight: 在月光下
+	RepairedByFallen: 由堕落者修复
 	// RepairedByHollowfire: Repaired by Anr'thre
 	// RepairedByBuck: Repaired by Buck
 	// ForgedByHollowfire: Forged by Anr'thre
 	// ForgedByTemplar: Forged by Erthel
-	// ForgedByCalavia: Forged by Calavia
-	// DownedEarlyGameBossAndMoR: After any early-game boss is defeated
-	// DownedEoCOrBoCOrKeeper: After any mid-pre-hardmode boss is defeated
-	// DownedSkeletronOrSeed: After any late-pre-hardmode boss is defeated
-	// HasSpiritWalker: After Spirit Walker is unlocked
-	// DeadRingerGiven: After finding the Dead Ringer
-	// InSoullessCaverns: While in the Soulless Caverns
-	// ForestNymphTrust: While having a Forest Nymph's trust
-	// OldTophat: While the hanging skeleton is gone
+	ForgedByCalavia: 由卡拉维亚锻造
+	DownedEarlyGameBossAndMoR: 击败任何早期困难模式前Boss时
+	DownedEoCOrBoCOrKeeper: 击败任何中期困难模式前Boss时
+	DownedSkeletronOrSeed: 击败任何后期困难模式前Boss时
+	HasSpiritWalker: 获得灵魂行者能力后
+	DeadRingerGiven: 在找到死亡之铃后
+	InSoullessCaverns: 处于失魂洞窟时
+	ForestNymphTrust: 获得森林仙女的信任时
+	OldTophat: 悬挂骷髅消失之后
 	// CosmicLocketCutscene: After seeing someone come from the Golden Gateway
-	// ElementBookObtained: After being given the book by the Wayfarer
+	ElementBookObtained: 在徒步旅行者给予手册后
 	// ElementBookQuest: After showing the filled Book of Bonuses to the Wayfarer
-	// InSavanna: While in the Savanna
+	InSavanna: 在稀树平原时
 	// NotInSavanna: While not in the Savanna
 	// MetJoe: After meeting Spirit Joe
 	// InDeepSpace: While in Deep Space
@@ -303,18 +303,18 @@ Conditions: {
 
 BossChecklistIntegration: {
 	AbandonedLaboratory: {
-		// SpawnInfo: Find the Abandoned Lab far below the surface, defeat the first 3 minibosses within. Requires all mech bosses to be defeated.
-		// EntryName: Abandoned Laboratory
+		SpawnInfo: 找到深埋于地下的实验室，击败其中的3个迷你Boss。进入实验室的要求是已击败所有的机械Boss
+		EntryName: 实验室
 	}
 
 	AbandonedLaboratory2: {
-		// SpawnInfo: Use a [i:Redemption/Keycard] to access further sections of the laboratory, given by a drone after Moonlord is defeated. Beware what awaits beyond.
-		// EntryName: Abandoned Laboratory Revisit
+		SpawnInfo: 使用 [i:Redemption/Keycard]进入实验室的其他区域，它在月亮领主后由礼物无人机给予。小心在前方等候着的威胁。
+		EntryName: 实验室（再次拜访）
 	}
 
 	FowlMorning: {
-		// SpawnInfo: Use a [i:Redemption/FowlWarHorn] before midday.
-		// EntryName: Fowl Morning
+		SpawnInfo: 在正午之前用 [i:Redemption/FowlWarHorn]召唤
+		EntryName: 鸡晓
 	}
 
 	HikariteAmbush: {
@@ -336,27 +336,27 @@ Origins: {
 	}
 
 	SkySquire: {
-		// DisplayName: Sky Squire
-		// Flavor: A soldier of Southern Ithon who stumbled into a golden gateway. They would come to learn there was no way back.
-		// Description: Starts with full sky squire vanity and a cloud in a bottle atop a floating island with a golden gateway.
+		DisplayName: 天空侍卫
+		Flavor: 南以桑的一名士兵，莽撞地闯入金色大门之中。他们会发现进来就没有回头路了。
+		Description: 开局拥有天空侍卫时装与云朵瓶，出生点位于金色大门
 	}
 
 	SpiritWalker: {
-		// DisplayName: Spirit Walker
-		// Flavor: Peek into the realm of fulfilment, and you are bound to find friends.
+		DisplayName: 灵魂行者
+		Flavor: 窥探现实的领域，你一定能找到新朋友的。
 		// Description: Starts with 80 max health, an invisibility cloak, a crux card, crux card pack, 50 lost souls, 25 bone torches, and the spirit walker ability at an underground portal.
 	}
 
 	Madman: {
-		// DisplayName: Madman
-		// Flavor: You awake from your tomb, in a world unknown.
-		// Description: Starts with 60 max health, a sunset helm, a deprived lantern, a zweihander, grave steel tools, and 20 antique doruls within a gathic tomb.
+		DisplayName: 癫愉狂人
+		Flavor: 你从墓地醒来，在一个陌生的世界。
+		Description: 开局拥有60最大生命值，1个余晖之胄，1个被弃者之灯，1个双手大剑，一套殒钢装备，20个远古金币，出生点位于加苏古墓。
 	}
 
 	FacilityGuard: {
-		// DisplayName: Facility Guard
-		// Flavor: '''"Oh great! Where did that creature send me THIS time?"'''
-		// Description: Starts with 120 max health, no mana, no tools, full facility guard vanity, 3 hastily-assembled pistols, a GPS, an outbreak locator, 3 silver bullets, and 99 chains.
+		DisplayName: 设施警卫
+		Flavor: "\"太好了！这次那个东西把我送哪去了？\""
+		Description: 开局拥有120最大生命值，无魔力值，没有工具，1套设施警卫时装，3把仓促组装的手枪，1个全球定位系统，1个IO定位器，3个银子弹，99个锁链。
 	}
 }
 

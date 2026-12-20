@@ -1,151 +1,151 @@
-// Viewer: Hold [Shift] to view lore
-// Viewer2: Hold [Shift] to view contents
-// SunkenCaptainViewer: On the backside there's a note, hold [Shift] to read
-// Unbreakable: "[c/ff0000:Unbreakable]"
-// Unbreakable5000: "[c/ff0000:Unbreakable (5000% Pickaxe Power)]"
+Viewer: 按住 [Shift]查看传说
+Viewer2: 按住[Shift]查看内容
+SunkenCaptainViewer: 背面有一张纸条，按住[Shift]阅读
+Unbreakable: "[c/ff0000:不可破坏]"
+Unbreakable5000: "[c/ff0000:不可破坏 (5000% 镐力)]"
 // SpiritLevelBonus: "[c/bdffe4:Spirit Level {0}:] "
 // SpiritLevelViewer: Hold [Shift] to view all Spirit Level effects
 
 CommonGuard: {
-	/* CommonGuardGreaves:
+	CommonGuardGreaves:
 		'''
-		'Plate mail greaves of Anglon's Common Guard, scavenged by skeletons.
-		On a day unforgotten, a stray demon appeared through an unguarded portal. Lives were lost and homes were set ablaze.
-		A lesson marked by the heat of hellfire, and one that delivered a new unit to protect the Anglonic people.'
-		''' */
-	/* CommonGuardHelm1:
+		“安格隆共同卫队的护胫，由骷髅搜刮而来。
+		那是令人刻骨铭心的一天，一只迷路的恶魔穿过了无人看守的传送门。无数人因此丧生，无数房屋被付之一炬。
+		这惨痛的教训以地狱烈焰的高温铭刻在人们心中，一支保护安格隆人民的全新卫队也应运而生。”
 		'''
-		'A visored helm of Anglon's Common Guard, scavenged by skeletons.
-		Villagefolk anticipate the day that their little abode are bestowed a Common Guard's protection.
-		Yet not a day they see it; for despite the unit's humble title, it misleads.
-		The Common Guard are only ever stationed at important landmarks and great cities.
-		No heed is given to the common.'
-		''' */
-	/* CommonGuardHelm2:
+	CommonGuardHelm1:
 		'''
-		'A bucket helm of Anglon's Common Guard, scavenged by skeletons.
-		Despite being stronger than the average knight, the Common Guard do not toil in wars.'
-		''' */
-	/* CommonGuardPlateMail:
+		“安格隆共同卫队的面罩头盔，由骷髅搜刮而来。
+		村民们都期待他们的小村庄有一天能得到共同卫队的保护。
+		不过他们永远也看不到这一天；他们被‘共同卫队’这个卑微的头衔误导了。
+		共同卫队只会驻守在战略要地和大城市。
+		真正的普通人是得不到这顶头盔的”
 		'''
-		'Plate mail of Anglon's Common Guard, scavenged by skeletons.
-		Once shining steel, the metal has since dulled with time and coated with ever-present dust.
-		The red cloth, however, remains unbleached. Anglonic fabrics and dyes are seldom of poor quality.'
-		''' */
+	CommonGuardHelm2:
+		'''
+		“安格隆共同卫队的桶形头盔，由骷髅搜刮而来。
+		尽管共同卫队比一般的骑士更加强大，但他们不会卷入战争。”
+		'''
+	CommonGuardPlateMail:
+		'''
+		“安格隆共同卫队的护甲，由骷髅搜刮而来。
+		原本闪亮的铁甲，随着时间的推移，变得暗淡，并覆盖了一层又一层的灰尘。
+		但这块鲜红的布匹仍没有褪色。安格隆的纺织品与染料大都质量极佳。”
+		'''
 }
 
 PureIron: {
-	/* AntiquePureIronHelmet:
+	AntiquePureIronHelmet:
 		'''
-		'An outdated design of the Iron Realm's warrior's helmet.
-		Discovered in the Catacombs of Gathuram by Happins, a fallen.
-		This design has fur to keep the neck and shoulders warm in the harsh environment.'
-		''' */
-	/* PureIronHelmet:
+		“钢铁联邦战士头盔的过时设计。
+		堕落者哈皮斯在加苏拉姆的地下墓穴中发现了它。
+		这种带有皮毛的设计可以在恶劣环境中保持颈部和肩部的温暖。”
 		'''
-		'A visored helmet used by the Warriors of the Iron Realm.
-		The metal emits a constant chill mist and is cold to the touch,
-		however the Iron Realm's warriors have been trained to resist such harsh temperatures.
-
-		The Warriors of the Iron Realm are Gathuram's main military force,
-		with units spanning all across the domain.'
-		''' */
-	/* PureIronChestplate:
+	PureIronHelmet:
 		'''
-		'A chestplate made of metal and leather used by the Warriors of the Iron Realm.
-		The metal emits a constant chill mist and is cold to the touch,
-		however the Iron Realm's warriors have been trained to resist such harsh temperatures.
-
-		The Warriors of the Iron Realm are Gathuram's main military force,
-		with units spanning all across the domain.'
-		''' */
-	/* PureIronGreaves:
+		“钢铁联邦战士使用的面罩头盔
+		这种金属会不断发出冷雾，摸起来很冷，
+		但钢铁联邦战士接受过训练，能承受如此恶劣的低温。
+		
+		钢铁联邦战士是加苏拉姆同盟国的主要军事力量，
+		人员遍布地区各处。”
 		'''
-		'Greaves made of metal and leather used by the Warriors of the Iron Realm.
-		The metal emits a constant chill mist and is cold to the touch,
-		however the Iron Realm's warriors have been trained to resist such harsh temperatures.
-
-		The Warriors of the Iron Realm are Gathuram's main military force,
-		with units spanning all across the domain.'
-		''' */
+	PureIronChestplate:
+		'''
+		“钢铁联邦战士使用的由一种金属与皮革制成的胸甲。
+		这种金属会不断发出冷雾，摸起来很冷，
+		但钢铁联邦战士接受过训练，能承受如此恶劣的低温。
+		
+		钢铁联邦战士是加苏拉姆同盟国的主要军事力量，
+		人员遍布地区各处。”
+		'''
+	PureIronGreaves:
+		'''
+		“钢铁联邦战士使用的由一种金属与皮革制成的护膝。
+		这种金属会不断发出冷雾，摸起来很冷，
+		但钢铁联邦战士接受过训练，能承受如此恶劣的低温。
+		
+		钢铁联邦战士是加苏拉姆同盟国的主要军事力量，
+		人员遍布地区各处。”
+		'''
 }
 
 DragonLead: {
-	/* DragonLeadSkull:
+	DragonLeadSkull:
 		'''
-		'A horned helmet forged from melted dragon bone and metal, made to look like a dragon's skull. It is said
-		to be used by the ancient warlords of Dragonrest.
-		The warlords were famous dragon slayers who used the bones of their victims for weaponry and armour,
-		nearly bringing the dragons to extinction. That was until every single one was wiped out by Goliathon, the Dragon God.'
-		''' */
-	/* DragonLeadRibplate:
+		“一顶有角的头盔，由融化的龙骨和金属锻造而成，看起来像龙的头骨。
+		据说为龙栖之地的远古军阀所使用。
+		这些军阀都是著名的屠龙者，他们用受害者的骨头制作武器和盔甲，
+		他们差点将这些龙灭绝，直到每一个屠龙者都被龙神-戈黎亚消灭才结束。”
 		'''
-		'Armour forged from melted dragon bone and metal, made to look like a ribcage. It is said to be used by
-		the ancient warlords of Dragonrest.
-		The warlords were famous dragon slayers who used the bones of their victims for weaponry and armour,
-		nearly bringing the dragons to extinction. That was until every single one was wiped out by Goliathon, the Dragon God.'
-		''' */
-	/* DragonLeadGreaves:
+	DragonLeadRibplate:
 		'''
-		'Leg armour forged from melted dragon bone and metal, said to be used by the ancient warlords of Dragonrest.
-		The warlords were famous dragon slayers who used the bones of their victims for weaponry and armour,
-		nearly bringing the dragons to extinction. That was until every single one was wiped out by Goliathon, the Dragon God.'
-		''' */
+		“由融化的龙骨和金属锻造而成的护甲，看起来像胸腔。
+		据说为龙栖之地的远古军阀所使用。
+		这些军阀都是著名的屠龙者，他们用受害者的骨头制作武器和盔甲，
+		他们差点将这些龙灭绝，直到每一个屠龙者都被龙神-戈黎亚消灭才结束。”
+		'''
+	DragonLeadGreaves:
+		'''
+		“由融化的龙骨和金属锻造而成的护胫。
+		据说为龙栖之地的远古军阀所使用。
+		这些军阀都是著名的屠龙者，他们用受害者的骨头制作武器和盔甲，他们差点将这些龙灭绝，直到每一个屠龙者都被龙神-戈黎亚消灭才结束。”
+		'''
 }
 
 KS3Datalog: {
-	// DatalogViewer: Hold [Shift] to view datalog
-	/* Datalog1:
+	DatalogViewer: 按住[Shift]查看数据日志
+	Datalog1:
 		'''
-		'I have successfully reached the outer thermosphere and escaped my world's Reset.
-		I understand the challenge before me, a normal human's lifespan sounds miniscule
-		compared to the time I must travel through space, but it is my goal to withstand this infinite voyage.
-		I just hope it'll all be worth it when I return to the new world. I've decided to write these
-		logs every day until I return, and preserve my encounters for when I get back.
-		But that's a million years from now. I just hope I won't regret it.'
-		''' */
-	/* Datalog2:
+		“我成功地抵达了大气层之外，逃过了我所属世界将至的重启。
+		我明白我将面临的挑战，和我将在宇宙中度过的时间相比，
+		一个普通人的一生是多么地短暂，但我必须要挺过这无限的旅途。
+		我只希望将来到达新世界时，能真心认为这一切都是值得的。我已经决定了每天记下日志
+		这样一来在我回去之后，我的经历能保存下来。
+		但那是一百万年之后的事了。我只希望我不会后悔。”
 		'''
-		'If I ever forget why I'm doing this, I will write it down here.
-		When a Great Era ends, all life dies and the world resets. I am from a previous era
-		and successfully escaped into space, as the reset won't affect me outside of the world.
-		A reset apparently takes a million years, so I must travel through space during that time period,
-		and with luck, I should come back here a million years from now, and see the new world in all it's beauty.
-		As far as I know, I am the sole survivor, and the first living thing to ever escape.
-		I transferred my human mind into a robotic body as no living thing can break through the planet's barrier,
-		and I won't need to worry about thirst, hunger, or sleep.'
-		''' */
-	/* Datalog3:
+	Datalog2:
 		'''
-		'Strange.
-		I'm starting to get symptoms of thirst and tiredness...
-		This shouldn't be happening. Without a soul, stomach, or eyes, these basic human needs are expendable.
-		If, for whatever reason these needs still affect me, this could make this voyage a nightmare.
-		The placebo method of satisfying these requirements are unable to be practiced without modifications to my vessel,
-		and many other ideas to resolve this disaster require more than what this tiny escape-craft provides.
-		So, I have no way of stopping these symptoms as of yet. I'm still 2 years from reaching the nearest planet - Nabu III.
-		Actually, I should come up with a new name for my robotic body... Something other than Survival Robot Mk. 78.'
-		''' */
-	/* Datalog4:
+		“如果我忘记了为什么这么做，我会把它写在这里。
+		当一个伟大的时代结束时，所有生命都将死去，世界也会重置。
+		而已然逃出世界的我，能够避免受到波及。
+		一次重置要耗费一百万年，这段时间内我必须在宇宙内漫游，
+		如果运气足够好的话，一百万年后我将归来，欣赏新世界的大美光景。
+		据我所知，我是这次重置中的唯一幸存者，也是有史以来唯一逃过重置的活物。
+		我将自己的意志转移到了机械的身躯中，因为活物绝无可能突破行星的障壁，
+		我也不必担心饥渴困倦这些人类才会有的困扰。”
 		'''
-		'My worst fear is coming true.
-		I have a strong feeling of frailty and thirst, and my hunger has begun to take hold.
-		It's only been 6 days. Roughly 359,000,000 days to go...
-		I've tried all I can with the limited resources, but these painful feelings can't go away.
-		The human mind is more complicated than I imagined, and being combined with all this technical junk
-		only makes it harder for me to look into it! If only I had more time back then,
-		I could've looked through this body's code and easily discovered the error!
-		Letting this phantom pain consume me is all I can do until I reach the next planet.'
-		''' */
-	/* Datalog5:
+	Datalog3:
 		'''
-		'About a year to go until I reach Nabu III.
-		I am STILL dealing with these damn feelings of hunger and tiredness,
-		and have only been getting worse from here. Humans can last 11 days without sleep,
-		the only thing holding the pain back beyond that point was death.
-		I can't even bloody die from fatigue, I can't starve to death either,
-		What am I to do? ... I shouldn't give up yet, I WILL reach the planet and I WILL fix this.'
-		''' */
+		“奇怪。
+		我感到了口渴和疲倦。
+		这些本不该发生，在一具没有灵魂、胃与双眼的机器躯壳中，我不应该会有这些人类的需求感！
+		不知道什么原因，这些感受仍然折磨着我，这会让我的旅途变成一场噩梦。
+		只要我还不能改进我的飞船，我就无法实践那些令人满意的好方法，
+		解决这场灾难的许多想法，所需要的许多东西都不是这艘小型逃生飞船所能提供的。
+		种种原因胁迫之下，我对这些症状暂时束手无策。最近的行星是娜布Ⅲ，我还需要两年时间才能到达那
+		说实话，我应该给我的机器身体取个新名字……一个不叫“生存机器人Mk. 78”的名字。”
+		'''
+	Datalog4:
+		'''
+		“我最害怕的事情就快成真了。
+		我现在有强烈的虚弱感和干渴感，饥饿感也在开始占据我的身体。
+		这才过了6天！而我大概还要再度过3.59亿个日夜……
+		我已经把所有可利用的资源都利用上了，这些痛苦的感受还是无法消除。
+		人类的思维远比我想象的复杂，现在它和这堆科技垃圾混合起来，
+		只让我更难查到错误！要是当时我有更多的时间去
+		浏览这个身体的代码，那发现错误简直轻而易举！
+		在到达下一个星球之前，我仅存的办法就是忍了。”
+		'''
+	Datalog5:
+		'''
+		“距离抵达娜布III还要大约一年时间。
+		我还在被那些该死的感觉所纠缠，
+		而且它们还愈演愈烈。人类最多只能忍受连续11天不睡眠的痛苦，
+		因为死亡会阻止人类感受到更大的痛苦。
+		但我完全不会因为疲劳或者饥饿死去，
+		我该怎么办？……我不应该放弃，我会抵达那个星球，我将解决这个问题！”
+		'''
 	/* Datalog6:
 		'''
 		'Finally!
@@ -157,16 +157,16 @@ KS3Datalog: {
 		The atmosphere is 78.4% sulphur dioxide, and the average temperature is -10*C.
 		Basically, an uninhabitable frozen planet... Great.'
 		''' */
-	/* Datalog7:
+	Datalog7:
 		'''
-		'Alright. I have constructed a temporary base on Nabu III.
-		The amount of iron and sulfur here has come in handy.
-		I mean, if I was a human I'd be dead with the lack of proper air.
-		My blueprint for a country-sized spaceship is also finished. Now begins the long construction.
-		The design will be a crescent moon shape, not sure why...
-		Probably because I used to look up at the moon of my world a lot
-		when I was human. I wish I still was.'
-		''' */
+		“好了。我在娜布III上搭建了一个临时的基地。
+		这里巨量的铁和硫派上了大用场。
+		我想，如果我还是个人类，这里稀薄的空气无法让我生存。
+		我设计了一艘拥有国家大小的超级太空舰，已经完成了蓝图绘制工作，漫长的施工期现在开始。
+		飞船的设计会是新月形状的，如果你问我为什么……
+		大概是因为我在故乡时经常望月吧。
+		当时我还是个人类，多么希望我现在也还是。”
+		'''
 	/* Datalog8:
 		'''
 		'This pain makes my body feel like it's on the brink of collapsing with every step I take,
@@ -175,14 +175,14 @@ KS3Datalog: {
 		I'm getting real sick of snow, the old world was nothing but snow as well, I just want some greenery for once.
 		Unfortunately my next planet is even further from the Suns, so I'm not really hopeful...'
 		''' */
-	/* Datalog9:
+	Datalog9:
 		'''
-		'Today marks 500 years away from home.
-		It took 5.5 years but I'm at the next planet - Alkonost. I expected to get there faster,
-		but I REALLY underestimated the amount of fuel this giant spaceship would consume.
-		I'm certain I wouldn't have made that mistake if I just didn't feel so terrible!
-		Living like this is absolute hell. I'll scan and read this planet's statistics next data log.'
-		''' */
+		“今天是离家500年的纪念日
+		距离抵达下一颗行星阿尔科诺斯特还有5.5年。我真想快点到那，
+		但是我真真真的严重低估了这艘巨大飞船的燃料消耗。
+		我可以肯定的说，要是我没有被这痛苦的感觉扰乱心智，我绝不会做出那个错误的决定！
+		这种生活这样简直是活受罪。我会扫描阅览这颗行星的数据，并记录在下一篇日志”
+		'''
 	/* Datalog10:
 		'''
 		'Alright. Alkonost. And of course, it's ANOTHER ICE PLANET! ... What am I saying,
@@ -193,148 +193,148 @@ KS3Datalog: {
 		Oh. 100% of the surface is just ice. The atmosphere is highly pressured and toxic too.
 		The temperature is... -223*C. I'll be cautious to not freeze, as I doubt I'll be able to handle that.'
 		''' */
-	/* Datalog11:
+	Datalog11:
 		'''
-		'This is a shock...
-		After exploring Alkonost's surface, I've finally found something other than ice!
-		Took so long since I can't last down there for more than half a minute.
-		From the looks of things, it looks man-made. Or I guess alien-made... Heh.
-		First time I've felt this amused in forever, but anyways, the structure:
-		It was under the thick ice sheet so I had to drill quite far down.
-		The water under there must be freezing, but curiosity is getting the better of me here.
-		I have found an entrance, inside is just as cold though, so I should go back up into my ship before exploring further.'
-		''' */
-	/* Datalog12:
+		“这太令人震惊了……
+		在探索了阿尔科诺斯特的地表后，我终于找到了冰以外的东西！
+		这个过程花了我很长时间，因为我每一次都不能在下面待半分钟以上
+		那玩意看起来，应该是人造的，或者说是外星人造的……呵。
+		这是我第一次觉得有趣，不管怎么说，那是座建筑。
+		它在厚厚的冰层下，我不得不深钻其中。
+		那儿的水温低的吓人，但好奇心使我充满了干劲。
+		我找到了一个入口，不过里面和外面一样严寒刺骨，我得先回到我的船上，之后再来探索。”
 		'''
-		'I have basically harvested this planet's titanium dry.
-		The alien tech I found in that strange structure has come in handy,
-		I've augmented it into my spaceship's thrusters, so I can reach planets much faster.
-		Hmm... I should give the ship a name... Well, I called my robot-self King Slayer III,
-		so the ship must be just as cool. How about: Ship of the Slayer! Or SoS for short?
-		Well, it's finally time to explore beyond the Vorti Star System.
-		I have 999,493.8 years to go... and my overwhelming pain still hasn't settled.
-		All possible solutions I have tried in vain. I guess this will be my state of being forever.'
-		''' */
-	/* Datalog13:
+	Datalog12:
 		'''
-		'On my journey to the nearest solar system, I decided to dabble with AI.
-		I have set up blueprints for a simple android with the purpose of
-		maintaining the SoS while I'm away. It's something for me to do so why not.
-		It's estimated to take 770 years to reach the next solar system,
-		and I haven't encountered another moving thing for 506 years.
-		Having robots going about the SoS would be nice, and I'll be less lonely.'
-		''' */
-	/* Datalog14:
+		“我差不多把这颗星球的钛采集一空了。
+		我在那座奇怪建筑里发现的外星科技正好派上了用场，
+		我把它改造到了飞船的助推器里，这样我能更快地抵达其他星球了。
+		嗯……我该给这艘飞船起个名字……嗯，既然我叫我的机械躯体为弑君者III
+		那这艘飞船也得有个一样酷的名字。这样如何:Ship of the Slayer（弑君者之舰）！或简称为SoS？
+		好，是时候探索涡涌星系之外的空间了。
+		我还有999493.8年需要熬……但是我身上的痛苦感还是没有消退。
+		所有可能的解决办法我都试过了，都是徒劳。我可能得忍着它过一辈子了。”
 		'''
-		'Welp, I've reached the next solar system.
-		3 planets have been scanned, which is quite a disappointment...
-		I was hoping for there to be more to do.
-		But it's fine I guess, the androids I've created have been keeping me company.
-		I'll go to the planet nearest the habitable zone, 'cos robots have become pretty boring now,
-		and I'm dying to see actual greenery, not some dull frozen wasteland.'
-		''' */
-	/* Datalog15:
+	Datalog13:
 		'''
-		'I have named this planet Asherah, it appears to be iron/silicate-based.
-		Its radius is giant, roughly 8800km, with iron as its primary composition.
-		Quite strong gravity, a slightly lengthy cycle, and an axis tilt of 53.09*..
-		Only 1% of the surface is water, the rest looks like... boring stone and sand. Hm.
-		Oh! The scanner has found life! Microbes, fungi, sentient animals... What is that?
-		Well I've found life here, only problem is they look ugly as hell.
-		2.01 million of these intelligent creatures have been scanned, so they've been around for a while.'
-		''' */
-	/* Datalog16:
+		“在我前往下个最近恒星系的途中，我决定捣鼓一下AI相关技术。
+		我设计了一种简单的人形机器人，想让它们在我不在的时候维持SoS的运行。
+		反正我现在有时间捣鼓这些，为什么不呢？
+		我的飞船预计在770年后抵达下一个恒星系，
+		以及，我已经有506年没见过会动的东西了。
+		有些机器人在SoS上是件好事，至少我不会那么孤独。”
 		'''
-		'I'm done with Asherah, the aliens there attacked me so I had to make some weaponry.
-		I decided to make a new android, one for military purposes, I've named it the Prototype Silver.
-		Despite its name, it's mainly composed of the spare titanium from Alkonost.
-		I did find a metric ton of coal from Asherah's caverns, so that's nice.
-		Well... onto the next planet, I just hope THIS one will be lush and green.
-		All the planets I've been to were either frozen or barren.'
-		''' */
-	/* Datalog17:
+	Datalog14:
 		'''
-		'Wow, this planet blew my expectations away...
-		I have named it Alatar V. It's very small, and on the surface it looks barren.
-		However, it's cave systems are beautiful. There's so many colours and valuable ores.
-		I've been exploring them overtime for probably years now. But that's fine,
-		Not like I got anything better to do.
-		I'll be leaving this planet soon and moving onto the next solar system.'
-		''' */
-	/* Datalog18:
+		“噗，我抵达了下一个恒星系了。
+		只扫描到了3颗行星，结果很令人失望……
+		我本希望还有更多的事情做。
+		不过大概问题不大，我制造的机器人一直陪伴着我。
+		我要先去宜居带附近的那颗，只有机器人多少已经有点无聊了，
+		我迫切想要看到一颗绿意盎然的星球，而不是毫无生气的冰封废土。”
 		'''
-		'I haven't done one of these in forever, but I should explain what happened.
-		I was travelling to the next solar system, when suddenly some wormhole appeared.
-		The SoS couldn't turn fast enough so it got sucked in. Wormholes are like portals of the universe,
-		so I expected to just reach the end instantly, but no, I was stuck in the wormhole for almost 1000 years.
-		God it was boring, but I had the androids to keep me company. Unfortunately, I don't know where I am now.
-		I can't tell how far away I am from home, but I see a nearby star, so hopefully there's some planets.'
-		''' */
-	/* Datalog19:
+	Datalog15:
 		'''
-		'Today is the millionth day in space. When I was writing that down,
-		I had a dumb moment where I thought it was a million years. But no.
-		It has only been 2739.7 years, so... 364,000,000 days left? It feels like forever,
-		and yet it's only been 0.27% of a million... Why am I still doing this. What's the point anymore?
-		Every day is a pain, I just want to eat, I want to sleep. Yet the universe mocks my efforts.
-		I would say I want to be human again, but to be honest, I don't want to be anything anymore.'
-		''' */
-	/* Datalog20:
+		“我把这颗行星称为亚舍拉，它似乎是颗铁/硅酸盐基星球。
+		其半径为8800km，相当的大，主要成分是铁。
+		引力相当强，有较长的自转周期，转轴倾角为53.09°…
+		表面只有1%被水覆盖，其余的看起来……都是无趣的石头和沙子。呃啊。
+		哦！扫描仪发现了生命迹象！微生物、真菌、活的动物……那是什么？
+		好吧我在这发现了生命，问题是它们长得跟鬼一样。
+		检测到201万只智慧生物，看来他们出现在这颗行星上有些时日了。”
 		'''
-		'About damn time. I've finally found a green planet. But am I happy about this?
-		Not really. I thought this would make me feel something, but it's hopeless.
-		I can't remember the last time I felt happy, my fault for forcing my vessel to keep me alive.
-		But anyway, it looks like this planet has intelligent life, so I'll land and see if they're friendly.
-		If they're not, I'll just shoot them. Simple.'
-		''' */
-	/* Datalog21:
+	Datalog16:
 		'''
-		'Today is the 10,000th year in space, only 1% of a million...
-		I feel like living beings shouldn't be allowed to live for this long.
-		A hundred years for a human is forever, and I've been around for 100x that!
-		I've redesigned my robotic body again, but I still haven't figured out how to get into my
-		human mind and get rid of this STUPID HUNGER. I DON'T HAVE A STOMACH, WHY AM I HUNGRY!?
-		I DON'T HAVE EYES, WHY AM I SO TIRED!? WHY DO I HAVE TO ENDURE THIS DAMN IT!?'
-		''' */
-	/* Datalog22:
+		“我受够了亚舍拉，那里的外星人袭击了我，我不得不制造一些武器。
+		我决定做一种新机器人，一种用于军事目的的机器人，我把它命名为白银原型机。
+		虽然名字是这么叫，但它们其实是用在阿尔科诺斯特开采的备用钛制造的。
+		我在亚舍拉的洞穴中找到了一公吨煤，这是好的。
+		好……前往下一个星球，只希望这一颗会有郁郁葱葱的植被。
+		我目前去过的所有星球不是冰冻的就是荒芜的。”
 		'''
-		'The SoS got attacked by some Space Pirates.
-		Not like I care, I destroyed their ships so what can they do now?
-		The SoS's scanner picked up a lifeform in the engine room, so I should probably check it out.
-		I can't be asked to do anything really. But whatever.'
-		''' */
-	// Datalog23: "'Nice'"
-	/* Datalog24:
+	Datalog17:
 		'''
-		'It's been 10% of a million years now. Yay.
-		I accidently skipped a day in the data logs so 10% was really yesterday, but not like I care.
-		I have explored... 2853 planets now, and they are starting to all look the same.
-		I'm sick of ice planets, sick of lush green ones, sick of barren ones... I guess I'm not satisfied anymore.'
-		''' */
-	/* Datalog25:
+		“哇，这个星球让我的希望破灭了……
+		我把它命名为阿拉塔尔V。它非常小，从表面上看与其他星球一样荒芜。
+		但，它的洞穴系统是如此美丽，有如此多的色彩，有如此多的稀有矿石。
+		我花了好几年的时间探索，不过没关系，
+		反正我也没什么更好的事情可做。
+		我很快就要离开这颗星球，前往下一个恒星系。”
 		'''
-		'I haven't felt like this in forever.
-		I upgraded my robotic self again, this time with more attack power. Xehito let me test it on him,
-		so we had a fight. The intensity of it was almost exhilarating, lasers firing everywhere,
-		explosions all around, it was generally a fun time. But something tells me he only let me
-		fight him to cheer me up, and I'm sorry Xehito, but that moment didn't last, I still feel empty.'
-		''' */
-	/* Datalog26:
+	Datalog18:
 		'''
-		'Only 1000 years until a million, and I can return home.
-		I've already set my course, but the problem is, because of that wormhole,
-		I don't know which way is home... All I can do now is go to a random direction
-		and hope for the best. But the galaxy is vast, I fear by the time I reach home again,
-		The next reset would've already started, and I'd have to wait another million years.
-		If that happens, I won't try anymore, I'll just give up.'
-		''' */
-	/* Datalog27:
+		“我已经很久没写日志了，但我应该解释一下发生了什么。
+		在我前往目标恒星系的路上时，突然出现了一些虫洞。
+		SoS没来得及躲避它们，于是被吸了进去。虫洞就像宇宙中的传送门，
+		我本以为我很快就能离开，谁知道并没有，我在虫洞里被困了快1000多年。
+		天哪，无聊透顶，好在我有机器人作伴。不幸的是，我不知道我现在在哪里。
+		我不知道现在我离家有多远，不过我看到了附近的恒星系。希望那里会有一些行星吧。”
 		'''
-		'Today is the millionth year in space!
-		Unfortunately, I won't be able to see the new Great Era for some time.
-		I'm still lost in space.'
-		''' */
-	// Datalog28: "'I've made it back, I'm home again.'"
+	Datalog19:
+		'''
+		“今天是我在太空的第一百万天。正当我写这些的时候
+		有个蠢念头在我脑海中浮现出来，就是说，我觉得今天是第一百万年……但今天确确实实不是。
+		这才过了2739.7年，所以说……还有3.64亿天？感觉那一天像是永远都不会到来的日子。
+		现在才过了一百万年的0.27%……为什么我还在做这件事。这还有什么意义呢？
+		每一天都是煎熬，我想吃饭，睡觉。然而宇宙对我的努力报以冷嘲。
+		我会说希望我能再次成为人类，但我坦白，我不想再当任何东西。”
+		'''
+	Datalog20:
+		'''
+		“差不多是时候了。我终于发现了一颗绿色星球。但是我开心吗？
+		并没有。我本来以为这能让我感到点情绪波动，但我仍然一如既往地感到绝望。
+		我不记得上次感觉到开心是什么时候了，让飞船维持着我的生存真是个错误。
+		不管怎么说，这颗星球上好像有智慧生物，我决定着陆看看他们是否友好。
+		如果不友好，我就开火，就这么简单。”
+		'''
+	Datalog21:
+		'''
+		“今天是在宇宙中的第一万年，仅仅过去了百分之一……
+		任何生物都不应该存活这么久。
+		一百年对于人类来说就是永恒了，而我现在已经达到了它的一百倍！
+		我重新设计了我的机械躯体，但我始终不明白怎么进入思维
+		然后把那该死的饥饿感消除。我根本就没有胃，怎么会感到饥饿！？
+		我根本没有眼睛，怎么可能需要睡觉！？为什么我要忍受这些该死的感受！？”
+		'''
+	Datalog22:
+		'''
+		“SoS被太空海盗袭击了。
+		我不在乎，我随手摧毁了他们的飞船，他们又能做些什么？
+		SoS的扫描仪在我的引擎室内发现了一个生命体，我得去看看。
+		我真的不想被要求做什么事情，但来都来了。”
+		'''
+	Datalog23: “好”
+	Datalog24:
+		'''
+		“现在已经过了百万年的百分之十。很好。
+		我意外地漏掉了一天的日志，百分之十其实是昨天，但我不关心这个。
+		我已经探索了……2853颗行星，我开始感觉它们看起来都没啥区别。
+		我已经厌倦了看到冰雪覆盖的星球，葱郁茂密的星球，荒芜肃杀的星球……我猜我不会再感到那怕一丝的满意了。”
+		'''
+	Datalog25:
+		'''
+		“我很久没有这样的感觉了。
+		我升级了自己的机械身体，现在我有更强的火力。谢希托让我在他身上试试，
+		于是我们较量了一番。战况可以说是激动人心，激光迸溅，战火纷飞，真是个愉快时光
+		到处都是爆炸声，总得来说是一小段有趣的时光。我感觉他让我这么做
+		其实是为了让我高兴起来，但是谢希托，很抱歉，那种感觉没有持续下来，我仍然感到无尽的空虚。”
+		'''
+	Datalog26:
+		'''
+		“就差1000年，百万年的旅途就可以结束了。那时我就可以回家了。
+		我准备设定好航向，但问题是，由于那个虫洞，
+		我不知道走哪条路可以回家……我现在只能朝着随机航向前进
+		并抱着希望。但是银河系太大了，我担心等我回到家的时候，
+		这一个百万年已经过去，重置的的轮回再度上演，我得再等一百万年。
+		如果真的是那样的话。我不会再尝试了，我放弃。”
+		'''
+	Datalog27:
+		'''
+		“今天到了我在太空中的第一百万年。
+		不幸的是，我没法及时看到伟大的新纪元，至少现在如此。
+		我仍然在太空中迷失着方向。”
+		'''
+	Datalog28: “我做到了。我回家了。”
 }
 
 KS3WallDatalog: {
@@ -470,30 +470,30 @@ KS3WallDatalog: {
 }
 
 ThankYouLetter: {
-	/* Missed:
+	Missed:
 		'''
-
-		Things you didn't do this playthrough, but can do for the next:
-		''' */
-	// HoldShift: Hold [Shift] to view what you've missed
-	// SpiritWalker: -Gaining a spiritual ability
-	// Chalice: -Gaining an important object of judgement
-	// FowlEmperor: -Fighting a mighty rooster
+		
+		本次游玩中你没能做，但是可以下次游玩做的事情：
+		'''
+	HoldShift: 按住[Shift]检查有什么你没看到的消息
+	SpiritWalker: -获得灵魂行者能力
+	Chalice: -获得辨别黑白的重要物品
+	FowlEmperor: -和一只强大的雄鸡战斗
 	// Thorn: -[c/bbf160:Fighting a blighted bane of the forest]
 	// Erhan: -[c/ff5533:Fighting a high priest]
-	// Keeper: -Fighting a sorrowful undead
+	Keeper: -和一位悲伤的亡灵战斗
 	// ForestNymph: -[c/bbf160:Befriending a being of nature and giving it a tree-home]
 	// SkullDigger: -Fighting an undead protector underground
 	// KeeperSaved: -[c/bbf160:Bringing peace to an undead mistress]
 	// SkullDiggerSaved: -[c/bbf160:Bringing peace to an undead protector]
-	// Golem: -Fighting a strange boulder in the overworld
-	// SoI: -Fighting an infectious anomaly
-	// Nuke: -Detonating a nuclear warhead
-	// Lab: -Discovering an underground laboratory
-	// KS3: -Fighting a depressed robot
+	Golem: -在地表与一尊奇怪的石像战斗
+	SoI: -和一只传染性异物战斗
+	Nuke: -引爆核弹头
+	Lab: -发现一间地下的实验室
+	KS3: -和一位意志消沉的机器人战斗
 	// KS3Quest: -[c/bbf160:Helping a depressed robot perform ship repairs]
-	// PatientZero: -Fighting the laboratory's final challenge
-	// ADD: -Figuring out the Eaglecrest Golem's secret
+	PatientZero: -对抗实验室的终极挑战
+	ADD: -揭开鹰冠魔像的秘密
 	// SoullessCaverns: -Entering a plane of inky caverns
 	// Warden: -Fighting a sorrowful soulless
 	// VV: -Fighting a puppetmaster

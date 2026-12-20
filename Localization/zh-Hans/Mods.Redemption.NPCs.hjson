@@ -1,4 +1,4 @@
-// Akka.DisplayName: Akka
+Akka.DisplayName: 阿卡
 
 EaglecrestGolem2: {
 	// DisplayName: "{$Mods.Redemption.NPCs.EaglecrestGolem.DisplayName}"
@@ -9,14 +9,14 @@ EaglecrestGolem2: {
 			[c/FFD800:One of the 3 choices you can fight after Moonlord.]
 			Place down and encase the [i:Redemption/GolemEye] within the stones of its origins, and its true power will present itself.
 			''' */
-		// EntryName: Eaglecrest Golem Rematch
+		EntryName: 再战，鹰冠魔像
 	}
 }
 
 // EaglecrestRockPile2.DisplayName: "{$Mods.Redemption.NPCs.EaglecrestRockPile.DisplayName}"
 
 Ukko: {
-	// DisplayName: Ukko
+	DisplayName: 乌戈
 
 	BossChecklistIntegration: {
 		/* SpawnInfo:
@@ -24,51 +24,51 @@ Ukko: {
 			[c/FFD800:One of the 3 choices you can fight after Moonlord.]
 			Use an [i:Redemption/AncientSigil] during the day.
 			''' */
-		// EntryName: Ancient Deity Duo
+		EntryName: 远古双神
 	}
 }
 
 OmegaCleaver: {
-	// DisplayName: Omega Cleaver
+	DisplayName: 欧米伽斩切刃
 
 	BossChecklistIntegration: {
-		// SpawnInfo: Use a [i:Redemption/OmegaTransmitter] at night after Plantera has been defeated.
-		// EntryName: 1st Omega Prototype
+		SpawnInfo: 世纪之花被击败后，在夜晚使用[i:Redemption/OmegaTransmitter]。
+		EntryName: 1号欧米伽原型机
 	}
 }
 
-// Wielder.DisplayName: Wielder Bot
-// Bible_Platform.DisplayName: Platform
-// Bible_Platform2.DisplayName: Platform
+Wielder.DisplayName: 操纵机
+Bible_Platform.DisplayName: 平台
+Bible_Platform2.DisplayName: 平台
 
 Erhan: {
-	// DisplayName: Erhan, Anglonic High Priest
-	// ShortName: Erhan
-	// Title: Anglonic High Priest
+	DisplayName: 埃尔罕，安格隆主教
+	ShortName: 埃尔罕
+	Title: 安格隆主教
 
 	BossChecklistIntegration: {
-		// DespawnMessage: Erhan bravely flew away...
-		// SpawnInfo: Use a [i:Redemption/DemonScroll]. Can be found at the surface portal.
-		// EntryName: Erhan
+		DespawnMessage: 埃尔罕勇敢地飞走了……
+		SpawnInfo: 使用[i:Redemption/DemonScroll]。可以在地表传送门旁找到。
+		EntryName: 埃尔罕
 	}
 }
 
-// ErhanSpirit.DisplayName: Erhan's Spirit
+ErhanSpirit.DisplayName: 埃尔罕的灵魂
 
 PalebatImp: {
-	// DisplayName: Palebat Imp
-	// BossChecklistIntegration.SpawnInfo: Use a [i:Redemption/DemonScroll]. Can be found at the surface portal.
+	DisplayName: 苍白蝙蝠小鬼
+	BossChecklistIntegration.SpawnInfo: 使用[i:Redemption/DemonScroll]。可以在地表传送门旁找到。
 }
 
-// Chickadier.DisplayName: Chickadier
-// Chickenvoy.DisplayName: Chick Envoy
-// CoopCrate.DisplayName: Coop Crate
+Chickadier.DisplayName: 士兵鸡
+Chickenvoy.DisplayName: 使节鸡
+CoopCrate.DisplayName: 鸡巢箱
 
 FowlEmperor: {
-	// DisplayName: Fowl Emperor
+	DisplayName: 鸡皇
 
 	BossChecklistIntegration: {
-		// DespawnMessage: The emperor tires of your shenanigans...
+		DespawnMessage: 鸡皇厌倦了你的恶作剧
 		/* SpawnInfo:
 			'''
 			[c/FFD800:Secret Miniboss]
@@ -77,70 +77,70 @@ FowlEmperor: {
 	}
 }
 
-// FowlEmperor_Crown.DisplayName: Very Hittable Looking Crown
+FowlEmperor_Crown.DisplayName: 视觉效果震撼的皇冠
 
 Gigapora: {
-	// DisplayName: Omega Gigapora
+	DisplayName: 欧米伽千兆钻机
 
 	BossChecklistIntegration: {
-		// SpawnInfo: Use a [i:Redemption/OmegaTransmitter] at night after Golem has been defeated.
-		// EntryName: 2nd Omega Prototype
+		SpawnInfo: 石巨人被击败后，在夜间使用[i:Redemption/OmegaTransmitter]。
+		EntryName: 2号欧米伽原型机
 	}
 }
 
-// Gigapora_BodySegment.DisplayName: Omega Gigapora
-// Gigapora_ShieldCore.DisplayName: Shield Core
+Gigapora_BodySegment.DisplayName: 欧米伽千兆钻机
+Gigapora_ShieldCore.DisplayName: 护盾核心
 // Porakone.DisplayName: "{$Mods.Redemption.NPCs.Wielder.DisplayName}"
 
 Keeper: {
-	// DisplayName: The Keeper
+	DisplayName: 守夜人
 	// BossChecklistIntegration.SpawnInfo: Use a [i:Redemption/WeddingRing] at night, or 1/4 chance nightly after Eye of Cthulhu is defeated.
 }
 
-// KeeperSpirit.DisplayName: The Keeper's Echo
+KeeperSpirit.DisplayName: 守夜人的残响
 
 KS3: {
-	// DisplayName: King Slayer III
-	// BossChecklistIntegration.SpawnInfo: Use a [i:Redemption/CyberTech], or attack Androids on the surface and allow them to teleport away.
+	DisplayName: 弑君者III
+	BossChecklistIntegration.SpawnInfo: 在白天使用[i:Redemption/CyberTech]，或者攻击地表的机器人并让他们传送逃走。
 }
 
 KS3_Clone: {
-	// DisplayName: King Slayer III... ?
-	// DefeatName: A King Slayer III Clone
+	DisplayName: 弑君者III……？
+	DefeatName: 弑君者III克隆体
 }
 
-// KS3_Magnet.DisplayName: Energy Magnet Drone Mk.I
-// KS3_MissileDrone.DisplayName: Missile Drone Mk.I
-// KS3_ScannerDrone.DisplayName: Scanner Drone Mk.I
-// SpaceKeeper.DisplayName: Space Keeper
-// Nebuleus_Clone.DisplayName: Nebuleus Mirage
+KS3_Magnet.DisplayName: 磁能无人机Mk.I
+KS3_MissileDrone.DisplayName: 导弹无人机Mk.I
+KS3_ScannerDrone.DisplayName: 扫描无人机Mk.I
+SpaceKeeper.DisplayName: 太空维护者
+Nebuleus_Clone.DisplayName: 涅布琉斯的幻象
 // Nebuleus2_Clone.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus_Clone.DisplayName}"
 
 Nebuleus: {
-	// DisplayName: Nebuleus, Angel of the Cosmos
-	// ShortName: Nebuleus
-	// Title: Angel of the Cosmos
-	// Transform: Nebuleus transforms!
+	DisplayName: 星宇天使，涅布琉斯
+	ShortName: 涅布琉斯
+	Title: 星宇天使
+	Transform: 涅布琉斯转换阶段！
 
 	BossChecklistIntegration: {
 		// SpawnInfo: Wear the [i:Redemption/CosmicLocket] at a special shrine at night.
-		// EntryName: Nebuleus
+		EntryName: 涅布琉斯
 	}
 }
 
 // Nebuleus2.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus.DisplayName}"
 
 OO: {
-	// DisplayName: Omega Obliterator
+	DisplayName: 欧米伽歼灭者
 
 	BossChecklistIntegration: {
-		// SpawnInfo: Use a [i:Redemption/OmegaTransmitter] at night after Moon Lord has been defeated.
-		// EntryName: 3rd Omega Prototype
+		SpawnInfo: 月亮领主被击败后在夜间使用[i:Redemption/OmegaTransmitter]。
+		EntryName: 3号欧米伽原型机
 	}
 }
 
 PZ: {
-	// DisplayName: Patient Zero
+	DisplayName: 零号病患
 	/* BossChecklistIntegration.SpawnInfo:
 		'''
 		[c/FFD800:One of the 3 choices you can fight after Moonlord.]
@@ -149,184 +149,184 @@ PZ: {
 }
 
 // PZ_Body_Holo.DisplayName: "{$Mods.Redemption.NPCs.PZ.DisplayName}"
-// PZ_Kari.DisplayName: Kari Johansson
-// SeedGrowth.DisplayName: Hive Growth
+PZ_Kari.DisplayName: 卡里.约翰逊
+SeedGrowth.DisplayName: 疫巢肿块
 
 SoI: {
-	// DisplayName: Seed of Infection
-	// BossChecklistIntegration.SpawnInfo: Use an [i:Redemption/AnomalyDetector].
+	DisplayName: 感染之种
+	BossChecklistIntegration.SpawnInfo: 使用[i:Redemption/AnomalyDetector]。
 }
 
 Thorn: {
-	// DisplayName: Thorn, Bane of the Forest
-	// ShortName: Thorn
-	// Title: Bane of the Forest
-	// XmasName: Everthorn, Bane of the Holidays
-	// FireResist: +Fire Resistance
+	DisplayName: 森林之祸，荆棘
+	ShortName: 荆棘
+	Title: 森林之祸
+	XmasName: 节庆之祸，往昔荆棘
+	FireResist: + 火焰抗性
 
 	BossChecklistIntegration: {
-		// DespawnMessage: Thorn returned to his blighted forest...
+		DespawnMessage: 荆棘回到了他破败的森林里……
 		// SpawnInfo: Use a [i:Redemption/HeartOfThorns] during the day. Can be found on the surface near spawn.
-		// EntryName: Thorn
+		EntryName: 荆棘
 	}
 }
 
-// AntiJohnSnail.DisplayName: ANTI JOHN SNAIL
-// BoneSpider.DisplayName: Bone Spider
-// Chicken.DisplayName: Chicken
-// ChickenGold.DisplayName: Gold Chicken
-// ChickenSpawner.DisplayName: Chicken Spawner
-// CoastScarab.DisplayName: Coast Scarab
-// Fly.DisplayName: Fly
-// GrandLarva.DisplayName: Grand Larva
+AntiJohnSnail.DisplayName: 反 式 约 翰 蜗 牛
+BoneSpider.DisplayName: 骸骨蜘蛛
+Chicken.DisplayName: 鸡
+ChickenGold.DisplayName: 金鸡
+ChickenSpawner.DisplayName: 鸡生成
+CoastScarab.DisplayName: 海岸圣甲虫
+Fly.DisplayName: 苍蝇
+GrandLarva.DisplayName: 巨蛆
 
 JohnSnail: {
-	// DisplayName: John Snail
+	DisplayName: 约翰蜗牛
 	// DisplayName2: John Slayer
 	// DisplayName3: Omega John Slayer
 }
 
-// Kabucra.DisplayName: Kabucra
-// KabucraSpawner.DisplayName: Kabucra Spawner
-// LongChicken.DisplayName: L o n g  Chicken
-// MoonflareBat.DisplayName: Moonflare Bat
-// SandskinSpider.DisplayName: Sandskin Spider
-// SpiderSwarmer.DisplayName: Spider Swarmer
-// TreeBug.DisplayName: Tree Bug
-// ChickenBomber.DisplayName: Chicken Bomber
-// ChickenScratcher.DisplayName: Chicken Scratcher
+Kabucra.DisplayName: 卡布拉寄居蟹
+KabucraSpawner.DisplayName: 卡布拉寄居蟹生成
+LongChicken.DisplayName: 长长长长长长鸡
+MoonflareBat.DisplayName: 月辉蝙蝠
+SandskinSpider.DisplayName: 沙皮蜘蛛
+SpiderSwarmer.DisplayName: 蜘蛛蜂拥者
+TreeBug.DisplayName: 树虫
+ChickenBomber.DisplayName: 轰炸鸡
+ChickenScratcher.DisplayName: 刮扒鸡
 
 Cockatrice: {
-	// DisplayName: Cockatrice
-	// BossChecklistIntegration.SpawnInfo: Appears in the last 3 waves of the Fowl Morning.
+	DisplayName: 鸡蛇
+	BossChecklistIntegration.SpawnInfo: 在鸡晓的第五波开始出现。
 }
 
-// Haymaker.DisplayName: Haymaker
-// HeadlessChicken.DisplayName: Headless Chicken
-// RoosterBooster.DisplayName: Rooster Booster
-// AnglonPortal.DisplayName: Mysterious Gateway
-// Chalice_Intro.DisplayName: Chalice of Alignment
+Haymaker.DisplayName: 筑巢鸡
+HeadlessChicken.DisplayName: 无头鸡
+RoosterBooster.DisplayName: 兴奋鸡
+AnglonPortal.DisplayName: 神秘传送门
+Chalice_Intro.DisplayName: 调谐圣杯
 
 Daerel: {
-	// DisplayName: Wayfarer
+	DisplayName: 徒步旅行者
 
 	TownNPCMood: {
-		// Content: I'm rather content right now.
-		// NoHome: I'd like a roof under my head if that's alright with you.
-		// FarFromHome: Could you please get me back to my house? This land is quite scary.
-		// LoveSpace: I like the space I have here, plenty of room to practice my archery.
-		// DislikeCrowded: I'm somewhat of an introvert, so all these people near me is quite unnerving.
-		// HateCrowded: I'm somewhat of an introvert, so all these people near me is quite unnerving.
-		// LoveBiome: I think {BiomeName} is perfect, calm and tranquil.
-		// LikeBiome: I think {BiomeName} is a very nice place, I hardly see any snow where I was from.
-		// DislikeBiome: I don't really like {BiomeName}, I'd hate to have a run-in with a deadly creature!
-		// HateBiome: I hate this place.
-		// LoveNPC: Me and {NPCName} are great friends, thank you for letting us live in the same town.
-		// LikeNPC: "{NPCName} is good company, she's great at styling my hair too... That's not weird, right?"
-		// DislikeNPC: "{NPCName} keeps trying to get me to buy his dirt."
-		// HateNPC: Psst, could you move {NPCName} far away from me, I'm already super broke as is.
-		// LikeNPC_Princess: I like {NPCName}.
-		// Princess_LovesNPC: I like {NPCName}.
+		Content: 我现在很满足。
+		NoHome: 如果你不介意的话，我想有个栖身之所。
+		FarFromHome: 你能送我回家吗？这片土地相当恐怖。
+		LoveSpace: 我喜欢这里的空间，有足够的场地练习射箭。
+		DislikeCrowded: 我是一个内向的人，所以周围的人都让我很不安。
+		HateCrowded: 我是一个内向的人，所以周围的人都让我很不安。
+		LoveBiome: 我认为{BiomeName}是完美的，平静的，安宁的。
+		LikeBiome: 我认为{BiomeName}是一个非常好的地方，我来的地方几乎看不到雪。
+		DislikeBiome: 我真的不喜欢{BiomeName}，我讨厌和亡灵发生冲突！
+		HateBiome: 我讨厌这个地方。
+		LoveNPC: 我和{NPCName}是好朋友，感谢你让我们住在一个小镇。
+		LikeNPC: "{NPCName}是个好同伴，她也很擅长给我做发型……这不奇怪，对吧？"
+		DislikeNPC: "{NPCName}一直想让我买他的泥土。"
+		HateNPC: 嘘，你能不能让{NPCName}住得离我远一点，我已经身无分文了。
+		LikeNPC_Princess: 我喜欢{NPCName}。
+		Princess_LovesNPC: 我喜欢{NPCName}。
 	}
 
-	// Census.SpawnCondition: Have a suitable house in a Crimson world, after meeting him at the surface portal after the first night
+	Census.SpawnCondition: 在猩红世界中有一个空房屋，且要求第一天晚上后与其在地表传送门见过面
 }
 
-// Daerel_Intro.DisplayName: Daerel
+Daerel_Intro.DisplayName: 戴雷尔
 
 Fallen: {
-	// DisplayName: Fallen
+	DisplayName: 堕落者
 
 	TownNPCMood: {
-		// Content: Nice little place ya got here.
-		// NoHome: I'd prefer to have a house.
-		// FarFromHome: Could ya take me back to my home?
-		// LoveSpace: This place is a wee bit spacious, not complaining though, I quite like it.
-		// DislikeCrowded: All these humans are makin' my bones rattle.
-		// HateCrowded: All these humans are makin' my bones rattle.
-		// LoveBiome: The caverns are perfect for us Fallen, not many humans come and go here.
-		// LikeBiome: Aah, {BiomeName} reminds me of when I was still alive in Gathuram. Good times they were.
-		// DislikeBiome: I'm staying in {BiomeName}? Not my preferred place to live, I'd hate to have a run-in with aggressive humans!
-		// HateBiome: I hate it here, {BiomeName} has some holy energy in it makin' my flesh crawl.
-		// LoveNPC: "{NPCName} sells some nifty gadgets, knows how to rip people off too. I like that."
-		// LikeNPC: "{NPCName} got somethin' about him I like."
-		// DislikeNPC: "{NPCName} keeps lookin' at me with suspicion. Probably wants to 'purify' me."
-		// HateNPC: "{NPCName} keeps thinking I'm some dying old man, insisting that she'll heal me. Please get me away from her."
-		// LikeNPC_Princess: I like {NPCName}, she's alright.
-		// Princess_LovesNPC: I like {NPCName}, he reminds me of an old man.
+		Content: 你这小地方不错。
+		NoHome: 我更喜欢有一栋房子。
+		FarFromHome: 你能送我回家吗？
+		LoveSpace: 这个地方有点宽敞，不过我不抱怨，我很喜欢它。
+		DislikeCrowded: 这些人都让我的骨头咯咯作响。
+		HateCrowded: 这些人都让我的骨头咯咯作响。
+		LoveBiome: 洞穴对我们堕落者来说是完美的，很少有人类来这里。
+		LikeBiome: 啊，{BiomeName}让我想起了我还住在加苏拉姆的时候。那是一段美好的时光。
+		DislikeBiome: 我住在{BiomeName}？这不是我喜欢住的地方，我讨厌和好斗的人类发生冲突！
+		HateBiome: 我讨厌这里，{BiomeName}有一些神圣能量让我起鸡皮疙瘩。
+		LoveNPC: "{NPCName}卖一些漂亮的小玩意，也知道如何敲诈人；我喜欢。"
+		LikeNPC: "{NPCName}有一些我喜欢的东西。"
+		DislikeNPC: "{NPCName}一直在用可疑的目光看着我。大概是想把我“净化”了。"
+		HateNPC: "{NPCName}一直认为我是一个垂死的老人，坚持要治愈我。请让我与她离得远一点。"
+		LikeNPC_Princess: 我喜欢{NPCName}，她很好。
+		Princess_LovesNPC: 我喜欢{NPCName}，他让我想起了一个老人。
 	}
 
-	// Census.SpawnCondition: Defeat the Keeper and have a suitable house
+	Census.SpawnCondition: 击败守夜人，且有一个闲置的空房屋
 }
 
 ForestNymph_Friendly: {
 	// DisplayName: "{$Mods.Redemption.NPCs.ForestNymph.DisplayName}"
-	/* Census.SpawnCondition:
+	Census.SpawnCondition:
 		'''
-		Use the [i:Redemption/KingsOakStaff] to gain a Forest Nymph's trust, requires positive alignment.
-		Requires +3 alignment if a Treebark Dryad was slain.
-		''' */
+		用[i:Redemption/KingsOakStaff]来获得森林仙女的信任，需要正的调谐值。
+		如果树皮精被杀了，需要+3的调谐值。
+		'''
 }
 
-// GathuramPortal.DisplayName: Mysterious Gateway
-// GiftDrone.DisplayName: Gift Drone
+GathuramPortal.DisplayName: 神秘传送门
+GiftDrone.DisplayName: 礼物无人机
 // GiftDrone2.DisplayName: "{$Mods.Redemption.NPCs.GiftDrone.DisplayName}"
 // GiftDrone3.DisplayName: "{$Mods.Redemption.NPCs.GiftDrone.DisplayName}"
-// GoldenPortal.DisplayName: Golden Gateway
-// HazmatCorpse_Ghost.DisplayName: Hazmat Ghost
+GoldenPortal.DisplayName: 黄金传送门
+HazmatCorpse_Ghost.DisplayName: 防化服鬼魂
 // KS3Sitting.DisplayName: "{$Mods.Redemption.NPCs.KS3.DisplayName}"
-// LostSoulNPC.DisplayName: Lost Soul
+LostSoulNPC.DisplayName: 迷失灵魂
 
 Newb: {
 	// DisplayName: The Fool
 
 	TownNPCMood: {
-		// Content: I like it here!
-		// NoHome: Where's home?
-		// FarFromHome: I am so lost...can you lead me back?
-		// LoveSpace: So little people, yay!
-		// DislikeCrowded: Too many faces!
-		// HateCrowded: Too many faces!
-		// LoveBiome: I love {BiomeName}! It gives me nice memories of...uhhh...
-		// LikeBiome: I like {BiomeName}. Green is nice.
-		// DislikeBiome: Too boring here, I hate sand!
-		// HateBiome: ...{BiomeName} makes me feel sad, for some reason.
-		// LoveNPC: "{NPCName} knows magic like me!"
-		// LikeNPC: I like {NPCName}!
-		// DislikeNPC: I feel evil within {NPCName}, very bad!
-		// HateNPC: My hatred towards {NPCName} is beyond your mortal comprehension.
-		// LikeNPC_Princess: "{NPCName} reminds me of...me, somehow! I like her."
-		// Princess_LovesNPC: "{NPCName} is goofy, I like him!"
+		Content: 我喜欢这里！
+		NoHome: 家在哪里？
+		FarFromHome: 我迷路了，你能帮我回去吗？
+		LoveSpace: 人好少，耶！
+		DislikeCrowded: 太多脸了！
+		HateCrowded: 太多脸了！
+		LoveBiome: 我喜欢{BiomeName}！它让我想起一些美好的回忆……嗯…
+		LikeBiome: 我喜欢{BiomeName}。绿色好棒。
+		DislikeBiome: 这里太无聊了，我讨厌沙子！
+		HateBiome: …{BiomeName}让我难过，因为某些原因。
+		LoveNPC: "{NPCName} 和我一样了解魔法！"
+		LikeNPC: 我喜欢{NPCName}！
+		DislikeNPC: 我感觉{NPCName}内心邪恶，很坏！
+		HateNPC: 我对{NPCName}的仇恨是你无法理解的。
+		LikeNPC_Princess: "{NPCName}让我想起…我，不知道为什么！我喜欢她。"
+		Princess_LovesNPC: 我喜欢{NPCName}，他很傻！
 	}
 
-	// Census.SpawnCondition: Dig up the dirt mound beneath the surface portal
+	Census.SpawnCondition: 挖开地表传送门下方的土堆
 }
 
 // Newb_Intro.DisplayName: The Fool
 // SkullDiggerFriendly.DisplayName: "{$Mods.Redemption.NPCs.SkullDigger.DisplayName}"
-// SkullDiggerFriendly_Spirit.DisplayName: Skull Digger's Spirit
-// SoullessPortal.DisplayName: Shadesoul Gateway
-// SpiritAssassin.DisplayName: Spirit Assassin
+SkullDiggerFriendly_Spirit.DisplayName: 掘颅者的灵魂
+SoullessPortal.DisplayName: 空洞之魂传送门
+SpiritAssassin.DisplayName: 刺客灵魂
 
 SpiritCommonGuard: {
-	// DisplayName: Spirit Common Guard
-	// ShortName: Kleo
+	DisplayName: 共同卫队灵魂
+	ShortName: 克罗欧
 }
 
-// SpiritCurrent.DisplayName: Spirit Current
-// SpiritDruid.DisplayName: Spirit Druid
+SpiritCurrent.DisplayName: 灵魂之河
+SpiritDruid.DisplayName: 德鲁伊灵魂
 
 SpiritGathicMan: {
-	// DisplayName: Old Spirit Man
-	// ShortName: Bromal
+	DisplayName: 割脑者，布罗姆尔
+	ShortName: 布罗姆尔
 }
 
-// SpiritNiricLady.DisplayName: Old Spirit Lady
+SpiritNiricLady.DisplayName: 老魂女士
 // AncientGladestoneGolem_SS.DisplayName: "{$Mods.Redemption.NPCs.AncientGladestoneGolem.DisplayName}"
-// Asher_SS.DisplayName: Asher
+Asher_SS.DisplayName: 阿什尔
 // EpidotrianSkeleton_SS.DisplayName: "{$Mods.Redemption.NPCs.EpidotrianSkeleton.DisplayName}"
 // ForestNymph_SS.DisplayName: "{$Mods.Redemption.NPCs.ForestNymph.DisplayName}"
-// MossyGoliath_SS.DisplayName: Mossy Goliath
+MossyGoliath_SS.DisplayName: 苔藓巨兽
 // SkeletonAssassin_SS.DisplayName: "{$Mods.Redemption.NPCs.SkeletonAssassin.DisplayName}"
 // SkeletonDuelist_SS.DisplayName: "{$Mods.Redemption.NPCs.SkeletonDuelist.DisplayName}"
 // SkeletonFlagbearer_SS.DisplayName: "{$Mods.Redemption.NPCs.SkeletonFlagbearer.DisplayName}"
@@ -334,39 +334,39 @@ SpiritGathicMan: {
 // SkeletonWanderer_SS.DisplayName: "{$Mods.Redemption.NPCs.SkeletonWanderer.DisplayName}"
 // SkeletonWarden_SS.DisplayName: "{$Mods.Redemption.NPCs.SkeletonWarden.DisplayName}"
 // SkullDigger_SS.DisplayName: "{$Mods.Redemption.NPCs.SkullDigger.DisplayName}"
-// SpiritWalkerMan.DisplayName: Spirit Stranger
-// SpiritwalkerSoul.DisplayName: Lost Soul
+SpiritWalkerMan.DisplayName: 奇怪灵魂
+SpiritwalkerSoul.DisplayName: 迷失灵魂
 
 TBot: {
-	// DisplayName: Friendly T-Bot
+	DisplayName: 友好的T机器人
 
 	TownNPCMood: {
-		// Content: Feeling rather content, thank you for asking.
-		// NoHome: I don't like being exposed to the elements. Do you have any housing or shelter I could inhabit for now?
-		// FarFromHome: ... I believe we're very lost. I'm not familiar with our surroundings.
-		// LoveSpace: It's rather quiet around here.
-		// DislikeCrowded: Your tenants are unhappy with the crowdedness. You should rectify this issue.
-		// HateCrowded: Your tenants are unhappy with the crowdedness. You should rectify this issue.
-		// LoveBiome: The liveliness of this place is quite pleasant.
-		// LikeBiome: This environment is pretty, but the unfamiliar magic and beasts make me anxious.
-		// DislikeBiome: The sand is abrasive against my more delicate materials. Relocate me elsewhere, please.
-		// HateBiome: Of all the places to settle me in... Relocate me as soon as possible, please.
-		// LoveNPC: "{NPCName} asks for my second opinion often. I'm happy to help."
-		// LikeNPC: "{NPCName} and I have a knack for tinkering with the mechanical. We get along well."
-		// DislikeNPC: "{NPCName}'s physiology confuses me."
-		// HateNPC: That... thing. The Cyborg. It disturbs me to my very core.
-		// LikeNPC_Princess: "{NPCName} asks me for lollipops after her checkups. Reminds me of someone I cared for. Heh."
-		// Princess_LovesNPC: I like {NPCName}.
+		Content: 感觉相当满意，谢谢你的询问。
+		NoHome: 我不喜欢暴露在风雨中。你现在有什么房子或庇护所可以让我住吗？
+		FarFromHome: ……我想我们迷路了。我不熟悉我们周围的环境。
+		LoveSpace: 附近相当安静。
+		DislikeCrowded: 你的房客似乎对这里的拥挤不满意，你应该解决这个问题。
+		HateCrowded: 你的房客似乎对这里的拥挤不满意，你应该解决这个问题。
+		LoveBiome: 这地方生机勃勃，真是令人开心。
+		LikeBiome: 这里的环境还挺漂亮的，但是那些陌生的魔法和野兽让我有些焦虑。
+		DislikeBiome: 沙子会磨损我身上脆弱的材料，请把我调到别的地方吧。
+		HateBiome: 明明有那么多地方能安顿我……请你快点把我调走吧。
+		LoveNPC: "{NPCName}经常来征求我的第二意见，我也很乐意帮忙。"
+		LikeNPC: "{NPCName}和我都掌握着修理机械的诀窍。我们相处得很愉快。"
+		DislikeNPC: "{NPCName}的生理机能令人困惑。"
+		HateNPC: 那个…人。机器侠。它让我心神不宁。
+		LikeNPC_Princess: "{NPCName}在做完检查后问我要棒棒糖。让我想起了我照顾过的一个人。嘿嘿。"
+		Princess_LovesNPC: 我喜欢{NPCName}。
 	}
 
-	// Census.SpawnCondition: Defeat the Seed of Infection and have a suitable house
+	Census.SpawnCondition: 击败感染之种，且有一个闲置的空房屋
 }
 
-// TBot_Intro.DisplayName: Adam
+TBot_Intro.DisplayName: 亚当
 
 TreebarkDryad: {
-	// DisplayName: Treebark Dryad
-	// Title: " the Treebark Dryad"
+	DisplayName: 树皮精
+	Title: " 树皮精"
 	// Name1: Gentlewood
 	// Name2: Blandwood
 	// Name3: Elmshade
@@ -384,162 +384,162 @@ TreebarkDryad: {
 	// Name5Acacia: Gumroot
 }
 
-// WraithSlayer_Samurai.DisplayName: Cursed Samurai
+WraithSlayer_Samurai.DisplayName: 咒魂武士
 
 Zephos: {
-	// DisplayName: Wayfarer
+	DisplayName: 徒步旅行者
 
 	TownNPCMood: {
-		// Content: I'm alright.
-		// NoHome: Yo, mind if you give me a house to stay in?
-		// FarFromHome: Yo, I can't find my house, you wanna help me out?
-		// LoveSpace: This place is super spacious, good for practicing my swordsmanship!
-		// DislikeCrowded: Is it crowded in here or what!
-		// HateCrowded: Is it crowded in here or what!
-		// LoveBiome: Staying at {BiomeName} reminds me of when I escaped my crew and met Daerel! Best moment of my life!
-		// LikeBiome: I think {BiomeName} is nice, I can hear the birds singing and flowers blooming.
-		// DislikeBiome: It's so cold here, I'm shaking in my boots!
-		// HateBiome: This place sucks!
-		// LoveNPC: "{NPCName} and I are great friends, so living near each other is great!"
-		// LikeNPC: "{NPCName} is cool! I like watching him BLOW THINGS TO SMITHEREENS!"
-		// DislikeNPC: "{NPCName} brings unpleasant memories, and unpleasant smell!"
-		// HateNPC: "{NPCName} will never take my money! NEVER!!"
-		// LikeNPC_Princess: I like {NPCName}.
-		// Princess_LovesNPC: I like {NPCName}.
+		Content: 很好。
+		NoHome: 哟，介意给我一间房子住吗？
+		FarFromHome: 哟，我找不到我的房子了，你想帮我吗？
+		LoveSpace: 这个地方超级宽敞，适合我练剑术！
+		DislikeCrowded: 这里是太挤了还是怎么了！
+		HateCrowded: 这里是太挤了还是怎么了！
+		LoveBiome: 住在{BiomeName}让我想起当时我从海盗团逃走，还遇到了戴雷尔！这是我一生中最美好的时刻！
+		LikeBiome: 我认为{BiomeName}是个好地方，我可以听到鸟儿歌唱，看鲜花盛开。
+		DislikeBiome: 这里太冷了，我穿着靴子都在发抖！
+		HateBiome: 这地方烂透了！
+		LoveNPC: "{NPCName}和我是很好的朋友，所以住得近很好！"
+		LikeNPC: "{NPCName}很酷，我喜欢看他把东西炸成碎片的样子！"
+		DislikeNPC: "{NPCName}给我带来了一些不愉快的回忆与不愉快的气味！"
+		HateNPC: "{NPCName}绝对不能拿我的钱！绝对不能！！"
+		LikeNPC_Princess: 我喜欢{NPCName}。
+		Princess_LovesNPC: 我喜欢{NPCName}。
 	}
 
-	// Census.SpawnCondition: Have a suitable house in a Corruption world, after meeting him at the surface portal after the first night
+	Census.SpawnCondition: 在腐化世界中有一个空房屋，且要求第一天晚上后与其在地表传送门见过面
 }
 
-// Zephos_Intro.DisplayName: Zephos
+Zephos_Intro.DisplayName: 泽弗斯
 
 Android: {
-	// DisplayName: Android Mk.I
+	DisplayName: 机械战士Mk.I
 	// ApidroidName: Apidroid Mk.I
 }
 
-// PrototypeSilver.DisplayName: Prototype Silver Mk.I
-// SlayerSpawner.DisplayName: Slayer Spawner
-// SpacePaladin.DisplayName: Space Paladin Mk.I
-// IrradiatedBehemoth.DisplayName: Irradiated Behemoth
+PrototypeSilver.DisplayName: 白银原型机Mk.I
+SlayerSpawner.DisplayName: 弑君者生成
+SpacePaladin.DisplayName: 太空圣骑士Mk.I
+IrradiatedBehemoth.DisplayName: 辐射巨兽
 // IrradiatedBehemoth_Holo.DisplayName: "{$Mods.Redemption.NPCs.IrradiatedBehemoth.DisplayName}"
-// BlisteredScientist.DisplayName: Blistered Scientist
-// BlisteredFish.DisplayName: Blistered Fish
+BlisteredScientist.DisplayName: 水疱科学家
+BlisteredFish.DisplayName: 水疱鱼
 // BlisteredFish2.DisplayName: "{$Mods.Redemption.NPCs.BlisteredFish.DisplayName}"
-// Blisterface.DisplayName: Blisterface
+Blisterface.DisplayName: 脓疱疮脸
 // Blisterface_Holo.DisplayName: "{$Mods.Redemption.NPCs.Blisterface.DisplayName}"
-// BloatedScientist.DisplayName: Bloated Scientist
-// CraneOperator.DisplayName: Crane Operator
-// JanitorBot.DisplayName: The Janitor
+BloatedScientist.DisplayName: 肿胀科学家
+CraneOperator.DisplayName: 起重机操纵员
+JanitorBot.DisplayName: 清洁工
 // JanitorBot_Cleaning.DisplayName: "{$Mods.Redemption.NPCs.JanitorBot.DisplayName}"
 // JanitorBot_Defeated.DisplayName: "{$Mods.Redemption.NPCs.JanitorBot.DisplayName}"
 // JanitorBot_Holo.DisplayName: "{$Mods.Redemption.NPCs.JanitorBot.DisplayName}"
 // JanitorBot_NPC.DisplayName: "{$Mods.Redemption.NPCs.JanitorBot.DisplayName}"
-// LabSentryDrone.DisplayName: Laboratory Drone
-// MACEProject.DisplayName: MACE Project
+LabSentryDrone.DisplayName: 实验室无人机
+MACEProject.DisplayName: MACE工程
 // MACEProject_Holo.DisplayName: "{$Mods.Redemption.NPCs.MACEProject.DisplayName}"
 // MACEProject_Off.DisplayName: "{$Mods.Redemption.NPCs.MACEProject.DisplayName}"
-// OozeBlob.DisplayName: Ooze Blob
-// OozingScientist.DisplayName: Oozing Scientist
-// ProtectorVolt.DisplayName: Protector Volt
+OozeBlob.DisplayName: 污泥泡
+OozingScientist.DisplayName: 泥化科学家
+ProtectorVolt.DisplayName: 守卫者伏特
 // ProtectorVolt_NPC.DisplayName: "{$Mods.Redemption.NPCs.ProtectorVolt.DisplayName}"
 // ProtectorVolt_Start.DisplayName: "{$Mods.Redemption.NPCs.ProtectorVolt.DisplayName}"
 
 EaglecrestGolem: {
-	// DisplayName: Eaglecrest Golem
-	// BossChecklistIntegration.SpawnInfo: Naturally spawns on the surface during the day, after Eater of Worlds/Brain of Cthulhu is defeated.
+	DisplayName: 鹰冠魔像
+	BossChecklistIntegration.SpawnInfo: 世界吞噬怪/克苏鲁之脑被击败后在地表自然生成。
 }
 
-// EaglecrestGolem_Sleep.DisplayName: Sleeping Stones
-// EaglecrestRockPile.DisplayName: Eaglecrest Rock Pile
+EaglecrestGolem_Sleep.DisplayName: 沉眠石像
+EaglecrestRockPile.DisplayName: 鹰冠岩儡
 
 SkullDigger: {
-	// DisplayName: Skull Digger
-	// BossChecklistIntegration.SpawnInfo: Roams the caverns, seeking revenge...
+	DisplayName: 掘颅者
+	BossChecklistIntegration.SpawnInfo: 游荡在洞穴中，寻求着复仇……
 }
 
 // BabbyDragonBody.DisplayName: "{$Mods.Redemption.NPCs.BabbyDragonHead.DisplayName}"
-// BabbyDragonHead.DisplayName: Star Serpent
+BabbyDragonHead.DisplayName: 星蟒
 // BabbyDragonLeg.DisplayName: "{$Mods.Redemption.NPCs.BabbyDragonHead.DisplayName}"
 // BabbyDragonTail1.DisplayName: "{$Mods.Redemption.NPCs.BabbyDragonHead.DisplayName}"
 // BabbyDragonTail2.DisplayName: "{$Mods.Redemption.NPCs.BabbyDragonHead.DisplayName}"
-// ShadesoulNPC.DisplayName: Shadesoul
-// AncientGladestoneGolem.DisplayName: Ancient Gladestone Golem
-// Blobble.DisplayName: Blobble
-// CavernSkeletonSpawner.DisplayName: Cavern Skeleton Spawner
-// CorpseWalkerPriest.DisplayName: Corpse-Walker Priest
-// DancingSkeleton.DisplayName: Dancing Skeleton
-// DevilsTongue.DisplayName: Devil's Tongue
+ShadesoulNPC.DisplayName: 空洞之魂
+AncientGladestoneGolem.DisplayName: 远古林间石像
+Blobble.DisplayName: 弹弹史莱姆
+CavernSkeletonSpawner.DisplayName: 洞穴埃庇多特骷髅生成
+CorpseWalkerPriest.DisplayName: 行骸祭司
+DancingSkeleton.DisplayName: 跳舞骷髅
+DevilsTongue.DisplayName: 恶魔之舌
 
 EpidotrianSkeleton: {
 	// DisplayName: Epidotran Skeleton
-	// SoulfulPrefix: "Soulful "
-	// GreedyPrefix: "Greedy "
+	SoulfulPrefix: "缚灵 "
+	GreedyPrefix: "贪婪 "
 }
 
-// ForestNymph.DisplayName: Forest Nymph
-// GathicTomb_Spawner.DisplayName: Gathic Tomb Spawner
-// JollyMadman.DisplayName: Jolly Madman
+ForestNymph.DisplayName: 森林仙女
+GathicTomb_Spawner.DisplayName: 加苏墓葬埃庇多特骷髅生成
+JollyMadman.DisplayName: 癫愉狂人
 
 LivingBloom: {
-	// DisplayName: Living Bloom
+	DisplayName: 生命花
 	// FlyeName: Nourished Bloom
 }
 
-// RaveyardSkeleton.DisplayName: Dancing Skeleton
-// RaveyardSkeletonSpawner.DisplayName: Raveyard Skeleton Spawner
-// SkeletonAssassin.DisplayName: Skeleton Assassin
+RaveyardSkeleton.DisplayName: 跳舞骷髅
+RaveyardSkeletonSpawner.DisplayName: 墓地埃庇多特骷髅生成
+SkeletonAssassin.DisplayName: 骷髅刺客
 
 SkeletonDuelist: {
-	// DisplayName: Skeleton Duelist
+	DisplayName: 骷髅决斗者
 	// SpecialName: Cloaked Duelist
 }
 
-// SkeletonFlagbearer.DisplayName: Skeleton Flagbearer
-// SkeletonNoble.DisplayName: Skeleton Noble
-// SkeletonWanderer.DisplayName: Skeleton Wanderer
-// SkeletonWarden.DisplayName: Skeleton Warden
-// SurfaceSkeletonSpawner.DisplayName: Surface Skeleton Spawner
-// VagrantSpirit.DisplayName: Vagrant Spirit
-// BloatedGhoul.DisplayName: Bloated Ghoul
-// BloatedGoldfish.DisplayName: Bloated Goldfish
-// BloatedGrub.DisplayName: Bloated Grub
-// BloatedSwarmer.DisplayName: Bloated Swarmer
-// BobTheBlob.DisplayName: Bob the Blob
-// HazmatBunny.DisplayName: Hazmat Bunny
-// HazmatZombie.DisplayName: Hazmat Zombie
-// MutatedLivingBloom.DisplayName: Mutated Living Bloom
-// NuclearShadow.DisplayName: Nuclear Shadow
-// NuclearSlime.DisplayName: Nuclear Slime
-// RadioactiveJelly.DisplayName: Radioactive Physalia
-// RadioactiveSlime.DisplayName: Radioactive Slime
-// SickenedBunny.DisplayName: Sickened Bunny
-// SickenedDemonEye.DisplayName: Sickened Demon Eye
-// SicklyPenguin.DisplayName: Sickly Penguin
-// SicklyWolf.DisplayName: Sickly Wolf
-// SneezyFlinx.DisplayName: Sneezy Snow Flinx
+SkeletonFlagbearer.DisplayName: 骷髅旗手
+SkeletonNoble.DisplayName: 骷髅贵族
+SkeletonWanderer.DisplayName: 骷髅游荡者
+SkeletonWarden.DisplayName: 骷髅监守者
+SurfaceSkeletonSpawner.DisplayName: 地表埃庇多特骷髅生成
+VagrantSpirit.DisplayName: 游荡灵魂
+BloatedGhoul.DisplayName: 肿胀食尸鬼
+BloatedGoldfish.DisplayName: 肿胀金鱼
+BloatedGrub.DisplayName: 肿胀蚁狮幼虫
+BloatedSwarmer.DisplayName: 肿胀蚁狮蜂
+BobTheBlob.DisplayName: 变异液体人
+HazmatBunny.DisplayName: 防化服兔兔
+HazmatZombie.DisplayName: 防化服僵尸
+MutatedLivingBloom.DisplayName: 突变生命花
+NuclearShadow.DisplayName: 核爆骇影
+NuclearSlime.DisplayName: 核子史莱姆
+RadioactiveJelly.DisplayName: 放射性幽灵水母
+RadioactiveSlime.DisplayName: 放射性史莱姆
+SickenedBunny.DisplayName: 患病兔兔
+SickenedDemonEye.DisplayName: 患病恶魔眼
+SicklyPenguin.DisplayName: 病态企鹅
+SicklyWolf.DisplayName: 病态狼
+SneezyFlinx.DisplayName: 感染雪怪
 // KS3_Start.DisplayName: "{$Mods.Redemption.NPCs.KS3.DisplayName}"
 // Neb_Start.DisplayName: "{$Mods.Redemption.NPCs.Nebuleus.DisplayName}"
 // PZ_Inactive.DisplayName: "{$Mods.Redemption.NPCs.PZ.DisplayName}"
 // IrradiatedBehemoth_Inactive.DisplayName: "{$Mods.Redemption.NPCs.IrradiatedBehemoth.DisplayName}"
 // Blisterface_Inactive.DisplayName: "{$Mods.Redemption.NPCs.Blisterface.DisplayName}"
 // JustANormalToaster.DisplayName: ""
-// Calavia_SS.DisplayName: Kyretha
+Calavia_SS.DisplayName: 凯丽莎
 
 Calavia: {
-	// DisplayName: Calavia
-	// BossChecklistIntegration.SpawnInfo: Appears at the Underground Portal sometime after Skeletron is defeated.
+	DisplayName: 卡拉维亚
+	BossChecklistIntegration.SpawnInfo: 骷髅王被击败后，出现在地下传送门。
 }
 
 // Calavia_Intro.DisplayName: "{$Mods.Redemption.NPCs.Calavia.DisplayName}"
 // Calavia_NPC.DisplayName: "{$Mods.Redemption.NPCs.Calavia.DisplayName}"
 
 Basan: {
-	// DisplayName: Basan
-	// BossChecklistIntegration.SpawnInfo: Appears in the last wave of the Fowl Morning.
+	DisplayName: 波山
+	BossChecklistIntegration.SpawnInfo: 在鸡晓的最后一波出现。
 }
 
-// GhostfireChicken.DisplayName: Ghost-fire Chicken
+GhostfireChicken.DisplayName: 鬼火鸡
 
 Keeper_Soulless: {
 	// DisplayName: "{$Mods.Redemption.NPCs.Keeper.DisplayName}"
@@ -560,7 +560,7 @@ LaughingMaskSmall: {
 }
 
 // LostLight.DisplayName: Lost Light
-// RuhRoh.DisplayName: Giant Mask
+RuhRoh.DisplayName: 巨型面具
 // Shadebug.DisplayName: Shadebug
 // ShadestoneLift.DisplayName: Shadestone Lift
 // ShadestoneLift2.DisplayName: "{$Mods.Redemption.NPCs.ShadestoneLift.DisplayName}"
@@ -577,9 +577,9 @@ LaughingMaskSmall: {
 // Handyman_Fake.DisplayName: The Handyman?
 // TwinfaceSoulless.DisplayName: Twinface Soulless
 // AndroidSitting.DisplayName: "{$Mods.Redemption.NPCs.Android.DisplayName}"
-// SlayerBaseLift.DisplayName: Platform
-// SlayerBaseLift2.DisplayName: Platform
-// SlayerBaseLift3.DisplayName: Platform
+SlayerBaseLift.DisplayName: 平台
+SlayerBaseLift2.DisplayName: 平台
+SlayerBaseLift3.DisplayName: 平台
 // SpiritJoe.DisplayName: Spirit Joe
 
 AncientAutomaton: {
@@ -590,11 +590,11 @@ AncientAutomaton: {
 // AncientAutomaton_Start.DisplayName: "{$Mods.Redemption.NPCs.AncientAutomaton.DisplayName}"
 // StrangeRubble.DisplayName: Strange Rubble
 // NebStanding.DisplayName: "{$Mods.Redemption.TitleCard.Neb.Name}"
-// BloatedClinger.DisplayName: Bloated Clinger
+BloatedClinger.DisplayName: 肿胀爬藤怪
 // BloatedDiggerBody.DisplayName: "{$Mods.Redemption.NPCs.BloatedDiggerHead.DisplayName}"
-// BloatedDiggerHead.DisplayName: Bloated Digger
+BloatedDiggerHead.DisplayName: 肿胀挖掘者
 // BloatedDiggerTail.DisplayName: "{$Mods.Redemption.NPCs.BloatedDiggerHead.DisplayName}"
-// BloatedFaceMonster.DisplayName: Bloated Face Monster
+BloatedFaceMonster.DisplayName: 肿胀脸怪
 // BloodskullGhost.DisplayName: Blood Apparition
 
 GarethGhost: {
@@ -670,10 +670,10 @@ Warden_Faces: {
 // CagedSoul.DisplayName: Caged Soul Piece
 // Marionette_Player.DisplayName: Marionette Cross
 // Chalice_GG.DisplayName: "{$Mods.Redemption.NPCs.Chalice_Intro.DisplayName}"
-// AlrokBridge.DisplayName: Platform
+AlrokBridge.DisplayName: 平台
 // SpiritAutomaton.DisplayName: Spirit Automaton
-// GustMask.DisplayName: Giant Mask
-// Keeper_Soulless_Echo.DisplayName: The Keeper's Echo
+GustMask.DisplayName: 巨型面具
+Keeper_Soulless_Echo.DisplayName: 守夜人的残响
 // Warden_Echo.DisplayName: The Warden's Echo
 // Warden_Echo_Fake.DisplayName: "{$Mods.Redemption.NPCs.Warden_Echo.DisplayName}"
 // KS3_Revival.DisplayName: "{$Mods.Redemption.NPCs.KS3.DisplayName}"
@@ -712,18 +712,18 @@ FoolBoss: {
 // RyoganTimeshifter.DisplayName: Ryogan Timeshifter
 // TimeBubble.DisplayName: Time Bubble
 // FoolBoss_Intro.DisplayName: ""
-// ViciousChicken.DisplayName: Vicious Chicken
-// CorruptChicken.DisplayName: Corrupt Chicken
+ViciousChicken.DisplayName: 猩红鸡
+CorruptChicken.DisplayName: 腐化鸡
 // JohnGrail.DisplayName: John Grail
-// Stage3Scientist.DisplayName: Stage 3 Infected Scientist
-// BrambleTrap.DisplayName: Bramble Trap
+Stage3Scientist.DisplayName: 3级感染的科学家
+BrambleTrap.DisplayName: 蔷薇陷阱
 // SpectralTree.DisplayName: Spectral Tree
 // SoullessCritterSpawner.DisplayName: Soulless Critter Spawner
 // Ghostwing.DisplayName: Ghostwing Butterfly
 // WispBug.DisplayName: Wisp Bug
 // ShadowBlob_Deer.DisplayName: •
 // ShadowBlob_Player.DisplayName: "{$Mods.Redemption.NPCs.ShadowBlob_Deer.DisplayName}"
-// SpiritRyoganLady.DisplayName: Old Spirit Lady
+SpiritRyoganLady.DisplayName: 老魂女士
 // EmeraldKnight_SS.DisplayName: "{$Mods.Redemption.NPCs.EmeraldKnight.DisplayName}"
 // AbyssLevi_Body.DisplayName: Abyssal Leviathan
 // AbyssLevi_Tail.DisplayName: Abyssal Leviathan
@@ -752,27 +752,27 @@ VoidVentriloquist: {
 // VV_PuppetCross.DisplayName: "{$Mods.Redemption.NPCs.SoullessMarionette_Cross.DisplayName}"
 // VV_PuppetCage.DisplayName: Puppetina
 // VV_KingPuppet.DisplayName: King Puppet
-// VV_Platform.DisplayName: Platform
+VV_Platform.DisplayName: 平台
 
 OS: {
-	// DisplayName: 4th Omega Prototype
+	DisplayName: 第四欧米伽原型机
 	// TrueName: Omega Slayer
 	// P3Name: Omega Slayer..?
 	// CloneName: An Omega Slayer Clone
 
 	BossChecklistIntegration: {
 		// SpawnInfo: Use an [i:Redemption/OmegaTransmitter] at night. It will be ready on the next night after Nebuleus is defeated.
-		// EntryName: 4th Omega Prototype
+		EntryName: 第四欧米伽原型机
 	}
 }
 
 // OS_Ragnos_Choking.DisplayName: Squire
 // OSStart.DisplayName: ""
 // VV_PlayerCross.DisplayName: Marionette Cross
-// Forret.DisplayName: Forret
-// MoonflareSkeleton.DisplayName: Moonflare Caster
+Forret.DisplayName: 鹿角雪貂
+MoonflareSkeleton.DisplayName: 月辉投射者
 // SunkenCaptain_SS.DisplayName: "{$Mods.Redemption.NPCs.SunkenCaptain.DisplayName}"
-// SunkenCaptain.DisplayName: Sunken Captain
+SunkenCaptain.DisplayName: 沉没船长
 // SunkenDeckhand_SS.DisplayName: Sunken Deckhand
 // SunkenParrot_SS.DisplayName: Sunken Parrot
 // Ragnos.DisplayName: Squire
@@ -835,8 +835,8 @@ DemonBartender: {
 }
 
 Noza_Sitting: {
-	// DisplayName: Noza, Tamer of Evil
-	// ShortName: Noza
+	DisplayName: 邪恶驯服者，诺扎
+	ShortName: 诺扎
 }
 
 Noza: {
@@ -846,7 +846,7 @@ Noza: {
 
 	BossChecklistIntegration: {
 		// SpawnInfo: Complete all quests given by Eymen in the Templar Camp.
-		// EntryName: Noza
+		EntryName: 诺扎
 	}
 }
 
@@ -890,7 +890,7 @@ HollowfireDemon: {
 
 NozasCage: {
 	// DisplayName: Cage of Hubris
-	// ShortName: Noza
+	ShortName: 诺扎
 }
 
 // DemonSeal.DisplayName: Demonic Seal
@@ -910,14 +910,14 @@ NozasCage: {
 // SpiritSheep.DisplayName: Spirit Sheep
 // CinderWitness.DisplayName: Cinder Witness
 // Eymen_Spirit.DisplayName: Eymen's Echo
-// EymenGrave_NPC.DisplayName: ...
+EymenGrave_NPC.DisplayName: ……
 // AnglonTemplar_Bobert_BestiaryDummy.DisplayName: Bobert
 // AnglonTemplar_David_BestiaryDummy.DisplayName: Demon Slayer David
 // AnglonTemplar_Reid_BestiaryDummy.DisplayName: Reid
 // RK_BackObjects.DisplayName: ""
 // OS_Start.DisplayName: ???
-// OS_Magnet.DisplayName: Energy Magnet Drone Mk.I
-// OS_MissileDrone.DisplayName: Missile Drone Mk.I
+OS_Magnet.DisplayName: 磁能无人机Mk.I
+OS_MissileDrone.DisplayName: 导弹无人机Mk.I
 // Springlet.DisplayName: Springlet
 // KeepGuardian.DisplayName: Keep Guardian
 // GoldbellyFrog.DisplayName: Goldbelly Frog
@@ -943,14 +943,14 @@ RyoganTimeshifter_Sitting: {
 // KeepGuardian_SS.DisplayName: "{$Mods.Redemption.NPCs.KeepGuardian.DisplayName}"
 // AbyssStingerNPC.DisplayName: Abyss Stinger
 // InkEel.DisplayName: Ink Eel
-// OS_GirusTalk.DisplayName: Gift Drone
+OS_GirusTalk.DisplayName: 礼物无人机
 
 ObsidianWatcher: {
 	// DisplayName: Obsidian Watcher
 	// BossChecklistIntegration.SpawnInfo: Found in the underworld's Blazing Bastion.
 }
 
-// AncientStatueTile_TimeMother_NPC.DisplayName: ...
+AncientStatueTile_TimeMother_NPC.DisplayName: ……
 // DaerelUnconscious.DisplayName: 戴雷尔
 
 Noza_NPC: {

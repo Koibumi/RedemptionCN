@@ -1,51 +1,51 @@
 NewbIntro: {
-	// 1: What do you think, Jo-
-	// 2: Who are you?!
-	// 3: Where am I?
+	1: 你怎么看，乔？
+	2: 你是谁？！
+	3: 我在哪？
 	// 4: Heyo![1] Want to be friends?
 }
 
 TreebarkDryad: {
-	// 1: Now,[0.1] now.[0.5] Watch where you swing that axe of yours...[1] I don't want you chopping down any of my friends.
-	// 2: "It will do no good,[0.1] young "
-	// 3: man
-	// 4: lady
-	// 5: .[0.5] We bring no harm to you.[1] Chopping us down will only bring bad omens.
+	1: 停，[0.1]停。[0.5]看清楚你在往哪里挥斧子……[1]我不想让你砍了我的朋友们。
+	2: 这样不好，[0.1]
+	3: 年轻人
+	4: 小姐
+	5: 。[0.5]我们不会伤害你的。[1]砍杀我们只会带来厄兆。
 }
 
 DaerelIntro: {
-	// 1: Woah!
-	// 2: Ow, my head hurts..
-	// 3: Hey Zephos,[0.1] do you know where we are?
-	// 4: "[@a]Uh..[0.5] Zephos?"
-	// 5: "[@b]Oh, hi there![0.1] Didn't notice you."
-	// 5Chicken: "[@b]Oh, a chicken![0.1] With a crown?[0.5] How odd."
-	// 6: You haven't seen my friend around here,[0.1] have you?
+	1: 哇！
+	2: 哦，头好痛……
+	3: 喂，泽弗斯，[0.1]你知道我们在哪吗？
+	4: "[@a]嗯…[0.5]泽弗斯？"
+	5: "[@b]哦，那边的人！[0.1]刚才没注意到！"
+	5Chicken: "[@b]哦，一只鸡！[0.1]还戴着王冠？[0.5]太奇怪了。"
+	6: 你在这附近没看到我朋友，[0.1]对吧？
 	// 6Chicken: Where did Zephos go?
-	// 7: Guess he didn't jump in.[0.5] Oh well,[0.1] I'll head back to get him.
-	// 8: You'll have a place for me to stay a while if I come back,[0.1] right?
-	// 8Chicken: Weird,[0.1] it's almost like you can understand me...[0.5] Oh well,[0.1] back in I go!
+	7: 我猜他没有跳进来。[0.5]啊，好吧，[0.1]我回去接他。
+	8: 如果我能回来的话，你会有地方让我住一段时间的，[0.1]对吧？。
+	8Chicken: 奇怪，[0.1]你好像能明白我的意思…[0.5]好吧，[0.1]我先回去了！
 }
 
 ZephosIntro: {
-	// 1: WAH!
-	// 2: Jeez,[0.1] bad landing.
-	// 3: Ey Daerel,[0.1] know where we are?
-	// 4: "[@a]Uh..[0.5] Daerel?"
-	// 5: "[@b]Oh,[0.1] hey there![0.1] Didn't notice you."
-	// 5Chicken: "[@b]Oh sweet![0.1] A chicken wearing a crown!"
-	// 6: You haven't happened upon a boy cloaked in black,[0.1] have you?
-	// 7: Guess he didn't jump in.[0.5] Oh well![0.1] I'll head back to get him.
-	// 8: I'll come back once I find him,[0.1] so ya better have a place for us to stay!
+	1: 哇啊！
+	2: 哎呀，[0.1]摔得真狼狈。
+	3: 欸，戴雷尔，[0.1]你知道我们在哪吗？
+	4: "[@a]呃……[0.5]戴雷尔？"
+	5: "[@b]哦，[0.1]那边的人！[0.1]刚才没注意到！"
+	5Chicken: "[@b]哇，太酷啦！[0.1]一只戴着王冠的鸡！"
+	6: 你有在附近看到一个穿着黑衣服的男孩吗，[0.1]有吗？
+	7: 我猜他没有跳进来。[0.5]唉，行吧！[0.1]我回去接他。
+	8: 我找到他就立即回来，[0.1]所以你最好有个给我们住的地方！
 }
 
 Erhan: {
 	Intro: {
-		// 1: Great heavens!!
-		// 2: Doth thine brain be stuck in a well!?
-		// 3: To summon a demon,[0.1] so close to my land...[0.5] 'Tis heresy!
-		// 4: "[@b]Repent![0.5] Repent for thy sins!"
-		// 5: "[@c]Lest I smack'eth thine buttocks with the Hand of Judgement!"
+		1: 天哪！！
+		2: 你脑子卡井里了吗！？
+		3: 召唤了一只恶魔，[0.1]还离我的领地这么近……[0.5]异端！
+		4: "[@b]忏悔！[0.5]为你的罪过忏悔！"
+		5: "[@c]免得让我用审判之手打你的屁股！"
 		// 6: Thou wish'eth to square up!?[0.5][@j] Very well then,[0.3] {0} commence the smack'eth'ening!
 		// 6Ext: let us
 		// 6Ext2: "[@c]lettuce[1][@j]"
@@ -58,29 +58,29 @@ Erhan: {
 	}
 
 	Resummon: {
-		// Normal: CEASE!
+		Normal: 停下！
 
 		Underworld: {
-			// 1: CEA-
-			// 2: ...[1] A-[0.1]are we in...
-			// 3: "[@j]Why didst thou summon me here!?[0.5] I dareth not fight in such demonic lands!!"
-			// 4: Farewell!
+			1: 停——
+			2: ……[1]啊……[0.1]我们在哪……
+			3: "[@j]你为什么把我召唤到这里！？[0.5]我可不会在这样的恶魔之地战斗！！"
+			4: 永别了！！
 		}
 	}
 
 	Interval: {
-		// 1: Huzzah! [0.5]*pant*[0.5] A shield!
-		// 2: But alas,[0.1] this shield is useless against a blade!
+		1: 哈哈！[0.5]*喘息*[0.5]一个护盾
+		2: 可惜，唉，[0.1]这个盾对剑刃是无效的！
 		// 3: *pant* *pant*[0.5] Alright'eth![0.5] I have regained my breath.[0.5] Have at thee!
 	}
 
 	Interaction: {
-		// Egg: Thou shall not egg a priest!
-		// Grenade1: Oh...[0.5] So that is how it's used'eth...
-		// Grenade2: What in God's name!?
-		// Bible1: How dare'eth![0.1] Doth thou use the sacred texts against me!?
-		// Bible2: Cease this boondoggling bible betrayal!
-		// BJustice: Expel my father's weapon from thy grasp'eth this instant!
+		Egg: 不许对牧师扔鸡蛋！
+		Grenade1: 哦……[0.5]所以这玩意儿该这样用……
+		Grenade2: 怎么回事？！
+		Bible1: 大胆！[0.1]你要用圣经来对付我？！
+		Bible2: 停止对圣经的徒劳亵渎！
+		BJustice: 快点把我父亲的武器交出来！
 		// Keeper1: Thou'rt summoning demons AND undead!?[0.5] I've had'eth enough of thee!
 		// Keeper2: First a demon,[0.1] now an undead'st!?[0.5] This is getting ridiculous!!
 		// Keeper3: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH!!
@@ -88,44 +88,44 @@ Erhan: {
 	}
 
 	Defeat: {
-		// 1: I foresee my defeat creeping up on me.
-		// 2: Well...
-		// 3: If all else fail'eth...
-		// 4: Grenade.
-		// 5: "[@g]How doth one use this thing?[@h]"
+		1: 我预见到我的失败正在步步逼近。
+		2: 好吧……
+		3: 如果其他的手段都对你无效……
+		4: 手榴弹。
+		5: "[@g]这东西怎么用？[@h]"
 		// TemplarCamp4: Flee!
 	}
 
 	Choice: {
 		// 1: It would[0.1] appear'eth,[0.3] I have lost.
-		// 2: If,[0.3] mayhaps you shan't[0.1] spare my life...
+		2: 可能，[0.3]你并不会[0.1]饶我一命……
 		// 3: Send our Hallowed Knight[0.3] my regards.
-		// 4: Well...[0.5] 'Til we meet again!
+		4: 好……[0.5]下次再见。
 	}
 }
 
 ErhanS: {
-	// Funny: GOD IS REAL AND HE SENT ME BACK TO KICK YOUR ASS.
+	Funny: 上帝是确确实实真实存在的！！！他派我回来踢你的屁股！！！！！
 	// 1: Thou may inquire,[0.1] how have I returned...
 	// 2: I am but the holiest of men,[0.1] thus Grace has returned me to beat thine buttocks once more!
-	// 3: Guess whom'st've's back!
+	3: 猜猜谁回来了！
 }
 
 Keeper: {
-	// 1: Thank...
-	// 2: You...
+	1: 谢谢……
+	2: 你……
 }
 
 SkullDigger: {
-	// Fight1: Mistress Octavia,[0.1] are you harmed?
-	// Fight2: My lady,[0.1] you need not worry,[0.1] I shall crush this vermin.
-	// Fight3: Prepare to reap what you sow...
-	// Fight4: I have finally found you,[0.1] vermin..
-	// Defeat1: My dear mistress,[0.1] I have failed you.
-	// Defeat2: It seems our torment stays eternal.
+	Fight1: 奥克塔微娅太太，[0.1]您受伤了吗？
+	Fight2: 夫人，[0.1]您不用担心，[0.1]我会消灭这些歹徒的。
+	Fight3: 准备好自食恶果吧……
+	Fight4: 我终于找到你了，[0.1]蟊贼…
+	Defeat1: 我亲爱的女主人，[0.1]我让您失望了。
+	Defeat2: 或许我们的痛苦将永远存在。
 	// DefeatSaved1: ... She's...[0.5] been freed...
-	// 1: Thank...
-	// 2: You...
+	1: 谢谢……
+	2: 你……
 	// Fading1: I..[0.2] may have underestimated this place..
 	// Fading2: To think..[0.2] even a spirit is not safe here..
 	// Fading3: I..[0.3] am fading..
@@ -133,64 +133,64 @@ SkullDigger: {
 }
 
 TBotIntro: {
-	// Normal1: AH!
-	// Normal2: ...I-[0.1]I thought you were someone else.[0.5] Sorry about that.
-	// Normal3: Anyways,[0.1] hello.[0.5] I'm Adam,[0.1] and I'm an Android originating from a faraway snowy wasteland.
-	// Normal4: "[@b]Seeing as I won't be returning to that frozen hell for a good while,[0.1] mind if I stay here?[0.5] I assume you've some shelter to stay at."
-	// Normal5: ...The resemblance between them is uncanny...
-	// Robot1: HUH?
-	// Robot2: How-[0.1] Wh-[0.1] I-
-	// Robot3: *Sigh*[0.1] I wasn't expecting to see the likes of us here.
-	// Robot4: Not going back there now.[0.5] Since you're here and not there,[0.1] I can safely assume you're not with Her..?
-	// Robot5: "[@a]...Alright.[0.5] We can safely ignore each other then."
-	// Chicken1: Ah!
-	// Chicken2: A chicken..?
-	// Chicken3: You look like you actually understand what I'm saying.[0.5] That's surprising.
-	// Chicken4: I,[0.1] uh,[0.1] will be staying here for the time being.[0.5] I hope you'll be fine with that.
-	// Chicken5: I'm taking that cluck as an affirmative...
-	// Warhead1: Ah,[0.1] I should caution if you choose to detonate that...
-	// Warhead2: Radiation is a serious hazard for humans like you,[0.1] but an avoidable one.
-	// Warhead3: If you see a glowing blue material near the crater,[0.1] don't get too close.[0.5] That'd be Plutonium.
-	// Warhead4: A Geiger-Muller will warn you of irradiated areas,[0.2] and if you do get sick,[0.1] take a Radiation Pill as soon as possible.
-	// Warhead5: .[0.1].[0.1].[0.1]Personally,[0.1] I'd advise against detonating it in the first place.
+	Normal1: 啊！
+	Normal2: ……我-[0.1]我以为你是那些人。[0.5]抱歉。
+	Normal3: 不管怎么说，[0.1]你好。[0.5]我是亚当，[0.1]我是一个来自遥远的雪域废土的机器人。
+	Normal4: "[@b]看来我有很长一段时间都不会回到那个冰冷的炼狱了，[0.1]介意我留在这里吗？[0.5]我想你有可以给我住的地方。"
+	Normal5: ……他们之间的相似之处令人难以置信……
+	Robot1: 哈啊？
+	Robot2: 怎么会-[0.1]为什-[0.1]我-
+	Robot3: *叹息*[0.1]我没想到会在这看到我们的同类。
+	Robot4: 现在回不去了。[0.5]既然你在这边不在那边，[0.1]那我可以放心地认为你没有站在她那边……对吧？
+	Robot5: "[@a]……好吧。[0.5]我们可以放心地互相无视了。"
+	Chicken1: 啊！
+	Chicken2: 一只…鸡？
+	Chicken3: 你看起来似乎真能明白我在说什么。[0.5]真是令人惊讶。
+	Chicken4: 我，[0.1]呃，[0.1]我会暂时住在这里，[0.5]希望你能接受。
+	Chicken5: 我觉得你“咯咯”叫应该是肯定吧…
+	Warhead1: 呃，[0.1]如果你想引爆那东西，我劝你慎重。
+	Warhead2: 辐射对你的同类来说是非常严重的威胁，[0.1]但这是可以避免的。
+	Warhead3: 如果你在弹坑附近看到一种发光的蓝色物质，[0.1]不要靠得太近[0.5]那是钚。
+	Warhead4: 盖格辐射计会提醒你辐射区域，[0.2]如果你真的染上了辐射病，[0.1]就立即服用辐射药丸。
+	Warhead5: .[0.1].[0.1].[0.1]就我个人而言，[0.1]我建议一开始就不要引爆它。
 }
 
-// SoI: A portal to another world has opened!
+SoI: 通往另一个世界的传送门打开了！
 
 Calavia: {
 	Fight: {
-		// Defeat1: Taborti! Taborti![0.2] I yield! I yield!
-		// Defeat2: Grant me mercy!
-		// Defeat3: "[0.2] Call your servants off!"
-		// Mercy1: You understood?[0.2] So you aren't a khru?
+		Defeat1: Taborti！Taborti！[0.2]我投降！我投降！
+		Defeat2: 饶了我吧！
+		Defeat3: "[0.2]快让您的仆从走开"
+		Mercy1: 你能理解？[0.2]所以说你不是khru？
 		// Mercy1Chicken: You understood?[0.2] So you aren't a weird chicken khru?
-		// Mercy2: Apologies for the startled reaction,[0.1] I never expected to meet a khen here.
+		Mercy2: 反应这么惊恐真是对不起，[0.1]我没想到能在这里遇到khen。
 		// Mercy2Chicken: Apologies for the startled reaction,[0.1] I never expected to meet a...[0.2] live chicken here.
-		// Mercy3: I am actually in need of some assistance,[0.1] I'll explain more by the portal.
+		Mercy3: 实际上，我需要一些帮助，[0.1]我到传送门那边再解释吧。
 	}
 
 	Talk: {
-		// 1: Oi!
-		// 2: I wouldn't take that spirit back to Arum if I were ya.
-		// 3: And why would that be?
-		// 4: Forgive my bluntness,[0.1] but the barons of Arum are nothing but rancorous demons.
-		// 5: "[@b]Excuse me?[0.5] I haven't seen a single droplet of malice from them,[0.1] and I've been workin' with them for years!"
-		// 6: As have I...[0.3][@c][@d] in a more direct sense.[0.5][@g] Just trust me lassie,[0.1] break free Kyretha's spirit.[0.5] Let her truly rest.
-		// 7: To doubt the wisdom of a liberated spirit would be most imprudent.
-		// 8: .[0.1].[0.1].[0.5] [@e]Gorhal'on.[0.5][@f] Taborti.[0.6] I'll free it after I go through the portal.
-		// 9: Is that a promise?
+		1: 喂！
+		2: 如果我是你，我才不会把那个灵魂带回阿鲁姆。
+		3: 为什么呢？
+		4: 请原谅我的直率，[0.1]但是阿鲁姆的男爵不过是一群心怀怨恨的恶魔。
+		5: "[@b]你说什么？[0.5]我之前没有从他们身上看到过一丝一毫的恶意，[0.1]我和他们共事多年了！"
+		6: 我也是……[0.3][@c][@d]更直白的说吧。[0.5][@g]相信我，姑娘，[0.1]解放凯莉莎的灵魂。[0.5]让她真正安息。
+		7: 怀疑一个自由灵魂的智慧真的是最轻率的事情。
+		8: 。[0.1]。[0.1]。[0.5][@e]Gorhal'on。[0.5][@f]Taborti。[0.6]我会在我穿过传送门后释放它。
+		9: 这是承诺吗？
 		// 10: Bi'oruen.
-		// 11: Very well.
+		11: 很好。
 	}
 }
 
 AndroidScan: {
-	// Human: Human
-	// Robot: Robot
-	// Chicken: Chicken
-	// Scan: " scanned..."
-	// Unknown: Unknown entity
-	// Target: Target
+	Human: 人类
+	Robot: 机器人
+	Chicken: 鸡
+	Scan: " 已扫描……"
+	Unknown: 未知实体
+	Target: 已锁定
 }
 
 KS3: {
@@ -210,53 +210,53 @@ KS3: {
 	}
 
 	HeadHologram: {
-		// 1: Hey,[0.1] get lost.
-		// 2: "[@f1]You really aren't worth my time,[0.1] ya know."
-		// 3A: So stop bothering me,[0.1] I have a certain android I need to 'lecture'.
-		// 3B: So stop bothering me,[0.1] I don't care about you.
-		// 3C: So stop bothering me and we can all go about our day.
-		// 3D: So stop bothering me and leave me to my 4D chess.
-		// 4: "[@f0]I'll beat you up if you annoy me again."
+		1: 嘿，[0.1]别来烦我。
+		2: "[@f1]你真的不值得我浪费时间，[0.1]你应该明白"
+		3A: 不要再来烦我了，[0.1]我有个机器人需要“教训”。
+		3B: 不要再来烦我了，[0.1]我压根不在乎你。
+		3C: 不要再来烦我了，我们各自做自己的事情行吗。
+		3D: 不要再来烦我了，让我下一会4D象棋。
+		4: "[@f0]再来烦我我可要揍你了"
 	}
 
-	// ScannerUnimportant: TARGET UNIMPORTANT...
+	ScannerUnimportant: 目标无关紧要...
 
 	Intro: {
-		// DroneBreak: Did you seriously just destroy my drones?
-		// DroneIfChicken: Alright listen here you little chicken nugget.
-		// DroneIfRobot: Alright listen here you little scrap of metal.
-		// DroneHuman: Alright listen here you little fleshbag.
-		// NoDroneIfRobot: Ah,[0.1] this little scrap of metal decided to save me the trouble of finding it.
-		// NoDroneIfChicken: Ah,[0.1] this little chicken nugget decided to save me the trouble of finding it.
-		// NoDroneIfHuman: Ah,[0.1] this little fleshbag decided to save me the trouble of finding it.
-		// Start: Eh,[0.1] not like I got a shortage of them,[0.1] but I'm still gonna blast ya for it!
-		// StartGood: I warned you,[0.1] so don't go crying to your mummy when I crush you into the ground!
-		// StartSSR: Do you understand how annoying it is to be spam-pinged by my units because of your trigger-happy arse?[1] Maybe I should teach you a lesson!
-		// StartEvil: You were on my hitlist,[0.1] so lets skip the small talk and get on with it!
+		DroneBreak: 你真把我的无人机摧毁了？
+		DroneIfChicken: 好吧，听着，你这小鸡块。
+		DroneIfRobot: 好吧，听着，你这小废铁。
+		DroneHuman: 好吧，听着，你这个小混蛋。
+		NoDroneIfRobot: 啊，[0.1]这小废铁决定帮我省去找它的麻烦。
+		NoDroneIfChicken: 啊，[0.1]这个小鸡块决定帮我省去找它的麻烦。
+		NoDroneIfHuman: 啊，[0.1]这个小肉包决定帮我省去找它的麻烦。
+		Start: 呃，[0.1]我倒并不缺它们，[0.1]但我还是要为此揍你一顿！
+		StartGood: 我先前警告过你，[0.1]所以当我把你压碎地上的时候，不要去找妈妈哭！
+		StartSSR: 你知道被我的部队发垃圾邮件有多烦吗？就因为你这个好战的混蛋。[1]也许我该给你一个教训！
+		StartEvil: 你在我的黑名单上，[0.1]所以少说废话，开始吧！
 		// KeeperDowned1: "[@b0][@h0]事实上……[0.5]你就是那个和守夜人战斗的人，对吧！"
 		// KeeperDowned2: "[@h2]那本是我的任务！"
 		// KeeperDowned3: "[@h0]太好了，[0.1]这下我更有理由把你打成灰了！"
 	}
 
 	PlayerKilled: {
-		// 0: "[@h4]Uh...[1] I wasn't expecting you to just explode like that."
-		// 1: I'll...[0.2] uh...
-		// 2: "[@h3]Could've sworn you died...[1][@h4] Must be some sort of magic of this place."
-		// 3G: "[@h0]On the upside,[0.1] I didn't just kill a person.[1][@h1] On the downside,[0.1] you chose to waste your time annoying me again."
-		// 3B: "[@h1]No matter,[0.1] I have a mission to do.[1][@h3] I'll figure out how to defeat you for good soon enough."
+		0: "[@h4]呃…[1] 我没想到你就这样爆炸了。"
+		1: 我要…[0.2] 呃…
+		2: "[@h3]我差点以为你死了…[1][@h4] 这地方肯定有什么魔法。"
+		3G: "[@h0]好消息是，[0.1]我没有杀人。[1][@h1] 坏消息是，[0.1] 你又来烦我了。"
+		3B: "[@h1]没关系，[0.1]我还有任务要做，[1][@h3]我很快就会找到彻底打败你的办法的。"
 	}
 
 	Resummon: {
-		// Downed1: "[@h1]Why must you summon me again?"
-		// Downed2: "[@h2]Could you maybe possibly probably potentially LEAVE ME ALONE?"
-		// Downed3: "[@h1]Really,[0.1] a rematch?[0.5] Fine."
-		// Downed4: "[@h1]Why don't you go preemptively die and save me the effort."
-		// Downed5: "[@h4]What?[0.5] Do you want to fight me again?"
-		// 1: "[@h3]You keep on coming back..."
-		// 2: Ready for a rematch?
-		// 3: Welp,[0.1] time to win again!
-		// 4: Still wanna fight?
-		// 5: "[@h3]You're quite a resilient fellow..."
+		Downed1: "[@h1]为什么要再次召唤我？"
+		Downed2: "[@h2]你能不能让我一个人静静！？"
+		Downed3: "[@h1]真的，[0.1]再来一次？[0.5]好。"
+		Downed4: "[@h1]你为什么不先发制人地去死，省得我费力气。"
+		Downed5: "[@h4]什么？[0.5]你想再和我打一场吗？"
+		1: "[@h3]你又回来了…"
+		2: 准备好再来一次了吗？
+		3: 好了，[0.1]这下又要赢了！
+		4: 还想打架？
+		5: "[@h3]你还挺有韧性的……"
 		// Many1: "[@h3]You really don't have to keep doing this..."
 		// Many2: "[@h3]You can stop calling me anytime,[0.1] ya'know."
 		// Many3: "[@h3]I don't know if I should feel bad at this point..."
@@ -270,86 +270,86 @@ KS3: {
 	}
 
 	Interval1: {
-		// Effort1: What a nuisance.[1] It would seem my Auto-Shield is ineffective to your attacks.
-		// Effort2: What a nuisance.[1] Your petty projectiles are going through my Auto-Shield.
-		// Effort3: What a nuisance.[1] You are only wasting both of our efforts here.
-		// RunAway: Why'd you summon me if you're just gonna run away the entire time?
-		// End: Might as well blow you to pieces with a few missiles.
+		Effort1: 真讨厌。[1]看来我的自动护盾对你的攻击无效。
+		Effort2: 真讨厌。[1]你的小射弹打穿了我的自动护盾。
+		Effort3: 真讨厌。[1]你这是在浪费我们俩的精力。
+		RunAway: 如果你打算一直逃跑，为什么还要召唤我？
+		End: 不如用几枚导弹把你炸成渣。
 	}
 
 	Interval2: {
-		// StartIfRobot: This rusty little tincan is more persistent than I thought...
-		// StartIfChicken: The concept of losing to a chicken does not bode well with me...
-		// StartIfHuman: You pack more of a punch than I thought for such a small fleshbag...
-		// Ranged: You like shooting things,[0.1] correct?[0.5] Well try shooting me now.
-		// Normal: Go ahead,[0.1] shoot me if you can.
-		// Joke1: "[@h3]I might even have to take you seriously..."
-		// Joke2: "[@h0]PAH![0.5] What a joke!"
+		StartIfRobot: 这个生锈的小罐头比我原想的更顽固……
+		StartIfChicken: 输给一只鸡对我来说可不是什么好兆头……
+		StartIfHuman: 这么一个小肉包的拳头居然比我想象的大这么多……
+		Ranged: 你喜欢射击，[0.1]对吧？[0.5]那现在就试着对我射击吧。
+		Normal: 来吧，[0.1]有本事就对我射击。
+		Joke1: "[@h3]我甚至可能不得不开始认真对待你……"
+		Joke2: "[@h0]呸！！！[0.5]开什么玩笑！！！"
 	}
 
 	Interval3: {
-		// 1: This is getting ridiculous![0.5] Shouldn't you be getting tired?
-		// 2: "[@h3]*Ahem*[1] Your persistence is admirable,[0.1] I'll give you that."
-		// 3: "[@h2]But you better realise I'm hardly trying.[1][@h1] I ain't bluffing either."
+		1: 越来越荒谬了！[0.5]你还没感觉到累吗？
+		2: "[@h3]*咳咳*[1]你的毅力令人钦佩，[0.1]我会把那交给你的。"
+		3: "[@h2]但你最好意识到我几乎没费半毛钱力。[1][@h1]我这也不是虚张声势。"
 	}
 
 	Interval4: {
-		// Stop: If you stop attacking,[0.1] I'll go back to more [0.1]IMPORTANT[0.1] business.
-		// RunAway: You've just been flying away the entire fight.[1] Seriously.
-		// Normal: I'm too tired to get mad about this nonsense.
-		// Alright: Alright alright alright!
-		// Draw1: "[@h1]We'll...[0.5] call it a draw then."
-		// Draw2: "[@h2]If you agree to stop,[0.1] I'll go back to more [0.1]IMPORTANT[0.1] business."
-		// Draw3: "[@h3]But,[0.1] if you so choose,[0.1] we can continue...[1] Be wary of your decision."
+		Stop: 如果你停止攻击，[0.1]我会回到更[0.1]重要的[0.1]事情上。
+		RunAway: 在整场战斗里你一直都在逃跑。[1]说真的。
+		Normal: 我太累了，不想为这些废话生气。
+		Alright: 好吧好吧好吧！
+		Draw1: "[@h1]我们就……[0.5]算是平局了。"
+		Draw2: "[@h2]如果你同意停战，[0.1]我会回到更 [0.1]重要的[0.1]事情上。"
+		Draw3: "[@h3]但，[0.1]如果你想，[0.1]我们也可以继续……[1]考虑好你的选择。"
 	}
 
 	Spare: {
-		// Accept: Tie it is then.[1] Now don't distract me again.
+		Accept: 好吧，[1]别再让我分心了。
 		// AcceptMany: Finally![1] Good job annoyance,[0.2] knew you could do it.[1] Now don't distract me again.
-		// Adios: "[@h1]Adios,[0.1] dingus."
+		Adios: "[@h1]再见，[0.1]小玩意儿。"
 	}
 
 	Continue: {
-		// Accept: I see how it is...
-		// Overclock1: Once again,[0.1] you really are eager to win...
-		// Overclock2: I'm disappointed I actually have to overclock this vessel...
-		// Overclock3: ... [@b2]I guess you like doing things the hard way.
-		// IfRobot: ... And for a heap of scrap no less.
-		// IfChicken: ... And for what?[0.5] A bloody chicken!?
-		// IfHuman: ... And for an annoying brat no less.
-		// Overclock4: "[@h1]Your intentions are vague,[0.2][@h3] but just know this..."
-		// Overclock5: There are morons beyond your little world that could wipe you out with a sneeze...
-		// Overclock6: "[@h1]So if you seek to conquer,[0.1] destroy,[0.1] kill,[0.2] or whatever..."
-		// Overclock7: "[@ov][@b1]... I would strongly reconsider."
-		// Overclock4Alt: "[@h1]This vessel was never made for combat."
-		// Overclock5Alt: I understand you want me to go all out,[0.1] but just know this...
-		// Overclock6Alt: If I get too damaged,[0.1] the others will know.
-		// Overclock7Alt: "[@ov][@b1]Now let's begin."
-		// Begin: "[@h0]Just so we're clear,[0.1] you asked for this.[@c]"
-		// Begin2: "[@h0][@ov]Let's begin.[@c]"
-		// OverclockBreak1: D'ah![0.1] Why can't I do this?
-		// OverclockBreak2: They'd be able to deal with you just fine,[0.1] so why can't I?!
-		// OverclockEnd1: "[@b3]Enough.[0.5] ENOUGH.[@b0]"
-		// OverclockEnd2: No need to humiliate me more than you already have.
-		// OverclockEnd3: You win,[0.1] fair and square.[1] Now leave me be already.
-		// OverclockEnd4: I'll need to repair this vessel again,[0.5] as if I'm not dealing with enough already.
-		// OverclockEnd5: Begone from my sight.
+		Accept: 我明白了……
+		Overclock1: 又来一次，[0.1]你真的很渴望胜利……
+		Overclock2: 我很失望，我不得不对这副身体进行超频……
+		Overclock3: ……[@b2]我猜你喜欢用更难的方法解决问题。
+		IfRobot: ……居然只是为了一堆废铁。
+		IfChicken: ……为了什么？[0.5]为了一只该死的鸡！？
+		IfHuman: ……居然只是为了一个讨厌的小鬼。
+		Overclock4: "[@h1]你的意图模糊不清，[0.2][@h3]但你只需要知道…"
+		Overclock5: 在你的小世界之外，有些实力强大的蠢货只要打个喷嚏就能把你抹杀…
+		Overclock6: "[@h1]要是你想去征服，[0.1]毁灭，[0.1]屠戮，[0.2]或是什么其他东西…"
+		Overclock7: "[@ov][@b1]我劝你三思而后行。"
+		Overclock4Alt: "[@h1]这副机体并非为战斗而生。"
+		Overclock5Alt: 我知道你想逼我使出全力，[0.1]但你只需知道…
+		Overclock6Alt: 如果我受到重创，[0.1]那些蠢货会感受到的。
+		Overclock7Alt: "[@ov][@b1]现在，让我们开始吧。"
+		Begin: "[@h0]我们先说清楚，[0.1]是你要求这么做的。[@c]"
+		Begin2: "[@h0][@ov]开始吧。[@c]"
+		OverclockBreak1: 啧！[0.1]为什么我做不到？
+		OverclockBreak2: 他们都能轻易地解决你，[0.1]为什么我做不到？！
+		OverclockEnd1: "[@b3]够了。[0.5]已经够了。[@b0]"
+		OverclockEnd2: 你已经够让我难堪了，别再雪上加霜了。N
+		OverclockEnd3: 你赢了，[0.1]公平公正。[1]现在，别再打扰我了。
+		OverclockEnd4: 我又得修一下这个机体了，[0.5]我面临的麻烦已经够多了。
+		OverclockEnd5: 现在，从我视野里消失。
 	}
 
 	MLHelp: {
-		// 1: "[@h0]Hey,[0.1] need a hand?[@c]"
-		// 1Dead: He-[0.1][@h3] oh,[0.1] you're dead.[0.5][@h1] That's very funny.[0.5] I'll wait for you to revive then.
-		// 1DiedAfter: ...[0.5][@h1] oh...[0.5][@b2] ok.
-		// Decline: If you say so.
-		// TooLate: Eh,[0.1] no time,[0.1] I'll help anyway.
-		// TooLate2: Eh,[0.1] I'll choose on my own.
-		// Accept: Great,[0.1] these lunar creatures were getting on my nerves.
-		// Win1: Finally,[0.2] what a pest.[2] Looks like you got a bit stronger since we fought.
-		// Win2: Just know I only helped because I don't want to feel indebted to you,[0.1] alright?[2] Oh,[0.1] before I go,[0.1] I should mention...
-		// Win2Alt: Just know I only helped because I don't want to feel indebted to you,[0.1] alright?
-		// Win3: I'll be heading off to the other world soon,[0.3] so if you have any unfinished business with me,[0.5] I'd get on that sooner rather than later.
-		// Win3Alt: Anyways,[0.1] I'll be off to the other world.[1] Once again,[0.1] thanks for wasting your time helping me.
-		// WinDied: "[@h4]...[2][@h3] I'll just assume that was intentional.[2][@h1] But anyway[0.1] I'll leave the ship soon,[0.3] blah blah blah,[0.3] whatever."
+		1: "[@h0]嘿，[0.1]需要帮忙吗？[@c]"
+		1Dead: 嘿——[0.1][@h3]哦，[0.1] 你怎么死了。[0.5][@h1]真有意思。[0.5]我等你复活吧。
+		1DiedAfter: ...[0.5][@h1]嗯…[0.5][@b2]好吧。
+		Decline: 既然你这么说那算了。
+		TooLate: 呃，[0.1]没时间解释了，[0.1]反正我会来帮忙的。
+		TooLate2: 呃，[0.1]我自己决定吧。
+		Accept: 很好，[0.1]这些月球生物真是烦死我了。
+		Win1: 总算打完了，[0.2]真难缠。[2]看来自从我们交手后你又变强了一些。
+		Win2: 别误会，我来帮忙只是不想欠你的人情，[0.1]明白吗？[2]哦对了，[0.1]临走前，[0.1]我得提醒你一下…
+		Win2Alt: 别误会，我来帮忙只是不想欠你的人情，[0.1]明白吗？
+		Win3: 我很快就要去另一个世界了，[0.3]如果你跟我还有什么未了之事，[0.5]我建议你尽快解决。
+		Win3Alt: 总之，[0.1]我要去另外一个世界了。[1]再次感谢你，[0.1]一直在浪费时间来帮我。
+		WinDied: "[@h4]...[2][@h3]我就当你是故意的吧。[2][@h1]不论如何，[0.1]我要离开这艘飞船了，[0.3]如此这般，[0.3]随意了。"
 	}
 
 	Revival: {
@@ -380,176 +380,176 @@ KS3: {
 
 KS3Clone: {
 	Intro: {
-		// 1: SCANNING TARGET...
-		// 2: TARGET DEEMED -[0.5] 'A WASTE OF TIME'
-		// 3: RELAYING MESSAGE-[0.5] 'KING SLAYER NO LONGER HAS TIME FOR YOU'
+		1: 扫描目标……
+		2: 目标视为-[0.5]“浪 费 时 间”
+		3: 发送消息-[0.5]“弑 君 者 没 时 间 陪 你”
 	}
 }
 
 KS3Message: {
-	// Attacked1: Well aren't you a little trigger-happy.
-	// Attacked2: You know there's like[0.1] a million of us, right?[1] Anyway,[0.1] I've come to relay a message from King Slayer -
-	// Message: '''"I'll be heading off to the other world soon,[0.1] so if you have any unfinished business with me,[0.3] I'd get on that sooner rather than later."'''
-	// Variant: Screw you too I guess.
-	// 1: Don't attack.
-	// 2: I've come to relay a message from King Slayer -
+	Attacked1: 你是有点好战啊。
+	Attacked2: 不过你应该知道我们有一百万号，对吧？[1]总之，[0.1]我是来转达弑君者的口信的。
+	Message: "\"我很快就要去另一个世界了，[0.1]你和我之间如果还有什么未完成的事情，[0.3]我会尽快解决的。\""
+	Variant: 去你的吧。
+	1: 别攻击。
+	2: 我是来转达弑君者的口信的。
 }
 
 WielderBot: {
-	// Funny1: I came here to kick gum
-	// Funny2: and chew ass...
-	// Funny3: ...And I'm all out of ass.
-	// Defeat: ...Nah.
+	Funny1: 我是来这儿踢口香糖的
+	Funny2: 然后嚼屁股……
+	Funny3: ……屁股嚼完了。
+	Defeat: ……不。
 }
 
 OO: {
 	Intro: {
-		// 1: Yo.
-		// 2: So much for a surprise attack...
-		// 2Alt: I guess I can't fool you twice,[0.1] huh.
-		// 3: "[@a]Hang on,[0.1] I got a call from Girus."
-		// 4: "'I wasted too much energy too quickly?'"
-		// 5: "'I'm an idiot?'"
-		// 6: You're scrapping my personality drive after this fight?
-		// 7: "[@b]Ah well,[0.1] request accepted..."
-		// 8: Anyway...
+		1: 哟。
+		2: 突袭到此为止……
+		2Alt: 我想我骗不了你第二次，[0.1]对吧。
+		3: "[@a]停一下，[0.1]我接个吉鲁斯的电话"
+		4: “我耗能太多太快了？”
+		5: “我是个笨蛋？”
+		6: 等这场打完你就要把我的个性模块取消？
+		7: "[@b]啊，好吧，[0.1]请求已接受……"
+		8: 不论如何……
 	}
 
-	// Ready: Ready for obliteration?
-	// DownedReady: PREPARE FOR OBLITERATION.
+	Ready: 准备好被歼灭了吗？
+	DownedReady: 准 备 歼 灭
 
 	Desperation: {
-		// 1: SYSTEM OVERLOAD...
-		// 2: Overload?[0.5] Damn right I'm overloading!
-		// 3: My circuits are burning with energy![0.1] This is truly exhilarating!
-		// 4: "[@d]OVERHEATING...[0.1] OVERHEATING...[0.1] OVERHEATING...[0.1]"
-		// 5: Hahaha.[0.5] [@e]HAHAHAHAHAHAHA!
-		// 6: THE POWER OF THE SUN IN MY VERY CORE!
-		// D1: SYSTEM OVERLOAD...
-		// D2: "[@d][@e]OVERHEATING...[0.1] OVERHEATING...[0.1] OVERHEATING...[0.1]"
-		// 7: EYE BEAM! EYE BEAM! EYE BEAM! EYE BEAM!
-		// 8: CRITICAL CONDITION REACHED...[0.5] SELF DESTRUCTING...
-		// 9: Is it getting hot in here[0.1] or is it just m[@c]
+		1: 系 统 过 载 ……
+		2: 过载？[0.5]该死，我过载了！
+		3: 能量正在我的电路里熊熊燃烧[0.1]真是令人振奋！
+		4: "[@d]过 热……[0.1]过 热……[0.1]过 热……[0.1]"
+		5: 哈哈哈..[0.5][@e]哈！哈！哈！哈！哈！哈！哈！哈！哈！！
+		6: 太！阳！之！力！与！我！同！在！
+		D1: 系 统 过 载……
+		D2: "[@d][@e]过 热……[0.1]过 热……[0.1]过 热……[0.1]"
+		7: 破！坏！死！光！！破！坏！死！光！！破！坏！死！光！！破！坏！死！光！！！
+		8: 状 况 危 急……[0.5]启 动 自 毁 程 序……
+		9: 越来越热了，[0.1]还是说只是[@c]
 	}
 
 	Success: {
-		// 1: Alright,[0.1] target eliminated.
-		// 2: Returning to base...
-		// D1: Target eliminated...
+		1: 完毕，[0.1]目标已清除。
+		2: 返回基地……
+		D1: 目标已清除……
 	}
 }
 
 Volt: {
 	Start: {
-		// 1: Halt!
-		// 2: You aren't supposed to be here!
-		// R1: Hm? Are you supposed to be let through?
-		// R2: One second...
-		// R3: Everything seems to be in order.[0.5] Move along.
+		1: 停下！
+		2: 你不该来这里！
+		R1: 嗯？你被准许通过吗？
+		R2: 等一下……
+		R3: 一切都在既定流程中。[0.5]继续前进吧。
 	}
 
 	Defeat: {
-		// Refight: Enough.
-		// 1: ... Are you allowed through?[0.5] Let me check.
-		// 2: ... Oh?
-		// 3: ... You're allowed through?
-		// 4: This was mildly embarrassing.[0.5] Apologies.
+		Refight: 够了。
+		1: ……你被准许通过吗？[0.5]让我看看。
+		2: ……哦？
+		3: ……你被准许通过？
+		4: 这就有点尴尬了。[0.5]抱歉。
 	}
 }
 
 Janitor: {
 	Start: {
-		// 1: Oi![0.1] Don't go there,[0.1] the floor's wet.
-		// 2: "[@b]Wait...[0.5] You're a trespasser!"
-		// R1: ...Why did you have to barge in through the ventilation shaft?
-		// R2: Lost your access card huh?[0.5] Have mine and get out of my sight.
-		// R3: "[@a]*Grumbles* Those darn careless bots losing their cards..."
+		1: 喂！[0.1]别往那边走，[0.1]地板还是湿的。
+		2: "[@b]等等……[0.5]你是入侵者！"
+		R1: ……你为什么要从通风口钻进来？
+		R2: 你把通行卡弄丢了？[0.5]拿上我的，然后赶快滚出我的视野。
+		R3: "[@a]*嘟囔*这些马虎的机器人老是弄丢通行卡……"
 	}
 
 	Defeat: {
-		// 1: Okay,[0.1] okay!
-		// 2: Alright fine,[0.1] you probably can handle yourself here.
-		// 3: Here,[0.1] have this Lab Access thing and get lost!
-		// 4: "[@a]I got moppin' to do."
-		// B1: Ey...
-		// B2: Did you just...[0.5] block my way?
-		// B3: Well screw you too!
+		1: 行了，[0.1]行了！
+		2: 已经很好了，[0.1]你也许能自己应付这里的情况。
+		3: 这儿，[0.1]拿上这个允许你访问实验室的玩意儿，然后赶紧滚开！
+		4: "[@a]我还有好多事情要做"
+		B1: 喂……
+		B2: 你刚刚……[0.5]把我的路堵住了？
+		B3: 你妈！
 	}
 }
 
 Girus: {
 	Encounter1: {
-		// 1: Hello, I don't believe we've met.
-		// 2: You don't know anything about me, but I know a lot about you.
-		// 3: Let's keep it that way for now.
-		// 4: Here, I've sent a drone to offer you a gift, please accept it.
-		// 5: Till we meet again.
+		1: 你好，我想我们还没有见过面。
+		2: 虽然你对我一无所知，但我对你了解很多。
+		3: 让我们暂时保持这种状态吧。
+		4: 这边，我派了一架无人机送你一个礼物，请你收下。
+		5: 日后再会。
 	}
 
 	Encounter2: {
-		// 1: That was a little disappointing to be honest.
-		// 2: I suppose that's what's to be expected from minimal changes to TeoChrome's original design.
-		// 3: Oh well! I got some results that'll prove useful later on.
-		// 4: Come again later, and I should have another machine ready to test.
-		// 5: Shouldn't be too long, I'll be reusing some old machine gathering dust in the basement.
+		1: 说实话，这有点令我失望。
+		2: 我想，以尽可能小的幅度修改帝铬公司的原始设计，理想的的预期结果只能是这样了。
+		3: 行，好吧！我至少得到了一些结论，它们以后会派上用场的。
+		4: 等到我们下次联系，我应该已经准备好了另一台待测的机器。
+		5: 这不会太久，待我回收一些在地下室积了灰的旧机器。
 	}
 
 	Encounter3: {
-		// 1: Hah, not bad!
-		// 2: A little sad how useless TeoChrome's shield technology was,
-		// 3: Can't completely encompass something as the Shield projector will throw a hissy-fit if it's inside.
-		// 4: I did get some ideas on how to use this to my advantage, though...
-		// 5: Anyways! Same as last time, I'll ready another machine for a test.
-		// 6: Might take a bit longer though, as I'll try out a design of my own. Until then.
+		1: 哈，还不错！
+		2: 不过对于帝铬出品的这堪称无用的护盾科技，我还是有点小伤心，
+		3: 它们根本没办法用机身保护住，一旦被包在里面，护盾发生器就会嘶嘶作响。
+		4: 不过，对于如何利用这一点，我有了一些新想法……
+		5: 无论如何！和上次一样，我会再准备一台机器来测试的。
+		6: 不过可能需要更长的时间，因为我会试着亲自设计这台机器。拭目以待吧。
 	}
 
 	Encounter4: {
 		v1: {
-			// 1: Oh, this is a bit awkward.
-			// 2: You still haven't defeated the previous challenges, even now?
-			// 3: Well, I suppose a little overpreparation never hurt anyone.
-			// 4: Here, I've sent a keycard your way. Consider it a little gift in advance.
-			/* 5:
+			1: 啊，这有点尴尬。
+			2: 就算是现在，你仍然没有通过之前的挑战？
+			3: 行吧，我觉得准备得充分亿些也没关系。
+			4: 这边，我寄了张钥匙卡给你。把它当成我提前送你的一个小礼物就好。
+			5:
 				'''
-				... You'll still need to take on the first two Prototypes first.
-				As a formality of course.
-				''' */
+				……你还是需要处理前两台原型机。
+				当然，走个形式就行。
+				'''
 		}
 
 		v2: {
-			// 1: Goodness, you are boring.
-			// 2: The Lab's security has been disabled for weeks!
-			// 3: It's frankly quite astonishing that you never noticed.
-			// 4: Anyway, take this keycard and I'll fill you in there.
+			1: 天哪，你真是无聊。
+			2: 实验室的安保系统明明已经解除好几周了！
+			3: 你竟然从来没注意到？说真的，这真的很离谱。
+			4: 不管怎样，拿上这个钥匙卡，我会把你的名字填上。
 		}
 
 		v3: {
 			// 1: I'm terribly sorry if I'm interrupting something.
 			// 2: I thought I'd let you know, your third trial is well underway to completion!
-			/* 3:
+			3:
 				'''
-				Despite my best efforts though, I simply couldn't hold back on making
-				it a little more... challenging, than what you're quite ready for.
-				''' */
-			// 4: So!
-			// 5: I've elected to give you private access to the lower sections of my base of operations.
+				虽然我已经做了最大的努力，我还是忍不住
+				要让它再更具挑战性一些……超乎你的准备。
+				'''
+			4: 所以！
+			5: 我决定给一些私人许可，让你可以进到我活动基地更深的部分。
 			// 6: I'm sure you'll find some old toys TeoChrome left behind down there.
-			// 7: You'll have to excuse the mess though.
+			7: 不过前提是……你得能接受底下的一片混乱。
 			// 8: Oh, and steer clear of Sector Zero for the time being.
-			// 9: Anyway, I'm eagerly anticipating your next trial.
-			// 10: You're going to love it.
+			9: 无论如何，我热切期盼你帮我进行下一次测试。
+			10: 你会喜欢上它的。
 		}
 	}
 
 	Encounter5: {
-		// 1: Well done! If you're wondering about the AI, I put it elsewhere for safekeeping.
-		// 2: I'd rather not discard something I spent ages on creating.
-		// 3: This research has proven very fruitful; I'm getting excited from thinking of how to put it all to good use!
-		// 4: Ah, right. The last test is coming up not too far from now!
-		// 5: And I've got something amazing to show you! Ah, but it'll have to be a secret until then.
-		// v1: Alright, I'll say this. It's a collaborative project between me and 'a mutual of ours'
-		// v2: Alright, I'll say this. It's a collaborative project between me and one of the few to best you.
-		// v3: Alright, I'll say this. It's a collaborative project between me and another.
+		1: 太精彩了！如果你想多了解这个AI，我会先把它放在其他地方保管好的。
+		2: 我不喜欢抛弃我花费很长时间创造的东西。
+		3: 话说回来，这次的研究结果颇丰；一想到该如何好好利用这一切，我就无比兴奋！
+		4: 啊，对了。最后一次测试即将到来。
+		5: 我会给你一个惊喜！不过，在那之前，这是个秘密哦。
+		v1: 好吧，给你个提示：这是我与“你我共同的朋友”之间的合作项目
+		v2: 好吧，给你个提示：这是我与为数不多比你更强的存在之一的合作项目。
+		v3: 好吧，给你个提示：这是我和另一位的合作项目。
 	}
 
 	Encounter6: {
@@ -666,84 +666,84 @@ Girus: {
 
 Nebuleus: {
 	Shout: {
-		// StarBlast: Star Blast!
-		// Starfall: Starfall!
-		// PiercingNebula: Piercing Nebula!
-		// Chains: Chains of the Cosmos!
-		// Eyes: Eyes of the Cosmos!
-		// SuperStarfall: Super Starfall!
-		// ErraticStarBlast: Erratic Star Blast!
-		// PiercingNebulaBurst: Piercing Nebula Burst!
-		// CrystalStars: Crystal Stars!
-		// PiercingNebula2: Mirror Miragá!
-		// Moonbeam: Kuunvalo!
-		// MeteoricSwarm: Meteor Armada!
-		// Constellations: Constellations!
-		// CosmicFulgura: Cosmic Fulgura!
+		StarBlast: 星辰爆发！
+		Starfall: 星落！
+		PiercingNebula: 贯穿星云！
+		Chains: 星宇锁链！
+		Eyes: 星宇之眼！
+		SuperStarfall: 究极星落！
+		ErraticStarBlast: 不稳定星辰爆发！
+		PiercingNebulaBurst: 连击贯穿星云！
+		CrystalStars: 水晶之星！
+		PiercingNebula2: 镜像贯穿星云！
+		Moonbeam: 月辉！
+		MeteoricSwarm: 流星雨！
+		Constellations: 星座！
+		CosmicFulgura: 星宇电光！
 	}
 
 	Intro: {
-		// 1: Ah,[0.1] you have brought me here yourself.
-		// 2: My eyes have loomed upon thee long enough,[0.1] it is time to take action.
-		// 2Alt: Forgive my prying eyes,[0.1] for I have been observing thee from afar.
+		1: 啊，[0.1]你主动召唤了我。
+		2: 我已视察你的旅途良久，[0.1]现在是时候进行干涉了。
+		2Alt: 请原谅我的窥探，[0.1]我确实一直在远处观察着你。
 		// 3: Prove to me your resolve,[0.1] and I will show my own.
-		// 4: If you lose to me,[0.1] you may be spared from watchers far greater than I.
+		4: 如果你输给了我，[0.1]你便可能幸免于那些远强于我的观察者的注视。
 		// 5: 如果你输给了我，[0.1]你便可能幸免于那些远强于我的观察者的注视。
 	}
 
 	Resummon: {
-		// 1: You...[0.5] are still alive?
-		// 2: You still want to fight?
+		1: 你……[0.5]还活着？
+		2: 你还想继续战斗？
 	}
 
 	Interval: {
-		// 1: What purpose drives you?[0.1] What is your goal?
-		// 2: Do you even have a motive for your actions?
-		// 3: Still fighting?[0.1] Well I'm not done yet!
+		1: 是什么在驱使你前行？[0.1]你的目的到底是什么？
+		2: 你的行为有丝毫的动机可言吗？
+		3: 还在战斗？[0.1]我还没有倒下！
 	}
 
 	Transition: {
-		// 1: I would appear to be fighting a hopeless battle...
-		// 2: Ever since this island suddenly appeared,[0.1] I have been watching.
-		// 3: I've seen you be slain countless times,[0.1] however you never truly die.
-		// 4: It seems most cannot or simply will not comprehend this.
-		// 5: But I do.
-		// 6: Time in the confines of this island seems to be dictated by powers unknown.
-		// 7: And they are in thy favour.
-		// 8: Alas,[0.1] whatever the case may be,[0.1] I no longer wish to fight you...
+		1: 我似乎在进行一场无望的战斗……
+		2: 自这座岛屿突然诞生的那一刻，[0.1]我便一直在观察。
+		3: 我见证你无数次地被杀死，[0.1]却从未真正死去。
+		4: 大多数与你战斗过的人似乎都无法或不去理解这点。
+		5: 但是我注意到了。
+		6: 这座岛屿上的时间，似乎是由一些未知的力量决定的。
+		7: 这对你而言无疑是有利的。
+		8: 唉……[0.1]无论如何，[0.1]我不再希望与你继续战斗了……
 		// 9: Thou hast proven thy resolve.
-		// 9Alt: Not like I could do anything to stop you.
+		9Alt: 我已经无力阻止你了。
 		// 10: And I.[0.1].[0.1].[0.5] have failed once more.
-		// 10Alt: I hope you find it in thine heart to stop thy rampage.
-		// 11: I will be leaving forthwith,[0.1] but we can always spar again.[1] Farewell.
-		// 11Alt: If you don't wish to fight me now,[0.1] I'll leave you be.
-		// 12: So you wish to continue..?
-		// 13: Of course it would not be so easy.
-		// 14: Then,[0.5] if thy blade truly cannot be stopped...
-		// 15: ...Let it fall upon me alone.
-		// Spare1: Thank you...[1] Please,[0.1] continue slaying evil,[0.1] this world could do with a hero.
-		// Spare2: Thank you...[1] At first I thought the concept of mercy was foreign to you.
+		10Alt: 我希望你能在心中找到，阻止你无由征戮的方法。
+		11: 我要走了，不过我们随时能再次交手。再会。
+		11Alt: 现在，你若不再渴望与我继续战斗，我也会停止对你的干涉。
+		12: 你仍然意图战斗？
+		13: 接下来的战斗，可不会那么容易了……
+		14: 那么，[0.5]如果你的剑真的无法阻挡……
+		15: ……那便由我一人来承担吧！
+		Spare1: 谢谢你……[1]请[0.1]继续讨伐邪恶，[0.1]这个世界需要一个英雄。
+		Spare2: 谢谢你……[1]起初我还以为，仁慈对你来说是一个陌生的概念。
 	}
 
 	P2: {
-		// 1: I still have this hope in my mind that you're mortal,[0.4] so even if I can't figure out how to be rid of you...
-		// 2: ... There are still many foes greater than I!
-		// 3: ... Epidotra's Protector...
-		// 4: ... The Royal Knight...
-		// 5: ... and the Demigod of Light...
-		// 6: But enough talk,[0.1] I'm your opponent!
+		1: 你真只是个凡人？我依旧对此抱有希冀，[0.4]即使我对你束手无策……
+		2: ……这里也依旧还有很多比我更强的存在与你为敌！
+		3: ……埃庇多特的守护者……
+		4: ……皇家骑士……
+		5: ……光之半神……
+		6: 行了，说的够多了。[0.1]我才是你接下来的对手！
 	}
 
 	Defeat: {
-		// 1: ... That was all I had.
-		// 2: And yet I still lost...
-		// 3: Fighting you and that traitor have confirmed my suspicions.
-		// 4: I'm weak.
-		// 5: I don't deserve being part of their group.[0.5] I was only a burden.
-		// 6: If the Demigod ever comes for you,[0.1] don't let him know I'm still alive.
-		// 7: I fear what he might think of me,[0.1] and I don't want to face him.
-		// 8: To think I'd die again so soon...
-		// 9: I really am pathetic.
+		1: ……我的实力已经悉数托出……
+		2: 即便如此，我还是迎来了败北的终局……
+		3: 和你以及那位叛徒的战斗证实了我的疑虑。
+		4: 我太弱了。
+		5: 我不配成为他们的一员，[0.5]我只是个累赘。
+		6: 如果半神来找你，[0.1]不要告诉他我还活着。
+		7: 我畏惧他对我此役的看法，[0.1]我不想面对他。
+		8: 转眼间就要再次死去…
+		9: 我真是可悲。
 	}
 
 	// Name: 涅布琉斯：
@@ -946,10 +946,10 @@ Fool: {
 		// GRematch: Well done,[0.2] let us end this match here.
 		// G1: Alright.[1].[1].
 		// G2: Enough messing around.
-		// G3: ...
+		G3: ……
 		// G4: This old sword...[1] Gareth,[0.4] it seemed so mighty when you wielded it.
 		// G5: That it broke so easily in my grasp,[0.2] I'd forgotten I'm not the child I once was when he ruled this kingdom.
-		// G6: ...
+		G6: ……
 		// G7: You have come a long way since you dug me out of my slumber.
 		// G7B: You have come a long way since I was dug out of my slumber.
 		// G8: It's almost concerning,[0.1] and yet...[1] you've chosen a noble path,[0.3] despite it all.
@@ -1106,7 +1106,7 @@ Skivix: {
 }
 
 // Buck.0: You fiend![0.5] Slayer of our high priest,[0.2] have at thee!
-// LabDrone: INTRUDER DETECTED...
+LabDrone: 检测到入侵者……
 
 ElderBalvath: {
 	// 0: ..![1] You![1] Human!
@@ -1212,7 +1212,7 @@ TemplarPriest: {
 	// 9: May you grant them eternal peace,
 	// 10: Oh great Grace.
 	// 11: "[@a][@c]A-[0.1]alright,[0.3] I wish we could transport them back but,[0.3] n-[0.1]not right now,[0.5] l-[0.1]let's go."
-	// Spirit0: AH!
+	Spirit0: 啊！
 	// Spirit1: W-[0.1]what!? A wraith?[0.2] But--[0.1]but...
 	// Spirit2S: Have no fear,[0.1] for I am just as clueless as you!
 	// Spirit3: But..[0.5] how could a holy man like you be denied by the Golden Rings..?
@@ -1269,7 +1269,7 @@ TemplarPriest: {
 }
 
 SpiritTemplar: {
-	// 0: ...
+	0: ……
 	// 1: ...[0.2] ..[0.2] ...uh...
 	// 2: It's pushing me out.
 	// 3: Why is it pushing me out..?
@@ -1339,10 +1339,10 @@ Eymen: {
 }
 
 HollowfireSmith: {
-	// 0: Eh?[1] It takes guts to tread on an old wreck like this place.
-	// 1: If you're looking fer trouble,[0.2] I'm afraid you won't find it 'ere,[0.4] not from a clever warrior,[0.1] anyway.
-	// 2: Time was,[0.2] an old platoon of Demons built an' guarded this place.[1] They all left an age ago.[0.5] Just me now.
-	// 3: Tread on,[0.1] voyager.[0.5] I won't stop ya.
+	0: 嗯？[1] 敢踏足这样一个破败之地，得需要多大的勇气啊。
+	1: 如果你想找麻烦，[0.2]恐怕你在这里找不到，[0.4]至少从一个聪明的战士这里找不到。
+	2: 很久以前，[0.2]一群恶魔曾建造并守卫过这个地方。[1]他们很久以前就都离开了。[0.5]现在只剩下我了。
+	3: 继续前行，[0.1]旅行者。[0.5]我不会阻止你。
 	// 4: A word,[0.1] {0}.
 	// 5: "'Spose you deserve fair warnin' and all,[0.1] if yer lookin' to come back."
 	// 6: This place won't be abandoned much longer,[0.1] you see!

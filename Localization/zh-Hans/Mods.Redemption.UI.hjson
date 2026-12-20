@@ -1,82 +1,82 @@
 Choice: {
-	// MyPlayer: Open Inventory to make your choice
-	// OtherPlayer: "{0} must make a choice"
+	MyPlayer: 打开物品栏，做出你的选择
+	OtherPlayer: "{0}必须做出选择"
 }
 
 Chalice: {
-	// Name: Chalice of Alignment
-	// Alignment: Alignment
+	Name: 调谐圣杯
+	Alignment: 调谐值
 	// GoodRoute: "[c/bbf160:Good Route]"
 	// BadRoute: "[c/ff5533:Bad Route]"
 	// AntiGoodRoute: "[c/927AFF:Fallen Good Route]"
 	// AntiBadRoute: "[c/FFC83F:Redeemed Bad Route]"
-	// ItemInterested: "[c/ffea9b:There is something to say about the item you hold]"
-	// GGInterested: "[c/ffea9b:The Chalice has something to say about this place]"
-	/* HeartOfThorns:
+	ItemInterested: "[c/ffea9b:对于你手上拿着的物品，圣杯有话要说]"
+	GGInterested: "[c/ffea9b:对于这个地方，圣杯有话要说]"
+	HeartOfThorns:
 		'''
-		A piece of blight from Faywood forest, cursed by an ancient power.
-		Slaying whatever this may attract will surely do good.
-		''' */
-	// HeartOfThorns2: The blight should quell with this unfortunate warden slain.
-	/* DemonScroll:
+		来自公正之森的枯萎之物，被一股远古力量诅咒。
+		杀死被它吸引而来的家伙绝对是正确的选择。
 		'''
-		A forbidden scroll, used to summon great demon terrors to the land.
-		These are risky things, do not be tempted by it; lest you desire the path of sin.
-		''' */
-	// DemonScroll2: Attempting to summon a demon and {0} a priest... Are you alright in the head?
-	// WeddingRing: An undead... Something tells me she isn't out of her misery just yet.
-	// WeddingRing2: A part of the mistress's spirit remains in this ring. Mayhaps a certain protector may find solace in keeping it.
-	/* SorrowfulEssence:
+	HeartOfThorns2: 这位不幸的守林人死去了，枯萎诅咒将会平息。
+	DemonScroll:
 		'''
-		Octavia's protector is in search of you. A conflict will be inevitable.
-		However, mayhaps this may bring a chance for a courteous ending.
-		''' */
-	// AbandonedTeddy: A ragged teddy, and a bringer of peace to the misfortuned.
-	/* CyberTech:
+		一张禁忌卷轴，使用它会召唤声势浩大的恶魔袭击席卷大地。
+		这些事极具风险，不要被它诱惑了；以免被引上罪恶之路。
 		'''
-		A signal-sender to one of the Heroes of the Golden Age.
-		Be warned, he has a rather short temper.
-		''' */
-	/* SlayerShipEngine:
+	DemonScroll2: 企图召唤一只恶魔并与一位牧师{0}……你脑子没问题吧？
+	WeddingRing: 一只亡灵……似乎有什么东西告诉我，她还没有脱离痛苦。
+	WeddingRing2: 女主人的一部分灵魂留在了戒指上。把戒指赠与某个保护者或许能让他获得一些慰藉。
+	SorrowfulEssence:
 		'''
-		Although a small thing, this shows your willingness to help.
-		I'm sure King Slayer will appreciate it.
-		''' */
-	/* MemoryChip:
+		奥克塔微娅的保护者正在寻找你。一场战斗不可避免。
+		当然，这也许能带来一次息事宁人的机会。
 		'''
-		On first glance, it seems like a useless gift to someone like you.
-		And although it may be true, I don't doubt this may play a crucial role in the future.
-		''' */
-	/* AnglonicMysticBlossom:
+	AbandonedTeddy: 一只破旧的泰迪熊，给这位不幸者带来安息。
+	CyberTech:
 		'''
-		A beauty of nature, often gifted to those whom wish eternal blessings.
-		Perhaps you'll find a worthy friend to gift this to one day.
-		''' */
-	/* KingsOakStaff:
+		一个发讯器，发讯给一位黄金时代的英雄。
+		注意，他脾气很暴躁。
 		'''
-		A staff that calls to the critters of Nature.
-		Do not be perturbed by their verbose spirit, for they may even convince a certain creature of your friendship.
-		''' */
-	// NebSummon: This beckons a silent observer to test your strength.
-	/* NebSummon2:
+	SlayerShipEngine:
 		'''
-		 Her past is a mystery,
-		yet in my soul I know the importance of her role in this world's protection.
-		Based on your past actions, I foresee a terrible future.
-		''' */
-	// NebSummon3: ... I see it now.
-	// A0: You are truly neutral...
-	// A1N: You have done harm, yet nothing that cannot be forgiven...
-	// A1: You have done good so far...
-	// A2: You are choosing a righteous path.
-	// A2N: Be wary, you are straying from the path of good...
-	// A3N: If you continue down this road, justice will await you.
-	// A3: I am proud of you for keeping the light within you bright...
-	// A4N: You are following a truly dangerous path.
-	// A4: Vanquishing the evil of the world... You really are something.
-	// A5N: You can't go back now...
-	// A5: Light shines within you, but I am sure more dangerous foes lie ahead...
-	// A6N: You are past redemption...
+		这只是随手之劳，不过表明了你有意愿帮忙。
+		弑君者会感谢你的。
+		'''
+	MemoryChip:
+		'''
+		乍一看，这枚芯片对你这种人来说像是个无用的赠品。
+		好吧，它可能现在确实没什么用。但我毫不怀疑它在未来会至关重要。
+		'''
+	AnglonicMysticBlossom:
+		'''
+		大自然孕育的绝美之物，常被赠与那些希望得到永恒祝福之人。
+		也许有一天，你也能找到一个配得上这朵花的朋友。
+		'''
+	KingsOakStaff:
+		'''
+		一根能让你与自然造物对话的法杖。
+		不要因为聒噪的灵魂而烦躁，它们可以说服某个生物，使怹建立与你的友谊。
+		'''
+	NebSummon: 召唤一位沉默的观察者来测试你的实力。
+	NebSummon2:
+		'''
+		她的过去完全是个谜团。
+		不过，我的灵魂能感觉到，她对于保护这个世界而言至关重要。
+		回视你的过往种种，我预见到一个可怕的未来。
+		'''
+	NebSummon3: ……我明白了。
+	A0: 你完全中立……
+	A1N: 你已略行小恶，不过没什么不能原谅的……
+	A1: 迄今为止，你做的很好……
+	A2: 你选择了正确的道路。
+	A2N: 注意，你正在偏离善的道路……
+	A3N: 若一意孤行，迎接你的将是审判。
+	A3: 我真是感到骄傲，你仍在坚守着真善之光……
+	A4N: 你已经走上了一条危险的歧路。
+	A4: 你斩灭了世上的一切邪恶……真是了不起。
+	A5N: 已经覆水难收了……
+	A5: 你的善行长明于世，但前方仍有强敌环伺……
+	A6N: 你已经错过了最后的救赎……
 	// A6: You are the hero this world needed...
 	// AFallen0: You are straying from the light...
 	// AFallen1: Perhaps I misjudged you...
@@ -92,24 +92,24 @@ Chalice: {
 		You fell into a dark pit, and now you climb the walls of your sins...
 		When the decisive moment comes, what choice will you truly make?
 		''' */
-	// ADDDefeat: It is unknown how these forgotten deities ruled, so I cannot judge their defeat.
-	// FowlDefeat: ... What?
-	// KeeperSave: You've redeemed yourself, Octavia may rest in undisturbed peac-
-	// KS3Spared: Good thing you left him be...
-	/* KS3Defeat:
+	ADDDefeat: 不知道这些被遗忘的神灵是如何开展自己的统治的，我不好评判击败他们是好是坏。
+	FowlDefeat: ……什么？
+	KeeperSave: 你挽回了这一切，奥克塔微娅终于能安息了……
+	KS3Spared: 幸好你没继续纠缠……
+	KS3Defeat:
 		'''
-		You have certainly made yourself known to the Heroes now.
-		For better or for worse.
-		''' */
-	// KS3Choice: I would leave him be, if I were you.
-	// NebChoice: Don't go down the road you seek, please.
-	// NebDefeat: Trust me when I say this, you've dug yourself a 1000-feet hole here.
-	// ForestNymphHoused: Sometimes it is the little acts of kindness that count.
-	// TreebarkFelled: Assisting the extinction of these dwindling dryads is not something I approve of.
-	// EaglecrestDefeat: Living stones? Never seen that before.
-	// SkullDiggerDefeat: A saddening conclusion to this protector and mistress, but perhaps there is another way..?
-	// CalaviaChoice: She is wishing to be spared.
-	// CalaviaKilled: How ruthless...
+		现在，英雄们肯定已经认识你了。
+		不知道是好是坏。
+		'''
+	KS3Choice: 如果我是你，我不会继续纠缠。
+	NebChoice: 请不要再一意孤行了，不要再继续了。
+	NebDefeat: 你这是在自掘坟墓。
+	ForestNymphHoused: 有时，微小的善举才是最重要的。
+	TreebarkFelled: 我不赞成把这些日渐濒危的树精消灭掉。
+	EaglecrestDefeat: 有生命的石头？闻所未闻。
+	SkullDiggerDefeat: 对于保护者和女主人而言，这真是个悲惨的结局……不过也许还能以另一种方式挽回…？
+	CalaviaChoice: 她希望能被宽恕。
+	CalaviaKilled: 真是无情……
 	// AutomatonDefeat: A living contraption gone rogue. Who knows how long ago it was last activated.
 	// AlrokDefeat: This knight's history was tendentious, but his blade will come in handy for you.
 	// DemonSpiritJoined: Deals with demons are a risky business.
@@ -136,19 +136,19 @@ Chalice: {
 }
 
 SpiritWalker: {
-	// Name: -Spirit Walker-
+	Name: -灵魂行者-
 	// Keybind: Hold {0} for 1 second to peek into the Spirit Realm
-	/* ColoredName:
+	ColoredName:
 		'''
-		[c/60D0D7:Spirit Walker]
-
-		''' */
-	/* Description:
+		[c/60D0D7:灵魂行者]
+		
 		'''
-
-		Grants unrestricted interactions with Spirits and allows you to hit Spirit Realm enemies using any weapon.
-		While in the Spirit Realm, Spirit Currents can spawn, giving you a way to transport near soulful remains to [i:Redemption/DeadRinger]Dead Ring.
-		''' */
+	Description:
+		'''
+		允许你不受限制地与灵魂互动，可以使用任何武器攻击处于灵域内的敌人。
+		当你在灵域中时，会产生灵魂之河，这提供了一种将你传送至带灵魂的遗骸附近的方法。
+		用[i:Redemption/DeadRinger]死亡之铃右键带灵魂的遗骸以召唤灵魂。
+		'''
 	// Hold: "长按 "
 	// Context: 一秒以窥探灵域
 }
@@ -371,8 +371,8 @@ StoneTablet: {
 
 AngelTravelUI: {
 	// Choose: Choose your destination
-	// SC: Soulless Caverns
-	// RK: Ruined Kingdom
+	SC: 失魂洞窟
+	RK: 失落王国
 	// SF: Shadow Forest
 	// RM: Ruined Mines
 	// Aqueducts: Aqueducts
@@ -382,10 +382,10 @@ AngelTravelUI: {
 }
 
 ElementPanelUI: {
-	// Button: Show Elemental Stats
-	// Title: Elemental Stats
-	// Resistance: Elemental Resistance
-	// Damage: Elemental Damage
+	Button: 显示元素属性统计
+	Title: 元素属性统计
+	Resistance: 元素抗性
+	Damage: 元素伤害
 }
 
 PassivePanelUI: {
@@ -469,7 +469,7 @@ CookingMinigameUI: {
 		// 0: Ingredients
 		// Mutton: Mutton
 		// Beef: Beef
-		// Chicken: Chicken
+		Chicken: 鸡
 		// Mushroom: Mushroom
 		// Carrots: Carrots
 		// Potatoes: Potatoes
@@ -495,7 +495,7 @@ WingsSlotUI: {
 	// WingsDye: Wings Dye
 }
 
-// BookOfBonusesInGameNotification: New bonus effect discovered: {0}
+BookOfBonusesInGameNotification: 发现新的元素属性效果：{0}
 // SearchText: Search...
 // Continue: "[i:Redemption/NextPageArrow] [c/999999:Right-click to fast-forward dialogue]"
 // SpeedUp: Speed Up Dialogue

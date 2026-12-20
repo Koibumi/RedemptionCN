@@ -1,26 +1,26 @@
 Progression: {
-	// ThornDowned: The forest flora blooms...
-	// GoodSkeletron: Crystals form in the icy caverns...
-	// BadSkeletron: The caverns are heated with dragon bone...
-	// LabOpen: The laboratory's defense systems have malfunctioned...
-	// LabAccessPanel1: Alpha sector laser security has been deactivated
-	// LabAccessPanel2: Gamma sector laser security has been deactivated
-	// LabAccessPanel3: Sigma sector laser security has been deactivated
-	// LabAccessPanel4: Omicron sector laser security has been deactivated
-	// LabAccessPanel5: Vault laser security has been deactivated
-	// LabAccessPanel6: All laser security has been deactivated
-	// LabAccessPanelUsed1: Alpha laser security already deactivated
-	// LabAccessPanelUsed2: Gamma laser security already deactivated
-	// LabAccessPanelUsed3: Sigma laser security already deactivated
-	// LabAccessPanelUsed4: Omicron laser security already deactivated
-	// LabAccessPanelUsed5: Vault laser security already deactivated
-	// LabAccessPanelUsed6: Laser security already deactivated
-	// OmegaCall: A new Omega Prototype can be called using the Omega Transmitter
-	// FoolLeft: The Fool has left...
+	ThornDowned: 森林内的植物开始繁茂生长……
+	GoodSkeletron: 一种晶体在冰雪洞穴中成型……
+	BadSkeletron: 洞穴在龙骨的炙烤下升温……
+	LabOpen: 实验室的防御系统出现故障……
+	LabAccessPanel1: 阿尔法区的激光安保已解除
+	LabAccessPanel2: 伽马区的激光安保已解除
+	LabAccessPanel3: 西格玛区的激光安保已解除
+	LabAccessPanel4: 奥密克戎区的激光安保已解除
+	LabAccessPanel5: 保险库的激光安保已解除
+	LabAccessPanel6: 所有激光安保已解除
+	LabAccessPanelUsed1: 阿尔法激光安保解除完毕
+	LabAccessPanelUsed2: 伽马激光安保解除完毕
+	LabAccessPanelUsed3: 西格玛激光安保解除完毕
+	LabAccessPanelUsed4: 奥密克戎激光安保解除完毕
+	LabAccessPanelUsed5: 保密室激光安保解除完毕
+	LabAccessPanelUsed6: 所有激光安保解除完毕
+	OmegaCall: 欧米伽发讯器现在可以呼叫新的欧米伽原型机
+	FoolLeft: 傻子离开了……
 	// FoolReturn: The Fool has returned!
-	// WastelandGrow: An infection grows in the wasteland...
-	// PortalRumble: A portal rumbles... (Check the Map for location)
-	// Return: "{0} has returned!"
+	WastelandGrow: 感染在废土上肆虐……
+	PortalRumble: 一个传送门在隆隆作响……（查看地图来确定位置）
+	Return: "{0}回来了！"
 	// GoldenGateway: As the gateway opens, strong beings of Epidotra flood the island!
 	// GGShinkite: The ash of the underworld shifts...
 	// GGTemplars: The Templars have arrived!
@@ -31,20 +31,20 @@ Progression: {
 }
 
 Death: {
-	// Infested: "{0} burst into larva!"
-	// DirtyWound: "{0} had an infection"
-	// Swarmed: "{0} got nibbled to death"
-	// Xenomite: "{0} was turned into a crystal"
-	// Radiation: "{0} was irradiated"
-	// Incandesence: "{0} was too glorious"
-	// Ensnared: "{0} got consumed by the thorns"
-	// Nuclear1: "{0} saw a second sunrise"
-	// Nuclear2: "{0} was wiped off the face of {1}"
-	// Nuclear3: "{0} experienced doomsday"
-	// Nuclear4: "{0} became a shadow on the ground"
-	// Nuclear5: "{0} went out with a bang"
-	// Nuclear6: "{0} couldn't find the fridge in time"
-	// DoorStuck: "{0} experienced DOOR STUCK."
+	Infested: "{0}突然变成了蛆虫！"
+	DirtyWound: "{0}伤口感染了"
+	Swarmed: "{0}被蚕食殆尽"
+	Xenomite: "{0}结晶化了"
+	Radiation: "{0}辐射致死"
+	Incandesence: "{0}如此璀璨"
+	Ensnared: "{0}被荆棘吞噬"
+	Nuclear1: "{0}看到第二个太阳冉冉升起"
+	Nuclear2: "{0}被彻底抹除于"
+	Nuclear3: "{0}遭受了审判日"
+	Nuclear4: "{0}变成了地上的黑影"
+	Nuclear5: "{0}砰的一声直冲云霄"
+	Nuclear6: "{0}没能及时找到冰箱"
+	DoorStuck: "{0}熟 练 地 被 门 卡 住 了"
 	// BoilingBlood: "{0}'s flesh erupted"
 	// Wanderer1: "{0} lost their identity"
 	// Wanderer2: "{0} became one with the shadows"
@@ -66,47 +66,47 @@ Death: {
 }
 
 Event: {
-	// ChickBegin: The fowl legion charges in!
-	// ChickRetreat: The chickens retreat!
-	// SkeletonParty1: The skeletons are plotting a party at dusk...
-	// SkeletonParty2: The skeletons are partying!
-	// SkeletonParty3: The skeletons reconsidered partying tonight...
-	// SkeletonParty4: The skeletons got bored and went home!
-	// Again: " again."
-	// BlobbleSwarm: A blobble swarm has arrived!
+	ChickBegin: 皇家鸡军冲了过来！
+	ChickRetreat: 鸡群撤退了！
+	SkeletonParty1: 骷髅们在策划黄昏时的派对……
+	SkeletonParty2: 骷髅们在开派对！
+	SkeletonParty3: 骷髅们重新考虑今天的派对……
+	SkeletonParty4: 骷髅们感到厌倦后回家了！
+	Again: 又一次。
+	BlobbleSwarm: 弹弹史莱姆们正在纷至弹来！
 	// HikariteLanded: A shard of heaven has landed!
 	// HikariteSky: The sky sparkles with heavenly light...
 }
 
 Other: {
-	// Warning1: WARNING: Unable to locate a certain structure, new world is recommended!
-	// Warning2: WARNING: Unable to locate important structure, new world is required!
-	// Caution: CAUTION: You have a Funni config enabled that affects world gen. If you created a world just now, check which one you have enabled and disable it for next time.
-	// Keeper1: Shrieks echo through the night...
-	// Keeper2: The Keeper noticed the abandoned teddy you're holding...
-	// Keeper3: The Keeper's spirit fades away... ?
+	Warning1: 警告：无法定位到某个结构，推荐重建新世界！
+	Warning2: 警告：无法定位到重要结构，需要重建新世界！
+	Caution: 注意：您已经启用了一个世界生成的趣味配置。如果您只是现在想生成一个特殊世界，下次请检查一下启用了哪个配置并禁用它。
+	Keeper1: 尖啸在黑夜中回响……
+	Keeper2: 守夜人注意到了你手里那只被遗弃的泰迪熊
+	Keeper3: 守夜人的灵魂消散了……？
 	// Keeper4: The Keeper's spirit fades away...
-	// SkullDigger: Skull Digger's Spirit fades away...
-	// GolemSpawn: A sleeping stone appears...
+	SkullDigger: 掘颅者的灵魂消散了……
+	GolemSpawn: 一尊沉眠石像出现了……
 	// NebGone: Nebuleus is nowhere to be seen...
 	// SoullessPortalDisappear: A Shadesoul Gateway has faded by itself...
 	// SoullessPortalOpen: A Shadesoul Gateway has been opened...
 	// SoullessPortalClose: A Shadesoul Gateway has been closed...
-	// NPCWokeUp: "{0} has woken up!"
+	NPCWokeUp: "{0}已苏醒！"
 	// Warden1: The Warden noticed the abandoned teddy you're holding...
 	// Warden2: The Warden's spirit fades away...
 	// WardenCandle: A candle has been extinguished...
 	// Restless: You feel restless...
 	// ShadowForestChange: The forest shifts...
-	// Unconscious: "{0} was knocked unconscious..."
-	// Slain: "{0} was slain..."
-	// WarheadConditions1: The bomb is too close to unexplodable tiles
-	// WarheadConditions2: The bomb must be activated on the surface and in the far reaches of the world
-	// NothingHappens: Nothing happens...
-	// Decapitated: Decapitated!
-	// NoTargets: No targets found!
-	// BloodLoss: BLOOD LOSS!
-	// GuardBroken: Guard Broken!
+	Unconscious: "{0}被打得神志不清……"
+	Slain: "{0}被击杀了…"
+	WarheadConditions1: 炸弹离不可爆破的物块太近了
+	WarheadConditions2: 只有在世界较远端的地表才能激活炸弹
+	NothingHappens: 无事发生...
+	Decapitated: 斩首！
+	NoTargets: 未发现目标！
+	BloodLoss: 失 血 过 多！
+	GuardBroken: 格挡破损！
 	// Vanished: "{0} vanished from sight..."
 	// Destroyed: "{0} was destroyed!"
 	// NewTemplars: New templars have arrived!

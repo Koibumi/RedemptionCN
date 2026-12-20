@@ -1,102 +1,102 @@
-// Multiplier: Elemental Resistances
-// Daerel: A traveller from mainland Epidotra who is friends with Zephos. Most skilled at archery and stealth.
-// Zephos: A traveller from mainland Epidotra who is friends with Daerel. Most skilled at swordplay.
-// Fallen: Fallen are a category of undead with a soul strong enough to form pale brown flesh. Most being aggressive towards humans, this one is a rare case who can sell ritualist equipment and repair fragments of ancient weapons.
-// TBot1: Quiet, mildly melancholic but happy to help you, Adam is an android and the leader of a small group called the Alpha. They are your go-to guide for all-things Liden.
-// TBot2: '''"I may be the only one of my kind to honor all Three Laws... I can't assure the others will take you in with open arms like I did. Stay safe out there."'''
-// LostSoul: Lost Souls search around the world to look for corpses to infuse with. They roam catacombs and graveyards, sometimes taking many days to find a compatible vessel.
-// BoneSpider: A skeletal spider ready to spook you at any moment! Don't worry, it's not technically a spider; spiders don't have bones.
-// Chicken: These chickens somehow found their way through the portal from the mainland. Being true to their name, they will flee at the sight of danger. They are most comfortable on hay, and will even lay eggs while sitting on it!
-// ChickenGold: A chicken with golden feathers. Best not to kill it, for it can lay golden eggs!
-// CoastScarab: A species of scarab commonly found scuttering around the beach. They're rather cute and harmless creatures, but can be used to create dyes if you're a greedy monster.
-// Fly: A pesky annoyance that only exists to ruin your day. They're attracted to rotting undead.
-// GrandLarva: Gross insects holding many flies within. Can be used as good bait.
-// Kabucra: Kabucra, or Shell Crabs, find and use sturdy seashells as armour against predators. Due to their tiny size, they can escape by burying into the ground in case their shells aren't enough protection.
+Multiplier: 元素抗性
+Daerel: 一名来自埃庇多特大陆的旅行者，与泽弗斯是好友。最擅长箭术与隐身术。
+Zephos: 一名来自埃庇多特大陆的旅行者，与戴雷尔是好友。最擅长剑术。
+Fallen: 堕落者是一个有着强大灵魂的亡灵，强大到足以形成一具浅棕色的血肉之躯。与大多数对人类极具攻击性的亡灵相比，他是个少见的可以交易魂仪设施与修复远古武器碎片的存在。
+TBot1: 亚当是一个安静、有点忧郁、但很乐意帮助你的机器人，同时是一个叫做阿尔法的小团体的领袖。你若想了解利登的任何事情，你若想了解利登的任何事情，他们都可以成为供你咨询的向导。
+TBot2: “我可能是同类中唯一一个遵守阿西莫夫三定律的……我不能保证其他机器人都能像我一样对你友好接纳。在外要注意安全。”
+LostSoul: 迷失灵魂会在世界各地寻找可以凭依的尸体。他们漫游于地下墓穴与墓地，有时需要搜寻数天才能寻得合适的容器。
+BoneSpider: 一只随时准备吓唬你的骷髅蜘蛛！别担心，严格来讲它并不是蜘蛛：蜘蛛是没有骨头的。
+Chicken: 这些鸡不知怎的从大陆穿越传送门来到此地。它们是名副其实的鸡，看到危险就会直接溜走。喜欢待在干草上，坐在上面时甚至会下蛋！
+ChickenGold: 一只长着金色羽毛的鸡。最好不要杀它，因为它会下金蛋！
+CoastScarab: 一种常在海岸附近游荡的圣甲虫。它们是相当可爱且友善的生物，但如果你是个贪婪的畜生，你可以拿它们制作染料。
+Fly: 这些恼人家伙的存在，只是为了破坏你的美好一天。它们会被亡灵生物吸引。
+GrandLarva: 体内带有许多苍蝇的恶心昆虫。可以作为很好的鱼饵。
+Kabucra: 卡布拉寄居蟹，或称贝壳蟹，会寻找并使用坚固的贝壳来作为抵御天敌的铠甲。得益于它们小巧的体型，它们可以在贝壳无法保护自己时遁沙躲避。
 // MoonflareBat: These bats have a peculiar coating that reflects moonlight with lustre. Seen as sacred animals, they inspired the creation of Moonflare magic within the soul.
 // SandskinSpider: A spider that commonly burrows in the desert sands. They don't normally come out, due to the intense heat of the Suns.
-// Spiderswarmer: Lives in dark caverns or basements. These on their own are harmless, but if you see a swarm of them, prepare for a thousand bite marks.
-// TreeBug: A beetle commonly found inhabiting trees. It feeds on leaves and uses its leaf-like shell for camouflage against predators. Its shell makes a good source of green dye.
-// FowlEmperor1: An Anglonic forest rooster with quite the personality. Was this intelligent animal the handiwork of a human's soul, or perhaps he was some mythological creature? We may never know.
-// FowlEmperor2: It may have just been a chicken, but it was a reminder of the hideous truth that, regardless of species, monarchy perpetuates archaic views of class and degrades others based on arbitrary standards.
-// Thorn: An unfortunate warden of a cursed forest, doomed to be consumed by blighted thorns.
-// Keeper: A powerful fallen who had learnt forbidden necromancy, its prolonged usage having mutated her body.
+Spiderswarmer: 生活在阴暗的洞穴与地下室内。它们单只出现时是无害的，但如果你看见它们成群结队出现，就得做好被咬得遍体鳞伤的准备了。
+TreeBug: 一种常见于树上的甲虫。它们以树叶为食，用叶状的外壳来拟态躲避天敌。这种外壳是绿染料的优质原料。
+FowlEmperor1: 一只非常有个性的安格隆森林公鸡。这只聪明的动物是用人类灵魂制造出来的吗？还是说他是传说中的存在？我们可能永远都无法了解到真相。
+FowlEmperor2: 或许只是一只鸡，但却暗示了我们一个可怕的事实：不管是什么物种，君主制使阶级观念固化，并以无端的标准来让他人卑躬屈膝。
+Thorn: 一位不幸的诅咒森林守林人，注定被枯萎的荆棘吞噬。
+Keeper: 一位习得了禁忌死灵术的强大亡灵，长期使用这种禁忌的法术使她的身体变得扭曲。
 // Keeper_Soulless: '''"Bring me to my beloved."'''
-// SkullDigger: The first successful reanimation from the Keeper. Skull Digger swore to protect and care for her, while she would use forbidden necromancy to keep his fading body alive. At this point, his lower half is nothing more than a spirit.
-// SoI: A blistering pocket of the Xenomite infection.
-// Golem: Constructed in Gathuram and sent to Ithon as a gift in a time of peace between the domains. Although the people of Gathuram forgot to mention one thing...
-// Calavia: A Chief-Warrior of the Iron Realm, lost and troubled by her distant venture from her home of Khen Boldur, which was spurred on by the barons of Arum. Swordplay and smithing is her expertise, along with familiarity of Blizzard magic.
-// OO: An autonomous war machine mostly of Girus' own design with many integrated weapon systems, such as literal finger guns and an advanced heat dispersion system in the form of a giant beam, capable of obliterating anyone it engulfs - Also where Obliterator got its name from.
-// TreebarkDryad: A slow-thinking ent from Fairwood. Some say it is wise, some say it is mystical, but everyone can agree that it is, indeed, a tree.
-// Erhan: A high priest of Fairwood, tasked himself to purify the forest's curse after it consumed its warden.
-// Behemoth: An unfortunate scientist, disfigured and mutilated beyond recognition by the Xenomite infection. This specimen is entering the final stage of the infection, and has had its body transform into a sludgy slurry on the ceiling... God, that must be agonizing.
-// Blisterface1: An unfortunate fish, disfigured and mutilated beyond recognition by the Xenomite infection. This strain seems to be similar to that of the Blistered Scientists...
-// Blisterface2: That's a bigass fish.
-// Janitor: Amidst all the ailments that germs can conjure, all the grime mankind can produce. We'll send unto them, only you. Scrape and Clean until it is done.
-// Volt: A gentle giant who keeps his sentences short and acts as a Guard inside the Laboratory. Volt used to be part of the Bear Unit on the surface, but retired after a violent altercation.
-// MACE: An old, unfinished war machine that went haywire. Looks like it never saw the light of day, as it's in progress of being scrapped for parts and components.
-// KS3: "'What? You want my lore? Go get your own lore!'"
-// KS3_Magnet: This drone converts projectiles into energy to fire back at their targets.
-// KS3_MissileDrone: A missile drone built by King Slayer III during his million year voyage.
-// Cleaver: A proof-of-concept weapon of war modified by Girus, the Omega Cleaver is a giant sword controlled by a small remote stick that was wielded by another machine.
-// Gigapora: A modified tunnelling machine, originally of TeoChrome design, retrofitted with rocket boosters, various weaponry and very experimental projected shield technology. Gigapora's shield projectors are prone to overheating and melting if they're inside the projected shield, hence why they're outside.
-// Akka: Little has been recorded of Akka during her youth, it is believed by the locals that her spirit infused with a great tree in the Spirit Realm, where she would sleep until awoken by her husband to be worshipped once more.
-// Ukko: Once a blacksmith in ancient Tethuram who had an immense talent in magic, so immense that he was seen as a God to many. In his old age, growing weary of his mortality, Ukko infused his soul into a bundle of rocks, allowing him to eventually reform when the time comes.
-// PZ: An unfortunate scientist, mutilated and disfigured by the Xenomite infection. This specimen was Kari Johannson, the father of all T-Bots and patient zero of the xenomite infection. He's been stuck for 50 years, lost of his own consciousness... God, that must be tormentous.
+SkullDigger: 守夜人第一次成功使用复活术的产物。掘颅者发誓要保护与照顾守夜人，守夜人也使用禁忌死灵术来维持掘颅者日渐衰弱的身体。在这一点上，他的下半身不过是一具灵魂。
+SoI: 一个充斥着异辉感染的脓疱口袋。
+Golem: 打造于加苏拉姆，在两国和平时期作为礼物送到以桑。不过加苏拉姆人忘了提醒一件事……
+Calavia: 钢铁联邦的首席战士，在阿鲁姆堡男爵的鼓励下远离家乡肯-波杜进行探险，结果迷失方向陷入了困境。她专精剑术与锻造，对暴雪魔法也了如指掌。
+OO: 一台由吉鲁斯亲自设计的全自动战争机器，装备着种类繁多的集成武器系统，比如字面意义上的“手”枪与能发射巨型光束的先进散热系统。这些武器足以歼灭任何在火力覆盖区内的敌人——这便是歼灭者名字的由来。
+TreebarkDryad: 一颗看起来很迟钝的树人。有些人说它富有智慧，有些人说它神秘莫测，但不管怎么说，所有人都同意它是一棵树。
+Erhan: 公正之森的一位主教，在森林诅咒将它的守护者吞噬后，他挺身而出开展净化工作。
+Behemoth: 一名不幸的科学家，被异辉感染折磨得面目全非。它正在进入异辉感染的最后阶段，身体已经变成天花板上的一坨烂泥……天哪，这一定很痛苦。
+Blisterface1: 一条不幸的金鱼，被异辉感染折磨得面目全非。它身上的感染与水疱科学家差不多……
+Blisterface2: 一条肿大的鱼。
+Janitor: 在细菌所能制造的所有疾病中，在人类所能制造的所有污垢中。我们只派你去。刮擦和清洗，直到完成。
+Volt: 一个温和的高个子，说话简练，目前在实验室内当护卫。伏特曾经是地表上贝尔队的一员，但在一次激烈的战斗后退役了。
+MACE: 一台老旧、未完工的失控战争机器。它正在瓦解成零部件，看起来似乎从未见过天日。
+KS3: “什么？你想了解关于我的传说？去寻找属于你自己的传说吧！”
+KS3_Magnet: 这种无人机能把弹幕转化为能量，对敌方目标进行反击。
+KS3_MissileDrone: 弑君者III在百万年的航行中制造的一架导弹无人机。
+Cleaver: 欧米伽斩切刃是由吉鲁斯改造的一台实验性战争武器，是一把由另一台机器用小操纵杆控制的巨剑。
+Gigapora: 一台经过改造的盾构机，它最初由帝铬公司设计。它配备有火箭助推器，各种武器以及一些试验用的护盾科技。千兆钻机的护盾发生器如果安装在钻机内部的话是极易过热与熔毁的，因此，它们被安排在了外部。
+Akka: 阿卡年轻时的事迹鲜为人知，当地人相信她的灵魂注入了灵域中的一颗大树里，默默沉睡，等待她的丈夫将其唤醒，再次接受信仰。
+Ukko: 古代特苏拉姆地区的一个铁匠，拥有强大的魔法天赋，强大到被众人视为神明。晚年，他对死亡愈加恐惧，于是把自己的灵魂注入一堆巨石之中，待时机成熟时破石重生。
+PZ: 一名不幸的科学家，被异辉感染折磨得面目全非。这名科学家叫卡里·约翰逊，是所有T-机器人的父亲，也是异辉感染的零号病患。他已经被困在这里50年了，早已失去了意识……天哪，这一定很痛苦。
 // Android: Fodder sent down to the island by King Slayer III to scan. These are the first iteration of the Android Unit and the first robots designed by King Slayer during his million year voyage. When damaged, they will retreat back to the SoS and alert the network.
-// Apidroid: Apidroids were an experiment with a highly durable metal from a distant star system. The metal - dubbed 'Rose Titanium' by King Slayer III - is one of the strongest materials discovered in the galaxy. However, King Slayer III hated its pink tinge, and so stubbornly refused to use it after making a few Androids out of it.
-// BloatedGoldfish: A goldfish bloated with radioactive pus.
-// BloatedGhoul: Ghouls irradiated by radioactive particles that have been disfigured by rapid, volatile cell growth.
-// BloatedGrub: Full of protein!
-// BloatedSwarmer: Giant insects irradiated by radioactive particles that have been disfigured by rapid, volatile cell growth.
-// BobTheBlob: A mess of radioactive sludge coating some poor skeleton. They don't look happy about their situation.
-// HazmatBunny: A bunny suited up in a Type 1 Hazmat Suit. Ain't no hazardous materials harming this little fuzzball!
-// HazmatZombie: Even the undead dislike the radiation left from a nuclear blast. Although the suits they wear don't help much, seeing as they're quite torn.
-// MutatedLivingBloom: Despite its peculiar circumstances, this Bloom seems to be doing fine. Two heads always were better than one, or so they say.
-// NuclearShadow: A Human Shadow Etched in Stone, all that remains of someone who was vaporized by a nuclear blast. Also known as a Human Shadow of Death.
-// NuclearSlime: F is for the Fire that burns down the whole town, U is for Uranium bombs! N is for No Survivors-
-// RadioactiveJelly: The jellyfish seems to be unaware of its condition, of course that is to be expected when they don't have a brain.
-// RadioactiveSlime: An irradiated gelatinous creature whose membrane has been highly contaminated by radioactive materials from the fallout.
-// SickenedBunny: This poor bunny has developed painful tumors from the radioactivity in the area, and seems very angry.
-// SickenedDemonEye: Is it crying? No, that's just foul smelling pus leaking out.
-// SicklyPenguin: Penguins can fend off deadly cold, but they can't fend off the insidious killer that is irradiation. Here, the symptoms have shown up as blistering tumors.
-// SicklyWolf: Living in a snowy wasteland isn't easy, as this starving, rabid lupine shows us. Most of its prey has been killed by the radioactivity in the area, and the carcasses aren't safe to eat anymore.
-// SneezyFlinx: Looks like its big nose has caught a cold! Seems like it wasn't prepared for weather as cold as one made by a nuclear winter.
-// AncientGladestoneGolem: An ancient relic of the far past. These golems were once infused with a human's soul to come to life, now they roam aimlessly within ruined structures.
-// Blobble: An exceptionally rare slime native to Ithon. It may look harmless, but the acid it is composed of can dissolve iron in less than a minute.
+Apidroid: Api机械战士是用一个遥远恒星系的一种高度耐用金属制造的实验品。这种金属被弑君者III称为“玫瑰钛”——在银河系中发现的最坚固的材料之一。然而弑君者III讨厌它的粉红色调，所以在用它制作了几个机器人之后，他顽固地拒绝使用它。
+BloatedGoldfish: 一种因充满放射性脓液而膨胀的金鱼。
+BloatedGhoul: 受到放射性粒子辐射的食尸鬼，因为快速、不稳定的细胞增殖而变得面目全非。
+BloatedGrub: 富含蛋白质！
+BloatedSwarmer: 受到放射性粒子辐射的巨型昆虫，因为快速、不稳定的细胞增殖而变得面目全非。
+BobTheBlob: 被一坨放射性污泥覆盖着的可怜骷髅。它看起来对自己的现状很不满。
+HazmatBunny: 一只穿着I型防化服的兔兔。没有有害材料能伤害到这个小毛球！
+HazmatZombie: 即使是亡灵也不喜欢核爆留下的辐射。但它们的防化服又没法起什么用，因为都破了。
+MutatedLivingBloom: 尽管外形有些奇特，这朵生命花看起来状态良好。两个脑袋总比一个好，它们可能会这么说。
+NuclearShadow: 印在石头上的人类黑影，是被核爆蒸发的人仅余的残痕。也被称为人类的死亡阴影。
+NuclearSlime: FUN（乐趣）是什么？F代表焚毁整个城镇的烈焰，U代表铀弹！N代表无人生还——
+RadioactiveJelly: 这只水母似乎并没有意识到它的窘境。考虑到它没有大脑，这也在情理之中。
+RadioactiveSlime: 一只被辐射的凝胶生物，它的外膜被原子尘中的放射物严重污染了。
+SickenedBunny: 这只可怜的兔兔因为该地区的放射物患上了疼痛难忍的肿瘤，它看起来异常暴躁。
+SickenedDemonEye: 它在哭吗？不，只是恶臭的脓液流了出来。
+SicklyPenguin: 企鹅可以抵御致命的严寒，但是无法抵御辐射这一隐形的杀手。这不，身上发疱的肿瘤就是证明。
+SicklyWolf: 正如这只饥饿、疯狂的狼形生物向我们展示的那样，生活在雪原废土不是一件容易的事情。它的猎物大部分都被这个地区的放射物杀死，尸体都不能安全食用了。
+SneezyFlinx: 它的大鼻子看起来感冒了！它似乎没有为核冬天所能带来的严寒做好准备。
+AncientGladestoneGolem: 来自遥远过去的古老遗物。这些傀儡曾经在注入了人类灵魂后获得生命，现在它们漫无目的地在废墟中游荡。
+Blobble: 一种原产于以桑的稀有史莱姆。它看起来人畜无害，但它体内所含的强酸能在一分钟内溶解钢铁。
 // CorpseWalkerPriest: Dried up skeletons that take the role of a cleric. They wield their own unorthodox branch of Holy magic that can heal undead and harm humans.
-// DevilsTongue: A carnivorous cactus that grows in deserts. Produces painful clouds of pollen to attract flies to their doom.
-// EpidotrianSkeleton: These skeletons are from Epidotra's mainland, they are slightly taller and smarter than the island's ones. Their strength is dependent on their soul, which is also known as Willpower.
-// SkeletonWanderer: A skeleton from Epidotra's mainland. It wears rusty pauldrons and wields a rusty spear.
-// SkeletonNoble: A strong skeleton wearing the equipment of Anglon's Common Guard. These are tough brutes that won't be taken down easily.
-// SkeletonFlagbearer: Every squad needs a guy holding a big flag. This stubby skeleton's dance can rally any undead who lay witness! Non-undead just look at the silly dance with embarrassment...
-// SkeletonDuelist: Skeletons with skillful swordplay. Be careful in close-quarter combat with these bone heads, or else you might find your head on the floor.
-// SkeletonWarden: A blindfolded skeleton from Anglon. It defends other undead with its tower shield and slams any attackers that get too close.
-// SkeletonAssassin: A sneaky skeleton wielding a worn dagger. Keep an eye out when exploring the caverns, for they can hide themselves and stab you from behind.
-// RaveyardSkeleton: Created when a corpse is bound by a soul, and the soul can still remember the last piece of music it heard. It will attempt to mimic the exact sounds it remembers. If it can't do that, then it will just dance uncontrollably. Some tunes are more deadly than others.
-// LivingBloom: A common creature native to Anglon, living in lush forests. They are made out of plant fibre and roots.
-// JollyMadman: The body of a noble knight of Gathuram, the soul of a criminal. Now dead and stuck under the earth in the dark labyrinthine caves, they have lost their split minds and gone insane.
-// ForestNymph: Rare creatures found in deep forests, far from mankind. They are solitary and territorial beings, seldom enjoying the company of others.
+DevilsTongue: 一种生活在沙漠的肉食仙人掌，死亡时会喷出令人不愉快的花粉云来吸引苍蝇。
+EpidotrianSkeleton: 这些骷髅来自埃庇多特大陆，比这个岛上的同类要更高、更聪明。他们的实力取决于它们的灵魂——也被称作意志力。
+SkeletonWanderer: 一只来自埃庇多特大陆的骷髅。它装备着破烂的肩铠，挥舞着锈蚀的长矛。
+SkeletonNoble: 一只穿着安格隆共同卫兵装备的强壮骷髅。这些无情的野兽不会被轻易打倒。
+SkeletonFlagbearer: 每支队伍都需要一个扛大旗的人。这只矮壮骷髅的舞蹈可以召集任何看到的亡灵！非亡灵生物只能尴尬的看着它愚蠢的舞蹈……
+SkeletonDuelist: 有着精湛剑术的骷髅。和它们近身搏斗时一定要小心，否则你就会发现你自己身首异处。
+SkeletonWarden: 一只来自安格隆的蒙眼骷髅。它会用一面大盾保护其他亡灵并猛击靠近的攻击者。
+SkeletonAssassin: 一只鬼鬼祟祟的骷髅，手里握着一把破旧的匕首。在探索洞穴时要多加注意，因为它们会藏在暗处，在背后捅你一刀。
+RaveyardSkeleton: 当一具遗骸被灵魂控制，且灵魂仍记得它生前最后听到的音乐时，跳舞骷髅便被创造出来。它会试图模仿它记忆中确切的声音。如果模仿不了，它就会开始不受控制地跳舞。它们的曲子与其他的音乐相比显得更加枯燥无味。
+LivingBloom: 一种原产于安格隆的常见生物，生活在繁茂的森林中。它们是由植物纤维与根组成的。
+JollyMadman: 加苏拉姆贵族骑士的躯体，罪犯的灵魂。现在它们死了，被困在黑暗迷宫般的洞穴里，连已经分裂的精神都失去了，彻底陷入疯狂。
+ForestNymph: 在远离文明的森林里发现的稀有人形生物。她们是孤独、带有领地意识的生物，很少与其他同类在一起。
 // VagrantSpirit: Souls that never found a compatible vessel to infuse with. Time trapped within the spirit realm has turned them into half-spirits, barely visible to the naked eye. They shall roam the caverns for eternity.
 // VagrantSpirit_Ferryman: A roaming half-spirit carrying an otherworldly lantern. Despite its fiery warmth, it feels no comfort without an offering of rags.
-// BlisteredScientist: An unfortunate scientist, disfigured and mutilated beyond recognition by the Xenomite infection. This strain is somewhat aggressive and their skin is covered in blisters... God, do they look repulsive.
-// BloatedScientist: An unfortunate scientist, mutilated and disfigured by the Xenomite infection. This strain is mildly aggressive, and has bloated their gastric track to monstrous sizes... God, that must feel vile...
-// CraneOperator: A timid android with ambitious goals. She does small, odd jobs around the Laboratory. Usually ones that required an operator.
-// OozeBlob: An amorphous blob of foul-smelling ooze. Below its icky slime is something organic, excreting its fluid almost endlessly... God, what a mess.
-// OozingScientist: An unfortunate scientist, disfigured and mutilated beyond recognition by the Xenomite infection. This strain is very aggressive and leaks a strange liquidy substance... God, does it smell awful.
-// SpacePaladin: The 4th Slayer Unit constructed, after Space Keeper. This unit uses newer shield technology compared to King Slayer's Prototype Multium vessel, and is capable of absorbing far greater impacts; in addition to the thick durable plating and cyber blade, this robot was built for war.
-// PrototypeSilver: Prototype Silvers were the 2nd Slayer Unit constructed, with a built-in shield generator and durable plating. Made for military purposes during an alien war in Asherah. The war was a swift one. Despite its name, it's mainly composed of the spare titanium from Alkonost.
-// Basan: A legendary bird of Ithonic mythos said to live in the Fractured Highlands. It really took the term "hot wing" to heart.
-// ChickenBomber: Buck.
-// ChickenScratcher: Chicken scratch, chicken scratch a lot. They can never never never stop. Chicken scratch, chicken can scratch all day.
-// Cockatrice: 50% chicken, 50% dragon, yet somehow still tastes 100% like chicken.
-// Haymaker: Bwark!
-// RoosterBooster: Cockadoodle-doo!
-// BlisteredFish: An unfortunate fish, disfigured and mutilated beyond recognition by the Xenomite Infection. This strain's teeth are crystallized.
-// Chickadier: A soldier of the Fowl Emperor. Don't ask where they get their explosive eggs from.
-// Chickenvoy: A loyal messenger of the Fowl Emperor. Don't ask where they got their hats from.
-// CoopCrate: A loot box for people who specifically want an explosive egg. The chickens have not realised they need the randomness aspect for it to actually be exciting.
+BlisteredScientist: 一名不幸的科学家，被异辉感染折磨得面目全非。它有一定的攻击性，皮肤上长满了水疱……天哪，看起来真恶心。
+BloatedScientist: 一名不幸的科学家，被异辉感染折磨得残破变形。它有一些攻击性，胃部膨胀到了可怕的大小……天哪，太恶心了……
+CraneOperator: 一个胆小的机器人，但是有着远大的目标。她在实验室被安排做一些琐碎的工作，通常来说是当一个操纵员。
+OozeBlob: 一团恶臭的无定形烂泥。在它令人作呕的黏液下面是一些生物质，永无休止地在排出液体……天那！这真是一团糟！
+OozingScientist: 一名不幸的科学家，被异辉感染折磨得面目全非。它极具攻击性，渗出奇怪的液态物质……天哪，闻起来太恶心了。
+SpacePaladin: 太空维护者之后的第四代弑君者机型。这个机型使用了比弑君者的“万用原型机”更加先进的护盾技术，能够承受更重的冲击。此外还有厚重耐用的护板与赛博战刃，完全为战争而生。
+PrototypeSilver: 白银原型机是第二代弑君者机型，内置了护盾生成器与耐用的护板。在亚舍拉的一场异星战争中被打造出来。这场战争很快就结束了。虽然名字里带“银”，它其实是由阿尔科诺斯特多余的钛打造而成。
+Basan: 传闻中一种生活在破碎高地的传奇鸟类。它们真的将“火辣鸡翅”这个词铭记于心。
+ChickenBomber: 爆。
+ChickenScratcher: 鸡爪，很多鸡爪。它们永远不会停下来。刮扒，刮扒，鸡可以刮扒一整天。
+Cockatrice: 由50%的鸡和50%的龙组成，然而不知为何，味道还是100%地像鸡。
+Haymaker: 咯哒！
+RoosterBooster: 咕咕哒！
+BlisteredFish: 不幸的鱼，被异辉感染折磨得面目全非。这类鱼的牙齿结晶化了。
+Chickadier: 鸡皇的士兵。不要问它们的炸弹是从哪来的。
+Chickenvoy: 鸡皇忠诚的信使。不要问它们的帽子是从哪来的。
+CoopCrate: 为特别想弄到一个爆蛋的人准备的战利品箱。鸡们还没有意识到让它们装的东西更具随机性才能更加刺激。
 // AncientAutomaton: A rather complex contraption, once constructed for mining, now seeming to attack anything it sees. These are not electric, but alive due to a human's soul being imbued within.
-// ShadesoulNPC: Willpower exists in Epidotra - the happier or more you desire life, the stronger and bigger your soul can become, and vice versa. If someone loses their will to live, their soul can become so small it inverts and they become soulless. The soulless only emerged after the Age of the False Gods.
+ShadesoulNPC: 埃庇多特存在着意志力——你越快乐，对生活的渴求越热烈，你的灵魂就会越大越强。反之，如果一个人失去了活下去的意志，他的灵魂会变得极其渺小，甚至反转过去，成为空魂者。空魂者直到伪神时代结束后才出现。
 // Echo: The origin of these spirits is unknown. Despite the other soulless' hunger for essence, they seldom notice these miniscule echos.
 // LaughingMask: Dubious little tricksters up to no good. Their origin is not of soul, but of conjuring via an external entity, and as such are safe from other soulless.
 // LostLight: Spirits of those freed of sorrow. They offer light to the misplaced and misfortuned, a miracle in the darkest depths. Their guidance, however, is seldom understood for newcomers, for the ancient tongue of which they speak has been lost to the ages.
@@ -106,29 +106,29 @@
 // SoullessMarionette: A puppet on strings, bound by a cross. It wants to be free. Will you give it freedom? Will you cut the master's strings that hold their souls in stasis?
 // SoullessMarionette2: Now with the strings cut, these souls are no longer bound by the Ventriloquist.
 // TwinfaceSoulless: A fearful soulless infected by the workings of an entity incomprehensible; one of such hunger for misery that lest it be combatted, its influence may spell the end-times for all where happiness thrives.
-// BloatedDigger: Diggers irradiated by radioactive particles that have been disfigured by rapid, volatile cell growth.
-// BloatedFaceMonster: Face Monsters irradiated by radioactive particles that have been disfigured by rapid, volatile cell growth.
-// BloatedClinger: Clingers irradiated by radioactive particles that have been disfigured by rapid, volatile cell growth.
+BloatedDigger: 受到放射性粒子辐射的挖掘怪，因为快速、不稳定的细胞增殖而变得面目全非。
+BloatedFaceMonster: 受到放射性粒子辐射的脸怪，因为快速、不稳定的细胞增殖而变得面目全非。
+BloatedClinger: 受到放射性粒子辐射的爬藤怪，因为快速、不稳定的细胞增殖而变得面目全非。
 // BloodBludgeon: Creation of the Everbleeding Titan. A melded mass of slate, bone, and crystal. Always remember to look up while exploring the mines...
 // SpineTentacle: Creation of the Everbleeding Titan. A pillar of spinal bones emerging from floors, ceilings, and walls of the mines.
 // BloodAmalgam: Creation of the Everbleeding Titan. An amalgamated mass of skulls stuck together with crystal shards. Tread lightly while exploring the mines, as they are not things you'd want to wake up - but I'm sure you've already learnt that.
 // BloodSkeleton: The aggressive children of the Everbleeding Titan, molded by the marrow of their lust for power.
 // Alrok: Cast into the depths for a crime he may or may not have committed, Alrok's spirit lived on to possess his decayed body. His blade, Emerald Dance, is impervious to any blow.
 // Warden: A powerful Soulless who had risen above all others. He ponders his life and unlife, wishing for his escape and spiting the one who brought him here.
-// ScannerDrone: A drone used to collect data and store it within the SoS.
-// SpaceKeeper: The 3rd Slayer Unit created by King Slayer III during his million year voyage. Construction began after an alien war which left most of Slayer's androids damaged or broken. This unit specialises in using nanobots to heal other robots.
+ScannerDrone: 用于收集数据并将其存储在SoS中的无人机。
+SpaceKeeper: 第三代弑君者机型，在弑君者百万年的星际航行中创造出来。在一场与外星人的战争中，弑君者的机器战士死伤大半。战后，弑君者便展开了此机型的研发制造。这种机型专职于用纳米机器人治疗其他机器人。
 // Nebuleus: Once a member of the Heroes of the Golden Age, Nebuleus now leads a seclusive life as penance for the happenings of her past.
 // KeepPicket: Initially watchmen of the Keep, their role shifted to hunters during the long period of peace. Their purpose as lookouts returned upon the invasion's coming.
 // KeepGuardian: The Ryogan Keep's mighty sentinels. In peaceful times, they assisted with labourous tasks, being able to carry heavy loads with ease. When disaster struck, they defended and saved injured civilians, lifting them from rubble and carrying them to safety.
 // RyoganTimeshifter: A man driven to insanity, cooping himself up in a time bubble during the invasion. He told his folk to unbind it once the kingdom was restored. A hope that never came to be.
-// CorruptChicken: How could a being so pure become so tainted? Such is the way of life.
+CorruptChicken: 如此纯净的存在怎会变得如此肮脏？这就是生命的归宿。
 // ViciousChicken: "{$Mods.Redemption.Bestiary.CorruptChicken}"
 // Dylith: The secondary king of Ryoga; the Protector of the World; and the immortal fool. He has lived a life of pain and perseverance - one all too familiar to those he calls friend.
-// HeadlessChicken: *Ghastly bwark*
-// GhostfireChicken: *Ghostly bwark*
-// Gigapora_ShieldCore: These bulky, lightweight drones hold experimental shield projectors in their lower half. If damaged, the projector may malfunction and violently release its energy right back into the segments it was protecting.
-// SeedGrowth: A gross growth grown from a grotesque goliath.
-// EaglecrestRockPile: It dances, for it does not know the world's impurities.
+HeadlessChicken: *骇人的叫声*
+GhostfireChicken: *幽灵般的叫声*
+Gigapora_ShieldCore: 这些庞大却轻便的无人机在机体的下半部分装有实验性护盾生成器。无人机一旦损坏，护盾生成器就可能会发生故障，并向钻机本体释放剧烈的能量。
+SeedGrowth: 从一个怪诞巨兽上长出来的丑陋怪物。
+EaglecrestRockPile: 它未染世间尘秽，它因而起舞。
 // PalebatImp: Worthless little man.
 // DemonSpirit: The vengeful spirit of a demon, as its name implies. Unlike the fulfilled, these stay near the physical realm until their troubles are resolved.
 // JohnSnail: An oddly-coloured snail with the name "John" etched onto its shell. Believed to be a creator of worlds, but really just an ordinary snail.
@@ -140,8 +140,8 @@
 // EvergoldCentipede: Also known as a False-Alloy Centipede. Their chitin is coated in evergold dust, making them exceptionally shiny.
 // CoffinSkeleton: An ancient blood skeleton beast that fused to a coffin, and a sore memory of Ryoga's past.
 // BloodGoober: Despite being the skull of a blood skeleton, it's not to be confused with a blood skull.
-// Forret: A puckish animal from Gathuram's evergreen forests. Gathic folk from ages past brought these antlered ferrets through an underground gateway, where they found their way to this island's surface.
-// MoonflareSkeleton: Pilgrims with faith in the moon. They have mastered the specific class of magic designed to launch their enemies off of cliffs.
+Forret: 加苏拉姆常绿森林里的一种顽皮动物。在很久以前，加苏人就把这些长着鹿角的雪貂从地下通道带到了这座小岛的地表。
+MoonflareSkeleton: 信仰月亮的教徒。他们掌握着一种特殊魔法，能让敌人从悬崖上飞出去。
 // Ragnos: A squire from Anglon and part of the Riveroak family. Despite still being too young for knighthood, he has already surpassed most of the rank in combat efficiency.
 // SpiritZealot: A self-proclaimed confidant for the enigmatic Hallowed Knight, the Zealot carries a chip on his shoulder and a penchant for losing his train of thought.
 // Balvath: Trained for war since childhood, there are very few who could beat these beasts through sheer strength alone.
@@ -175,7 +175,7 @@
 // Puppetina: A voluntary actor taking the role of the princess. The showman's number one fan.
 // Puppetina2: With its string cut, it found itself lost. The showman's binds, as they drove the many other faceless puppets to madness, gave it purpose. With your help, the actor and director were reunited, and Puppetina found herself.
 // DemonShopkeeper: A maternal older imp selling various knickknacks she had lying around. Despite a life of dutiful worship, she ventured to the Blazing Bastion in pursuit of her outcast family.
-// HollowfireSmith: A gentlemanly Hollowfire tasked with protecting the abandoned Blazing Bastion. Charged with blasphemy for his philosophical streak, he's no longer welcome in the Demonhollow. Now he's stuck smithing to keep the lights on.
+HollowfireSmith: 一位绅士般的浮焰恶魔，被委以保护废弃的炽焰堡垒的重任。因其哲学倾向被指控渎神，如今在魔窟已不再受欢迎。现在他只能靠打铁维持生计。
 // ImpTailor: A dutifully debonair demon dealing diverse dresses, drapes, and dusters. He has no connection to anything, he's just here because his clothes sell.
 // CinderWitness: A construct made as the seeing eyes to a looking glass animated by living flames. Both a sentry and a surveillance device for an unseen group.
 // AbyssalLeviathan: Guardian succumbed.

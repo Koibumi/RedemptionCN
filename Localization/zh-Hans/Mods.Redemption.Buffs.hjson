@@ -1,56 +1,56 @@
 ErhanCrossCooldown: {
-	// DisplayName: Holy Shield Cooldown
-	// Description: The holy shield has been broken
+	DisplayName: 神圣护盾冷却
+	Description: 神圣护盾被打破了
 }
 
 HardlightCooldown: {
-	// DisplayName: SoS Cooldown
-	// Description: Hey, the ship can't help you all the time.
+	DisplayName: 弑君者飞船冷却中
+	Description: 喂，飞船不能一直帮你。
 }
 
 SwordRemoteCooldown: {
-	// DisplayName: Cleaver Remote Cooldown
-	// Description: You cannot use the Cleaver Remote
+	DisplayName: 斩切刃遥控杆冷却
+	Description: 你不能使用斩切刃遥控杆
 }
 
 XeniumCooldown: {
-	// DisplayName: Xenium Cooldown
-	// Description: Your shoulder launcher is reloading
+	DisplayName: 异金冷却
+	Description: 你的肩炮重新充能中
 }
 
 XeniumLanceCooldown: {
-	// DisplayName: Xenium Lance Cooldown
-	// Description: The lance's battery is recharging
+	DisplayName: 异金长枪冷却
+	Description: 长枪的电池充能中
 }
 
 XenomiteCooldown: {
-	// DisplayName: Xenomite Gas Cooldown
-	// Description: Your gas container is refilling
+	DisplayName: 异辉电池冷却
+	Description: 你的气体容器充填中
 }
 
 RevolverTossCooldown: {
-	// DisplayName: Revolver Cooldown
-	// Description: You can't toss your revolver
+	DisplayName: 左轮冷却
+	Description: 不能再扔左轮了
 }
 
 NoitaBombCooldown: {
-	// DisplayName: Bomb Cooldown
-	// Description: You cannot use the Pommisauva
+	DisplayName: 炸弹冷却
+	Description: 你不可以使用Pommisauva
 }
 
 XeniumElectrolaserCooldown: {
-	// DisplayName: Xenium Electrolaser Cooldown
-	// Description: The electrolaser's battery is recharging
+	DisplayName: 异金镭射激光枪冷却
+	Description: 镭射激光枪的电池在充能
 }
 
 VasaraPendantCooldown: {
-	// DisplayName: Vasara Pendant Cooldown
-	// Description: The Vasara Pendant feels dull
+	DisplayName: 神锤坠饰冷却
+	Description: 神锤坠饰暗淡无光
 }
 
 CruxCardCooldown: {
-	// DisplayName: Crux Card Cooldown
-	// Description: You cannot summon spirits
+	DisplayName: 魂符冷却
+	Description: 你不能召唤灵魂了
 	/* Effect:
 		'''
 		Each spirit has their own duration.
@@ -61,13 +61,13 @@ CruxCardCooldown: {
 }
 
 AntibodiesDebuff: {
-	// DisplayName: Xenomite Antibodies
-	// Description: Strong antibodies flood your blood and fight off any new infection that may come.
+	DisplayName: 异辉抗体
+	Description: 强大的抗体充斥在你的血液中，抵抗任何可能出现的新感染。
 }
 
 BileDebuff: {
-	// DisplayName: Burning Acid
-	// Description: Reduced defence
+	DisplayName: 沸腾酸液
+	Description: 降低防御值
 	/* Effect:
 		'''
 		No health regeneration
@@ -77,19 +77,19 @@ BileDebuff: {
 }
 
 BlackenedHeartDebuff: {
-	// DisplayName: Soulless
-	// Description: ...
+	DisplayName: 失魂
+	Description: ……
 	// Effect: -200 health per second
 }
 
 DevilScentedDebuff: {
-	// DisplayName: Devil Scented
-	// Description: You smell delicious
+	DisplayName: 恶魔异香
+	Description: 你闻起来异常可口
 }
 
 DirtyWoundDebuff: {
-	// DisplayName: Dirty Wound
-	// Description: Better wash it
+	DisplayName: 化脓伤口
+	Description: 最好洗一下
 	/* Effect:
 		'''
 		No health regeneration
@@ -98,301 +98,301 @@ DirtyWoundDebuff: {
 }
 
 EnsnaredDebuff: {
-	// DisplayName: Ensnared
-	// Description: Tangled in thorns
+	DisplayName: 缠捕
+	Description: 被荆棘缠绕
 }
 
 FatigueDebuff: {
-	// DisplayName: Fatigue
-	// Description: You are overwhelmed with tiredness.
+	DisplayName: 心力交瘁
+	Description: 你被疲惫压垮了。
 }
 
 FeverDebuff: {
-	// DisplayName: Fever
-	// Description: You feel extremely ill.
+	DisplayName: 发烧
+	Description: 你感觉冷极了。
 }
 
 FleshCrystalsDebuff: {
-	// DisplayName: Flesh Crystals
-	// Description: ... The pain... it's... unbearable
+	DisplayName: 肉体结晶
+	Description: ……无比痛苦……无法忍受……
 }
 
 GlowingPustulesDebuff: {
-	// DisplayName: Glowing Pustules
-	// Description: ... I have to carry on my work.
+	DisplayName: 炽热脓包
+	Description: ……我必须继续工作了。
 	// Effect: -10 health per second
 }
 
 GreenRashesDebuff: {
-	// DisplayName: Green Rashes
-	// Description: ... Really itchy
+	DisplayName: 绿色皮疹
+	Description: ……真痒啊
 	// Effect: -5 health per second
 }
 
 HairLossDebuff: {
-	// DisplayName: Hair Loss
-	// Description: Your hair is gone!
+	DisplayName: 脱发
+	Description: 你头发没了！
 }
 
 HazardLaserDebuff: {
-	// DisplayName: Incinerated!
-	// Description: You are being lasered!
+	DisplayName: 烧起来了！
+	Description: 你被镭射焚化了！
 }
 
 HeadacheDebuff: {
-	// DisplayName: Headache
-	// Description: Sudden and pounding pain from the inside of your skull.
+	DisplayName: 头痛
+	Description: 迅猛又剧烈的疼痛从颅骨内传来
 }
 
 HeavyRadiationDebuff: {
-	// DisplayName: Heavy Radiation
-	// Description: Stats greatly decreased due to radioactivity
+	DisplayName: 重辐射
+	Description: 辐射导致所有属性大幅降低
 }
 
 HemorrhageDebuff: {
-	// DisplayName: Hemorrhaging
-	// Description: The crystals... they're sharp... it hurts to move...
+	DisplayName: 大出血
+	Description: 那些晶体……太锋利了……我一动就割伤我……
 }
 
 InfestedDebuff: {
-	// DisplayName: Infested
-	// Description: Larvae are eating away at your flesh
+	DisplayName: 蝇虫滋生
+	Description: 蛆虫正在啃噬你的肉体
 }
 
 NauseaDebuff: {
-	// DisplayName: Nausea
-	// Description: You feel sick
+	DisplayName: 反胃
+	Description: 你感觉有点恶心
 }
 
 NecrosisDebuff: {
-	// DisplayName: Necrosis
-	// Description: My extremities... numb... black and dead...
+	DisplayName: 坏死
+	Description: 我的四肢……麻木……焦黑又枯萎
 }
 
 PillSickness: {
-	// DisplayName: Pill Sickness
-	// Description: You feel sick
+	DisplayName: 药丸疾病
+	Description: 你感觉有点恶心
 }
 
 RadiationDebuff: {
-	// DisplayName: Irradiated
-	// Description: You are dying of radiation!
+	DisplayName: 辐射致死
+	Description: 你正在死于辐射。
 }
 
 RadioactiveFalloutDebuff: {
-	// DisplayName: Radioactive Fallout
-	// Description: Stats greatly decreased due to radioactivity
+	DisplayName: 辐射残尘
+	Description: 辐射导致所有属性大幅下降
 }
 
 ShockDebuff: {
-	// DisplayName: Shock
-	// Description: What have I become..?
+	DisplayName: 休克
+	Description: 我变成了什么……？
 }
 
 SkinBurnDebuff: {
-	// DisplayName: Skin Burn
-	// Description: Your skin is burning!
+	DisplayName: 皮肤灼伤
+	Description: 你的皮肤燃烧起来了！
 }
 
 SnippedDebuff: {
-	// DisplayName: Snipped
-	// Description: Halved wing time
+	DisplayName: 折翼
+	Description: 飞行时间减半
 }
 
 SpiderSwarmedDebuff: {
-	// DisplayName: Swarmed!
-	// Description: No! Not the spiders! Aaaaah!
+	DisplayName: 蜂拥而至！
+	Description: 不！不是蜘蛛！啊啊啊！
 }
 
 StaticStunDebuff: {
-	// DisplayName: Static Shock!
-	// Description: You are stunned by electricity!
+	DisplayName: 静电休克！
+	Description: 你被电流眩晕了！
 }
 
 Stunned2Debuff: {
-	// DisplayName: Snared!
-	// Description: You are stunned!
+	DisplayName: 被缠住了！
+	Description: 你被眩晕了！
 }
 
 StunnedDebuff: {
-	// DisplayName: Stunned!
-	// Description: You are stunned!
+	DisplayName: 被打晕了！
+	Description: 你被眩晕了！
 	// Effect: Makes the afflicted immobile
 }
 
 BInfectionDebuff: {
-	// DisplayName: Bacterial Infection
-	// Description: Yucky!
+	DisplayName: 细菌感染
+	Description: 真恶心！
 	// Effect: -100 health per second
 }
 
 AndroidMinionBuff: {
-	// DisplayName: Android Minion
-	// Description: A small android will fight for you
+	DisplayName: 机器人仆从
+	Description: 一个小机器人为你而战
 }
 
 CorpseSkullBuff: {
-	// DisplayName: Corpse-Walker Skull
-	// Description: The dried up skull will fight for you
+	DisplayName: 行骸骷髅
+	Description: 干枯的骷髅会为你而战
 }
 
 CystlingBuff: {
-	// DisplayName: Cystling
-	// Description: A cystling will infect others for you
+	DisplayName: 囊肿
+	Description: 一颗囊肿会帮你感染敌人
 }
 
 ForretBuff: {
-	// DisplayName: Forret
-	// Description: The horned ferret will fight for you
+	DisplayName: 鹿角雪貂
+	Description: 鹿角雪貂会为你而战
 }
 
 LogStaffBuff: {
-	// DisplayName: LOG
-	// Description: A small log, perhaps a tiny squirrel is hiding inside it
+	DisplayName: 圆木
+	Description: 一棵小圆木，可能还有只小松鼠藏在里面
 }
 
 MagmaCubeBuff: {
-	// DisplayName: Magma Cube
-	// Description: The molten jelly cube will fight for you
+	DisplayName: 岩浆怪
+	Description: 熔融果冻立方体会为你而战
 }
 
 TeslaGeneratorBuff: {
-	// DisplayName: Tesla Field Generator
-	// Description: A small generator is creating a tesla field
+	DisplayName: 特斯拉电场发生器
+	Description: 一台小型发生器在生成特斯拉电场
 }
 
 XeniumTurretBuff: {
-	// DisplayName: Xenium Autoturret
-	// Description: Pewpewpewpewpewpew
+	DisplayName: 异金自动炮塔
+	Description: 砰砰砰砰砰砰！
 }
 
 MicroshieldCoreCooldown: {
-	// DisplayName: Broken Microshield
-	// Description: Shield is restoring
+	DisplayName: 微盾破碎
+	Description: 微盾恢复中
 }
 
 HoloMinionBuff: {
-	// DisplayName: Hologram
-	// Description: Wait, how do holograms hit things?
+	DisplayName: 全息投影
+	Description: 等等，全息投影怎么打人的？
 }
 
 MoonflareGuardianBuff: {
-	// DisplayName: Moonflare Guardian
-	// Description: A Moonflare Guardian will fight for you
+	DisplayName: 月辉护卫
+	Description: 一个月辉护卫为你而战
 }
 
 NaturePixieBuff: {
-	// DisplayName: Nature Pixie
-	// Description: A Nature Pixie will annoy enemies for you
+	DisplayName: 自然仙灵
+	Description: 一只自然仙灵为你干扰敌人
 }
 
 JyrinaMountBuff: {
 	# Mounts
-	// DisplayName: Ukko's Steed
+	DisplayName: 乌戈战马
 	# Mounts
-	// Description: Is that the sound of an approaching thunderstorm I hear?
+	Description: 我听到了雷暴将至的声音吗？
 }
 
 BabyRockpileBuff: {
 	# Pets
-	// DisplayName: Baby Rockpile
+	DisplayName: 岩儡宝宝
 	# Pets
-	// Description: Never seen a pile of rocks dance before
+	Description: 石头会跳舞，闻所未闻。
 }
 
 BouquetOfThornsBuff: {
-	// DisplayName: Bouquet of Thorns
-	// Description: A gift for the newly divorced
+	DisplayName: 荆棘丛
+	Description: 送给新离婚的人
 }
 
 CuddlyTeratomaBuff: {
-	// DisplayName: Cuddly Teratoma
-	// Description: Don't stand still for too long
+	DisplayName: 可爱畸胎瘤
+	Description: 不要站着不动太久
 }
 
 ErhanPetBuff: {
-	// DisplayName: Angel & Devil
-	// Description: They're bickering about something non-stop
+	DisplayName: 天使与恶魔
+	Description: 他们在不停地为某事争吵
 }
 
 HalPetBuff: {
-	// DisplayName: Ham Sandwich
-	// Description: '''"Fear me"'''
+	DisplayName: 火腿三明治
+	Description: “畏惧我”
 }
 
 KS3PetBuff: {
-	// DisplayName: Slayer Projector
-	// Description: He's bored and needs some entertainment
+	DisplayName: 弑君者投影
+	Description: 他很无聊，需要一些乐子
 }
 
 OcciePetBuff: {
-	// DisplayName: Occie
-	// Description: Octavia's kitty cat!
+	DisplayName: 欧西
+	Description: 奥克塔微娅的可爱小猫！
 }
 
 PetChickenBuff: {
-	// DisplayName: Chicken Pet
-	// Description: Cluck cluck
+	DisplayName: 宠物鸡
+	Description: 咯咯 咯咯
 }
 
 XenomiteElementalPetBuff: {
-	// DisplayName: Xenomite Elemental
-	// Description: Cute.
+	DisplayName: 异辉元素
+	Description: 可爱。
 }
 
 TiedPetBuff: {
 	// DisplayName: Tieny
-	// Description: '''"Spooked"'''
+	Description: "\"可怕\""
 }
 
 NebPetBuff: {
-	// DisplayName: Chibi Nebby
-	// Description: Nebbity Nobbity Nibbity Nuu, this small star gril be followin' you
+	DisplayName: 小涅比
+	Description: 涅比涅比涅~，这颗可爱的小星星会跟着你
 }
 
 ToasterPetBuff: {
-	// DisplayName: Household Heatray
-	// Description: Its heating filament is inadequate to its needs
+	DisplayName: 家用热射线
+	Description: 它的加热丝满足不了它的需求
 }
 
 MiniGigaporaPetBuff: {
-	// DisplayName: Mini Gigapora
-	// Description: You know the drill
+	DisplayName: 迷你钻机
+	Description: 你知道这台钻机
 }
 
 XenoemiaBuff: {
-	// DisplayName: Xenoemia
-	// Description: A walking infection
+	DisplayName: 异金疫晶
+	Description: 行走的瘟疫
 }
 
 CleaverPetBuff: {
-	// DisplayName: Omini Cleaver
-	// Description: *Loud metal clank noise*
+	DisplayName: 迷你斩切刃
+	Description: *吵闹的金属叮当声*
 }
 
 EggPetBuff: {
-	// DisplayName: The Egg
-	// Description: The Egg
+	DisplayName: 一个鸡蛋
+	Description: 一个鸡蛋
 }
 
 BasanPetBuff: {
-	// DisplayName: Baby Basan
-	// Description: Flamin' hot
+	DisplayName: 波山宝宝
+	Description: 火焰般炽热
 }
 
 CockatricePetBuff: {
-	// DisplayName: Baby Cockatrice
-	// Description: It's giving you a deadly glare
+	DisplayName: 鸡蛇宝宝
+	Description: 它在给你死亡凝视
 }
 
 BileFlaskBuff: {
-	// DisplayName: Weapon Imbue: Bile
-	// Description: Melee attacks inflict Burning Acid
+	DisplayName: 武器灌注：胆汁
+	Description: 近战攻击造成沸腾酸液
 }
 
 BolineFlowerBuff: {
-	// DisplayName: Flower Power
-	// Description: Increased life regen and knockback immunity
+	DisplayName: 繁花之力
+	Description: 增加生命回复，免疫击退
 	/* Effect:
 		'''
 		+4 life regen
@@ -401,18 +401,18 @@ BolineFlowerBuff: {
 }
 
 CharismaPotionBuff: {
-	// DisplayName: Charisma
-	// Description: Shops have lower prices and enemies drop more gold
+	DisplayName: 魅力
+	Description: 商店会降价，敌人掉落更多金币
 }
 
 CruxCardBuff: {
-	// DisplayName: Crux Card
-	// Description: Right-click to despawn spirit summons
+	DisplayName: 魂符
+	Description: 右键使用灵魂召唤
 }
 
 CrystalKnowledgeBuff: {
-	// DisplayName: Crystal Knowledge
-	// Description: Increased damage and resistance to the crystal's elements
+	DisplayName: 水晶认知
+	Description: 增加水晶的元素属性攻击与抗性
 	/* Effect:
 		'''
 		+4% elemental damage per active crystal of the element
@@ -421,76 +421,76 @@ CrystalKnowledgeBuff: {
 }
 
 HolyFireDebuff: {
-	// DisplayName: Incandescence
-	// Description: NO! TOO GLORIOUS! STOP!
+	DisplayName: 白炽
+	Description: 不！！太耀眼了！！停下！！
 	// Effect: -100 health per second
 }
 
 RevolverTossDebuff: {
-	// DisplayName: Epic Fail!
-	// Description: You fool! You idiot! You dropped your gun!
+	DisplayName: 重大失误！！
+	Description: 你这白痴！你这笨蛋！你没接住枪！
 }
 
 SerumWithdrawalDebuff: {
-	// DisplayName: Serum Withdrawal
-	// Description: Slowed and cannot take more serums
+	DisplayName: 血清戒断
+	Description: 减速，不能使用血清
 }
 
 EnergyRegenBuff: {
-	// DisplayName: Energy Regeneration
-	// Description: Increased Energy regen
+	DisplayName: 能量再生
+	Description: 增加能量回复
 }
 
 EnergyStationBuff: {
-	// DisplayName: Energy Regeneration
-	// Description: Increased Energy regen
+	DisplayName: 能量再生
+	Description: 增加能量回复
 }
 
 EvilJellyBuff: {
-	// DisplayName: Devilishly Delicious
-	// Description: Increased Shadow damage and drop rate of Shadow Fuel
+	DisplayName: 恶魔般可口
+	Description: 增加暗影属性伤害与暗影燃料的掉落概率
 }
 
 ExplosiveFlaskBuff: {
-	// DisplayName: Weapon Imbue: Nitroglycerine
-	// Description: Melee attacks gain the Explosive bonus
+	DisplayName: 武器灌注：硝酸甘油
+	Description: 近战武器获得爆炸属性
 }
 
 GraniteAuraBuff: {
-	// DisplayName: Granite Aura
-	// Description: You seep with energy
+	DisplayName: 花岗岩光环
+	Description: 你充满了能量
 	// Effect: +20% whip speed and damage
 }
 
 HammerBuff: {
-	// DisplayName: Heavy
-	// Description: Increased fall speed
+	DisplayName: 沉重
+	Description: 增加下落速度
 }
 
 HeartInsigniaBuff: {
-	// DisplayName: Heart Rush
-	// Description: Life regen greatly increased
+	DisplayName: 心跳加速
+	Description: 生命回复大幅提升
 	// Effect: +3 life regen
 }
 
 HKStatueBuff: {
-	// DisplayName: ...
-	// Description: You feel like you're being watched...
+	DisplayName: ……
+	Description: 你觉着你正被注视着……
 }
 
 NestWandBuff: {
-	// DisplayName: Chikcen
-	// Description: Chikcen
+	DisplayName: 鸡
+	Description: 鸡
 }
 
 NebHealBuff: {
-	// DisplayName: Vigorous Aura
-	// Description: A strange aura is healing you...
+	DisplayName: 活力光环
+	Description: 一个奇怪的光环正在治疗你……
 }
 
 BrokenArmorDebuff: {
-	// DisplayName: Broken Armor
-	// Description: waa
+	DisplayName: 破甲
+	Description: 哇啊
 	/* Effect:
 		'''
 		Halves defense
@@ -499,20 +499,20 @@ BrokenArmorDebuff: {
 }
 
 ContagionShardDebuff: {
-	// DisplayName: Contagion Shard
-	// Description: yowie!
+	DisplayName: 感染性碎片
+	Description: 呦哇！痛！
 	// Effect: -4 health per second for each shard impaled
 }
 
 DisarmedDebuff: {
-	// DisplayName: Disarmed
-	// Description: oopsies
+	DisplayName: 缴械
+	Description: 哦呀！
 	// Effect: -66% contact damage (-25% for bosses)
 }
 
 DragonblazeDebuff: {
-	// DisplayName: Dragonblaze
-	// Description: grrr
+	DisplayName: 龙炎
+	Description: 咕嗷咕嗷！
 	/* Effect:
 		'''
 		No health regeneration
@@ -523,8 +523,8 @@ DragonblazeDebuff: {
 }
 
 ElectrifiedDebuff: {
-	// DisplayName: Electrified
-	// Description: zip zap
+	DisplayName: 带电
+	Description: 嗞啦嗞啦
 	/* Effect:
 		'''
 		-5 health per second
@@ -533,24 +533,24 @@ ElectrifiedDebuff: {
 }
 
 FlagbearerBuff: {
-	// DisplayName: Rallied
-	// Description: Increased movement speed, defense, and damage
+	DisplayName: 集结
+	Description: 提升移动速度、防御力与伤害
 }
 
 IceFrozen: {
-	// DisplayName: Frozen
-	// Description: brrr
+	DisplayName: 冻结
+	Description: 呜！真冷！
 	// Effect: Makes the afflicted immobile, and takes damage from falling
 }
 
 IncisorDebuff: {
 	// DisplayName: Incisored
-	// Description: sliced
+	Description: 咔嚓咔嚓
 	// Effect: Damage penetrates +5 defense per Spirit Level
 }
 
 MoonflareDebuff: {
-	// DisplayName: Moonflare
+	DisplayName: 月辉
 	// Description: ":("
 	/* Effect:
 		'''
@@ -564,14 +564,14 @@ MoonflareDebuff: {
 }
 
 NecroticGougeDebuff: {
-	// DisplayName: Necrotic Gouge
-	// Description: owie :(
+	DisplayName: 伤痕坏死
+	Description: 嗷:(
 	// Effect: The afflicted bursts into blood on death
 }
 
 PureChillDebuff: {
-	// DisplayName: Pure Chill
-	// Description: Reduced movement and loss of life
+	DisplayName: 净寒
+	Description: 降低移动速度，造成生命流失
 	/* Effect:
 		'''
 		No health regeneration
@@ -581,28 +581,28 @@ PureChillDebuff: {
 }
 
 RoosterBoostBuff: {
-	// DisplayName: Rooster Boostered
+	DisplayName: 兴奋鸡
 	// Description: ":D"
 }
 
 SandDustDebuff: {
-	// DisplayName: Dusted
-	// Description: Defense slightly decreased
+	DisplayName: 染尘
+	Description: 防御略微降低
 }
 
 sansDebuff: {
 	// DisplayName: sans
-	// Description: Bad time time
+	Description: 坏时光
 }
 
 SilverwoodArrowDebuff: {
-	// DisplayName: Silverwood Arrow
-	// Description: yowie!
+	DisplayName: 银木箭
+	Description: 呦哇！痛！
 	// Effect: -3.5 health per second for each arrow impaled
 }
 
 StoneskinBuff: {
-	// DisplayName: Stoneskin
+	DisplayName: 岩石皮肤
 	// Description: ""
 }
 
@@ -612,8 +612,8 @@ TidalWakeDebuff: {
 }
 
 UkonArrowDebuff: {
-	// DisplayName: Ukonvasara Arrow
-	// Description: yowie!
+	DisplayName: 神锤之矢
+	Description: 呦哇！痛！
 	// Effect: -50 health per second for each arrow impaled
 }
 
@@ -630,7 +630,7 @@ ViralityDebuff: {
 }
 
 OblitBuff1: {
-	// DisplayName: Obliteration Motivation
+	DisplayName: 歼灭驱力
 	// Description: Increased damage and defense, reduced dash cooldown
 }
 
@@ -655,28 +655,28 @@ OblitBuff5: {
 }
 
 PanaceaBuff: {
-	// DisplayName: Panacea
-	// Description: You feel great
+	DisplayName: 万灵药
+	Description: 你感觉好极了
 }
 
 RevolverTossBuff: {
-	// DisplayName: Cool Bonus
-	// Description: Boosted firerate for being cool!
+	DisplayName: 酷
+	Description: 攻速提高，因为很酷！
 }
 
 RevolverTossBuff2: {
-	// DisplayName: Extra Cool Bonus
-	// Description: Boosted firerate for being cool!
+	DisplayName: 非常酷
+	Description: 攻速提高，因为很酷！
 }
 
 RevolverTossBuff3: {
-	// DisplayName: Extremely Cool Bonus
-	// Description: Boosted firerate for being cool!
+	DisplayName: 太酷了！
+	Description: 攻速提高，因为很酷！
 }
 
 RowanAuraBuff: {
-	// DisplayName: Rowan Aura
-	// Description: Empowered by nature itself
+	DisplayName: 花楸树光环
+	Description: 大自然赋予的力量
 	/* Effect:
 		'''
 		25% decreased summon damage
@@ -686,48 +686,48 @@ RowanAuraBuff: {
 }
 
 RowanBerryBuff: {
-	// DisplayName: Rowan Aura
-	// Description: Massive improvements to all stats
+	DisplayName: 花楸树光环
+	Description: 所有属性显著提升
 }
 
 ShadowFuelBuff: {
-	// DisplayName: Shadow Fuel
-	// Description: Increased Shadow damage
+	DisplayName: 暗影燃料
+	Description: 增加暗影元素伤害
 }
 
 Sharpen2Buff: {
-	// DisplayName: Sharpened II
-	// Description: Melee weapons have high armor penetration
+	DisplayName: 锋利II
+	Description: 近战武器获得高额护甲穿透
 }
 
 Sharpen3Buff: {
-	// DisplayName: Sharpened III
-	// Description: Melee weapons have extreme armor penetration
+	DisplayName: 锋利III
+	Description: 近战武器获得极高的护甲穿透
 }
 
 ShineArmour2Buff: {
-	// DisplayName: Shined Armor II
-	// Description: Increased defense
+	DisplayName: 闪亮护甲II
+	Description: 增加防御值
 }
 
 ShineArmour3Buff: {
-	// DisplayName: Shined Armor III
-	// Description: Greatly increased defense
+	DisplayName: 闪亮护甲III
+	Description: 大幅增加防御值
 }
 
 ShineArmourBuff: {
-	// DisplayName: Shined Armor
-	// Description: Increased defense
+	DisplayName: 闪亮护甲
+	Description: 增加防御值
 }
 
 SoulBaubleBuff: {
-	// DisplayName: Magic Absorption
-	// Description: Increased magic damage from draining enemies
+	DisplayName: 魔力汲取
+	Description: 对流失生命的敌人造成更高的魔法伤害
 }
 
 SunAuraBuff: {
-	// DisplayName: Sun Aura
-	// Description: Empowered by ancient lihzahrd powers
+	DisplayName: 太阳光环
+	Description: 被远古蜥蜴的力量增强
 	/* Effect:
 		'''
 		+15% summon damage
@@ -736,58 +736,58 @@ SunAuraBuff: {
 }
 
 VasaraHealBuff: {
-	// DisplayName: Shaman's Aura
-	// Description: Greatly increased life regeneration
+	DisplayName: 萨满光环
+	Description: 大幅增加生命回复
 }
 
 VendettaPotionBuff: {
-	// DisplayName: Poison Thorns
-	// Description: Attackers also take damage, and get inflicted by poison
+	DisplayName: 剧毒荆棘
+	Description: 攻击你的敌人也会受到伤害且中毒
 }
 
 VigourousBuff: {
-	// DisplayName: Vigorous Spirit
-	// Description: Greatly increased life regeneration
+	DisplayName: 精神抖擞
+	Description: 大幅增加生命回复
 }
 
 WellFed4: {
-	// DisplayName: Delightfully Indulged
-	// Description: Massive improvements to all stats
+	DisplayName: 放纵愉悦
+	Description: 所有属性显著提升
 }
 
 GonkPetBuff: {
-	// DisplayName: Samus
-	// Description: From the hit game: Doom
+	DisplayName: 萨姆斯
+	Description: 来自著名射击游戏：毁灭战士
 }
 
 LantardPetBuff: {
-	// DisplayName: Fluffy Boi
-	// Description: Fluff.
+	DisplayName: 毛茸茸的小家伙
+	Description: 毛茸茸。
 }
 
 LizzyPetBuff: {
-	// DisplayName: Lizzy
-	// Description: The green with horns
+	DisplayName: 利兹
+	Description: “长角的绿色生物”
 }
 
 LegoPetBuff: {
-	// DisplayName: Lego Man
-	// Description: Don't step on it!
+	DisplayName: 乐高小人
+	Description: 别踩到了！
 }
 
 MegaswavePetBuff: {
-	// DisplayName: Miniswave
-	// Description: A truly mini wave
+	DisplayName: Miniswave（迷你波浪）
+	Description: 货真价实的迷你波浪
 }
 
 UnconPetBuff: {
-	// DisplayName: Tremor
-	// Description: No, not the mod
+	DisplayName: 震颤
+	Description: 不，不是那个模组
 }
 
 WaasephiPetBuff: {
 	// DisplayName: Waasephini
-	// Description: Waa!
+	Description: Waa！
 }
 
 IslandDebuff: {
@@ -796,8 +796,8 @@ IslandDebuff: {
 }
 
 SoakedDebuff: {
-	// DisplayName: Soaked
-	// Description: moist
+	DisplayName: 浸湿
+	Description: 湿润
 	/* Effect:
 		'''
 		-4% movement speed
@@ -807,8 +807,8 @@ SoakedDebuff: {
 }
 
 RoosterAuraBuff: {
-	// DisplayName: Rooster Boost
-	// Description: You feel bucked up... and annoyed
+	DisplayName: 兴奋鸡
+	Description: 你感到振奋……与恼怒
 	/* Effect:
 		'''
 		Increased jump height
@@ -879,7 +879,7 @@ PumpkabooPetBuff: {
 }
 
 HydraAcidDebuff: {
-	// DisplayName: Hydra Acid
+	DisplayName: 九头蛇酸液
 	// Description: BLLAARRG
 	/* Effect:
 		'''
@@ -913,13 +913,13 @@ TimeFrozenDebuff: {
 }
 
 HammerBuff2: {
-	// DisplayName: Heavy
-	// Description: Increased fall speed
+	DisplayName: 沉重
+	Description: 增加下落速度
 }
 
 XeniumGasDebuff: {
-	// DisplayName: Virulent Gas
-	// Description: uh oh stinky!
+	DisplayName: 剧毒气体
+	Description: 呕呕，臭死了
 	// Effect: The afflicted takes 30% more damage
 }
 
@@ -1011,8 +1011,8 @@ Spooked: {
 }
 
 SkirmishBuff: {
-	// DisplayName: Skirmish
-	// Description: Greatly increased enemy spawn rate
+	DisplayName: 争斗
+	Description: 显著提高敌人生成速度
 }
 
 WanderingSoulLanternBuff: {
@@ -1060,18 +1060,18 @@ TinyWardenPetBuff: {
 }
 
 BLTPetBuff: {
-	// DisplayName: Calico Cat
-	// Description: A scaredy cat
+	DisplayName: 三花猫
+	Description: 一只胆小的猫咪
 }
 
 BLTSandwichBuff: {
-	// DisplayName: B.L.T. Sandwich
-	// Description: Stands for Big Luigi Toast I think
+	DisplayName: B.L.T.三明治
+	Description: 我觉得B.L.T可能代表Big Luigi Toast
 }
 
 HydraCorrosionBuff: {
-	// DisplayName: Hydric Acid
-	// Description: All poison weapons inflict Hydra Acid
+	DisplayName: 九头蛇酸液
+	Description: 所有毒元素属性武器施加九头蛇酸液减益
 }
 
 ClockworkClockBuff: {
@@ -1085,13 +1085,13 @@ ShadowFormBuff: {
 }
 
 UkkonenBuff: {
-	// DisplayName: Ukkonen
-	// Description: A thundering Ukkonen to fight for you!
+	DisplayName: 乌戈雷云
+	Description: 一朵乌戈雷云为你而战！
 }
 
 MiniDiggerBuff: {
-	// DisplayName: Mini Digger
-	// Description: Your own personal protector!
+	DisplayName: 迷你匕首
+	Description: 你的私人保镖！
 }
 
 ShadeboundBuff: {
@@ -1100,8 +1100,8 @@ ShadeboundBuff: {
 }
 
 SoulboundBuff: {
-	// DisplayName: Soulbound
-	// Description: Chance to cause lost souls to appear from slain enemies
+	DisplayName: 灵魂绑定
+	Description: 击杀的敌人身上有概率出现迷失灵魂
 }
 
 CriticadeBuff: {
@@ -1125,8 +1125,8 @@ MarionetteBuff: {
 }
 
 AsterisPetBuff: {
-	// DisplayName: Chibi Asteris
-	// Description: In case you ever wanted a li'l peacekeeper to keep you company.
+	DisplayName: 小Asteris
+	Description: 以防你需要一些维和人员的陪同
 }
 
 HauntedChainsPetBuff: {
@@ -1135,8 +1135,8 @@ HauntedChainsPetBuff: {
 }
 
 CloudCallerPetBuff: {
-	// DisplayName: Cloud Doggy
-	// Description: Bork
+	DisplayName: 云狗狗
+	Description: 汪汪
 }
 
 OmegaMagnetDroneBuff: {
@@ -1156,7 +1156,7 @@ TimeReverseDebuff: {
 
 LightningStoneBuff: {
 	// DisplayName: Thunder Stone
-	// Description: Rock on, brother!
+	Description: 摇起来，兄弟！
 }
 
 NozaWhipDebuff: {
@@ -1165,13 +1165,13 @@ NozaWhipDebuff: {
 }
 
 MoonflareCandleBuff: {
-	// DisplayName: Moonflare Candle
-	// Description: Wards off the effects of a Graveyard
+	DisplayName: 月辉蜡烛
+	Description: 抵抗墓地环境的影响
 }
 
 NebPetBuff2: {
-	// DisplayName: Nebby
-	// Description: Nebbity Nobbity Nibbity Nuu, this small star gril be followin' you
+	DisplayName: 小涅比
+	Description: 涅比涅比涅~，这颗可爱的小星星会跟着你
 }
 
 MantleBuff: {
@@ -1186,8 +1186,8 @@ DepthAngelBuff: {
 }
 
 CursedSamuraiBuff: {
-	// DisplayName: Cursed Samurai
-	// Description: Right-click buff to clear your samurai
+	DisplayName: 咒魂武士
+	Description: 右键增益清除咒魂武士
 }
 
 GemstonesMinionBuff: {
@@ -1222,8 +1222,8 @@ ArchpriestFeatherDebuff: {
 }
 
 WeirdBloomBuff: {
-	// DisplayName: Weird Bloom
-	// Description: I am the original     Living Bloom
+	DisplayName: 怪异花朵
+	Description: 我就是最初的……生命花
 }
 
 ClashParryBuff: {
@@ -1258,7 +1258,7 @@ JoeSpiritBuff_Speed: {
 
 JoeSpiritBuff_LifeRegen: {
 	// DisplayName: Banjo Buff: Life Regen
-	// Description: Greatly increased life regeneration
+	Description: 大幅增加生命回复
 }
 
 JoeSpiritBuff_Endurance: {
@@ -1307,7 +1307,7 @@ ObsidianSkinBuff: {
 }
 
 EymenPetBuff: {
-	// DisplayName: Angel & Devil
+	DisplayName: 天使与恶魔
 	// Description: The Sequel
 }
 
@@ -1317,8 +1317,8 @@ BeetleBirdMountBuff: {
 }
 
 CommonGuardFlagCooldown: {
-	// DisplayName: Rallying Flag Cooldown
-	// Description: You cannot place another flag
+	DisplayName: 集结旗帜冷却
+	Description: 你不能放置另一面旗帜
 }
 
 VagrantsLanternPetBuff: {
@@ -1327,7 +1327,7 @@ VagrantsLanternPetBuff: {
 }
 
 ObliteratorMountBuff: {
-	// DisplayName: Omega Obliterator
+	DisplayName: 欧米伽歼灭者
 	// Description: The power of a player in my very core!
 }
 
@@ -1381,7 +1381,7 @@ FoxFireDebuff: {
 }
 
 CosmosChainsDebuff: {
-	// DisplayName: Cosmos Chains Tag
+	DisplayName: 星宇锁链标签
 	// Description: ""
 }
 
@@ -1392,12 +1392,12 @@ SlumberEelDebuff: {
 
 HoneycombStaffBuff: {
 	// DisplayName: Honeycomb Hive
-	// Description: Tell your enemies to buzz off!
+	Description: 告诉你的敌人快滚开！
 }
 
 CorruptedSentryBaseBuff: {
-	// DisplayName: Omega Sentry Stand
-	// Description: A platform for sentries
+	DisplayName: 欧米茄哨兵支架
+	Description: 一个承载哨兵的平台
 }
 
 SongbookOfHymnsBuff: {
@@ -1412,7 +1412,7 @@ DemonFlameDebuff: {
 }
 
 AkkaRoseSentryBuff: {
-	// DisplayName: Red Rose
+	DisplayName: 红玫瑰
 	// Description: Every rose has its thorns, and this one has a lot of thorns!
 }
 
@@ -1422,8 +1422,8 @@ AncientPortalBuff: {
 }
 
 CruxCardBuff2: {
-	// DisplayName: Crux Card
-	// Description: Right-click to despawn spirit summons
+	DisplayName: 魂符
+	Description: 右键使用灵魂召唤
 }
 
 BurningEyeRingDebuff: {
@@ -1552,23 +1552,23 @@ LavaSalamanderBuff: {
 }
 
 OmegaPistolTossDebuff: {
-	// DisplayName: Epic Fail!
-	// Description: You fool! You idiot! You dropped your gun!
+	DisplayName: 重大失误！！
+	Description: 你这白痴！你这笨蛋！你没接住枪！
 }
 
 OmegaPistolTossBuff: {
-	// DisplayName: Cool Bonus
-	// Description: Boosted firerate for being cool!
+	DisplayName: 酷
+	Description: 攻速提高，因为很酷！
 }
 
 OmegaPistolTossBuff2: {
-	// DisplayName: Extra Cool Bonus
-	// Description: Boosted firerate for being cool!
+	DisplayName: 非常酷
+	Description: 攻速提高，因为很酷！
 }
 
 OmegaPistolTossBuff3: {
-	// DisplayName: Extremely Cool Bonus
-	// Description: Boosted firerate for being cool!
+	DisplayName: 太酷了！
+	Description: 攻速提高，因为很酷！
 }
 
 MiniRadianPetBuff: {
@@ -1582,7 +1582,7 @@ KyrethasLockBuff: {
 }
 
 LabDroneMinionBuff: {
-	// DisplayName: Laboratory Drone
+	DisplayName: 实验室无人机
 	// Description: A sentry drone to fight for you
 }
 

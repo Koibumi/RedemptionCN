@@ -1,48 +1,48 @@
 RedeConfigClient: {
-	// DisplayName: Personal Config
+	DisplayName: 个人配置
 
 	NoBossIntroText: {
-		// Label: Disable Zelda-Styled Boss Titles
-		// Tooltip: Disables the Legend of Zelda-style boss introduction text for bosses.
+		Label: 禁用塞尔达风格的Boss头衔
+		Tooltip: 禁用《塞尔达传说》风格的boss介绍文本。
 	}
 
 	CameraLockDisable: {
-		// Label: Disable Camera Lock
-		/* Tooltip:
+		Label: 禁用镜头锁定
+		Tooltip:
 			'''
-			Disables the locked camera during cutscenes, along with the invincibility and vignette effect
-			Not recommended, at least on a first playthrough, as it can ruin the feel of things.
-			''' */
+			在过场动画中禁用视角锁定，以及伴随的特效与期间获得的无敌帧
+			不推荐开启，至少在第一次游玩此mod时不要开启，因为它会破坏演出效果。
+			'''
 	}
 
 	ShakeIntensity: {
-		// Label: Screen Shake Intensity
-		// Tooltip: Reduce to decrease the intensity of screen shaking effects, 0 will disable it entirely
+		Label: 屏幕抖动强度
+		Tooltip: 降低该选项会减弱屏幕抖动效果的强度，降低至0会完全禁用屏幕抖动
 	}
 
 	ElementalDamageTooltipStyle: {
-		// Label: Elemental Damage Tooltip Style
-		// Tooltip: Change how the appearance of elemental damage increases appear in weapon tooltips, or disable it
+		Label: 元素伤害的工具提示类型
+		Tooltip: 更改武器工具提示中元素伤害的显示方式，或禁用该功能
 	}
 
 	NoFlyBuzz: {
-		// Label: Disable Fly Buzzing
-		// Tooltip: Flies become silent
+		Label: 禁用苍蝇的嗡嗡声
+		Tooltip: 让苍蝇闭嘴
 	}
 
 	DialogueInChat: {
-		// Label: Log Cutscene Dialogue in Chat
-		// Tooltip: Dialogue from cutscenes, Chalice of Alignment, and bosses will be also sent in the text chat
+		Label: 在聊天栏里显示过场对话
+		Tooltip: 过场动画、圣杯与boss的对话也会在聊天栏里显示
 	}
 
 	LegacyNebSky: {
-		// Label: Legacy Nebuleus Sky
-		// Tooltip: Reverts Nebuleus' Final Form sky to the old rotating image
+		Label: 旧版涅布琉斯战斗背景
+		Tooltip: 使用旧版涅布琉斯二阶段的旋转战斗背景
 	}
 
 	DisableMPWarning: {
-		// Label: Disable Multiplayer Warning
-		// Tooltip: Disables warning text that shows in multiplayer
+		Label: 禁用多人模式警告
+		Tooltip: 禁用开启多人模式时出现的警告文本
 	}
 
 	BuffTooltipsDisable: {
@@ -52,77 +52,77 @@ RedeConfigClient: {
 }
 
 RedeConfigServer: {
-	// DisplayName: Global Config
+	DisplayName: 全局配置
 
 	DialogueWaitTime: {
-		// Label: Extra Dialogue Wait Time
-		/* Tooltip:
+		Label: 额外的对话等待时间
+		Tooltip:
 			'''
-			Increases duration of dialogue text persisting before moving on, increase if you're a slow reader
-			Value is in seconds.
-			''' */
+			增加对话文本的持续时间，如果你的阅读速度较慢，可以选择增加
+			增加的数值其单位为秒。
+			'''
 	}
 
 	DialogueSpeed: {
-		// Label: Dialogue Text Speed
-		/* Tooltip:
+		Label: 文本对话速度
+		Tooltip:
 			'''
-			Only recommend changing if the dialogue speed is too slow or fast normally.
-			This is how much less time measured in seconds for each letter to appear, higher = faster.
-			The faster you make it, the harder it is to read before finishing, so also adjust Extra Dialogue Wait Time
-			''' */
+			只有在对话速度太慢或正常情况下太快时才建议更改。
+			这是每个字出现的时间，调高=调快。
+			你设置得越快，阅读起来就越困难，所以还应该调整额外的对话等待时间
+			'''
 	}
 
 	ElementDisable: {
-		// Label: Disable Elements
-		// Tooltip: Disables elemental resistances and damage
+		Label: 禁用元素属性系统
+		Tooltip: 禁用元素抗性和元素伤害
 	}
 
 	VanillaGuardPointsDisable: {
-		// Label: Disable Guard Points on Vanilla Enemies
-		// Tooltip: Disables vanilla enemies from having Guard Points
+		Label: 禁用原版敌人的格挡值
+		Tooltip: 禁用原版敌人的格挡值
 	}
 
 	NoPZBuildUp: {
-		// Label: No Patient Zero Build-Up
-		// Tooltip: Makes the boss begin the fight instantly, mainly for no-hitters. (This will cause the boss's pulse effect to not sync well with the music)
+		Label: 跳过零号病患的开场蓄力
+		Tooltip: 使Boss立刻开启战斗，为急着与Boss战斗的人设置。(注意：这会导致Boss的演出效果与音乐协调得不是很好)
 	}
 
 	FindNewStructureCoords: {
-		// Label: Reset Structure Coords
-		/* Tooltip:
+		Label: 重置结构坐标
+		Tooltip:
 			'''
-			Upon entering the world, the game will search for important tiles of structures to set their coordinates
-			Only necessary if you want to relocate structures, e.g. destroying the surface portal and placing the portal frame elsewhere
-			While off, the coords are set and won't be changed
-			''' */
+			进入世界后，游戏会检索重要的建筑方块，并设置它们的坐标
+			此选项仅在你想重置重要结构时才建议开启，例如摧毁地表传送门并将传送门框架生成在其他地方。
+			关闭时，坐标已被设定，不会更改。
+			'''
 	}
 
-	// FunniHeader: The Funnies (Remember to disable these before intending to generate a normal world!)
+	FunniHeader: 滑稽世界(打算生成正常世界的时候，记得禁用它们)
 
 	FunniSpiders: {
-		// Label: Oops! All spider!
-		// Tooltip: Generating a new world will cause all stone blocks to become infested stone
+		Label: 哎呀！全是蜘蛛！
+		Tooltip: 生成新世界时将所有石块转化为虫蚀石块。
 	}
 
 	FunniWasteland: {
-		// Label: Alright, who set off the nuke?
-		// Tooltip: Generating a new world will have a Wasteland biome naturally generate (This can break progression, obviously)
+		Label: 好吧，是谁引爆了核弹？
+		Tooltip: 生成新世界时会自动生成一片废土(显而易见，这大概会破坏正常的流程体验)。
 	}
 
 	FunniAllWasteland: {
-		// Label: Liden at home:
-		// Tooltip: Generating a new world will convert every tile into it's irradiated version (This can break progression, obviously)
+		Label: 利登的家：
+		Tooltip: 生成新世界时将其物块转换为对应的辐射版本(显而易见，这大概会破坏正常的流程体验)。
 	}
 
 	FunniJanitor: {
-		// Label: The Janitor's Last Stand
-		// Tooltip: Generating a new world will create a clean lab with safe laboratory tiles and no sludge (This can break progression, obviously)
+		Label: 清洁工工作的最终成果
+		Tooltip: 生成新世界时将产生一个干净的实验室。只有安全的实验室物块，没有污泥块(显而易见，这大概会破坏正常的流程体验)。
 	}
 
 	FunniAncient: {
-		// Label: Ancient World
-		// Tooltip: Generating a new world will convert tiles to their ancient or gathic version, and gathic tombs will gen more frequently
+		Label: 远古世界
+		Tooltip: 生成新世界时将其物块转换为对应的加苏拉姆或远古版本。加苏拉姆墓葬会更频繁地生成。
 	}
 
 	FunniNoSoulless: {
@@ -135,17 +135,17 @@ ElementDamageTooltipEnum: {
 	// Tooltip: ""
 
 	Disabled: {
-		// Label: Disabled
+		Label: 禁用
 		// Tooltip: Don't display elemental damage in tooltip
 	}
 
 	ShowAdded: {
-		// Label: Show Added
+		Label: 显示添加内容
 		// Tooltip: e.g. [base damage + elemental damage inc.]
 	}
 
 	ShowTotalled: {
-		// Label: Show Totalled
+		Label: 显示完整内容
 		// Tooltip: e.g. [base damage (elemental damage total)]
 	}
 }

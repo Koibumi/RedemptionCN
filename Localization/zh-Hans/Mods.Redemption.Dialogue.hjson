@@ -1,10 +1,10 @@
 General: {
 	// NoRevivialPotion: You aren't holding a Rallying Potion.
-	// UnconsciousStatus1: "{0} has been knocked out for less than a minute."
-	// UnconsciousStatus2: "{0} has been knocked out for {1} minute(s)."
-	// Lad: lad
-	// Lass: lass
-	// Lassy: lassy
+	UnconsciousStatus1: "{0}被打晕不到一分钟。"
+	UnconsciousStatus2: "{0}被打晕{1}分钟(秒)了。"
+	Lad: 小伙子
+	Lass: 女孩
+	Lassy: 丫头
 	// Sonnie: sonnie
 	// Mister: mister
 	// Missy: missy
@@ -12,57 +12,57 @@ General: {
 }
 
 Angler: {
-	// WastelandFish: You did WHAT with a nuke?! Think of all the cool fish you blew up... but now there could be a super mutated one that's COOLER! Go look for one!
-	// WastelandLocation: Caught in the Wasteland
+	WastelandFish: 你用核弹做了什么？！一想到那些炫酷的鱼被炸飞了我就…不过现在，那里可能有更炫酷的超级突变鱼！去给我找一条！
+	WastelandLocation: 抓捕位置：废土
 }
 
 Nurse: {
-	// Radiation: Excuse me? You want me to cure radiation? What do you take me for, a miracle worker?
-	// Radiation2: " Go find that robot {0} and wolf down some of his pills. And get away from me, I don't want to get irradiated too!"
+	Radiation: 你说什么？你想让我治好辐射？你把我当成什么了，大仙吗？
+	Radiation2: " 去找那个机器人{0}，吃点他的药丸。我远点，我可不想也被辐射！"
 }
 
 TBot: {
-	// GuideDialogue: "{0} knows quite a lot about this place you call home. It's way more interesting and lively compared to where I'm from. And less hazardous to your kind."
-	// MerchantDialogue: "{0} is... Interesting I suppose. Though I don't appreciate him constantly trying to barter with me, I don't want his relatively weak tools or dirt."
-	// DryadDialogue: "{0} has informed me of 'Corruption' in your world. What is it exactly? A plague in the world that spreads madness and hate, or something more eldritch in nature? It's somewhat similar to my concept of corruption, more accurately called assimilation. My kind being assimilated turns them from free-thinking and having personality, into husks of themselves, who only take orders from Girus."
-	// NurseDialogue: "{0} asks for my second opinion often. I'm happy to help."
-	// ArmsDealerDialogue: "{0}'s weapons are useless to me. I already own a wide arsenal of destructive firearms and melee weapons, and I would rather not use them on living beings, as it would violate the first Law of Robotics."
-	// CyborgDialogue: That... thing. The Cyborg. It disturbs me to my very core.
-	// PrincessDialogue: "{0} asks me for lollipops after her checkups. Reminds me of someone I cared for. Heh."
-	// MechanicDialogue: "{0} and I have a knack for tinkering with the mechanical. We get along well."
-	// TruffleDialogue: "{0}'s physiology confuses me."
-	// Morning: morning
-	// Afternoon: afternoon
-	// Evening: evening
-	// Today: today
-	// Tonight: tonight
+	GuideDialogue: "{0}对这个被你称作家园的地方知之甚多。与我的家乡相比，这里更加有趣、生动。而且对你的同类来说更加宜居。"
+	MerchantDialogue: "{0}……我觉得他很有意思。虽然我并不喜欢他老是想和我做交易，我不想要他那无用的工具和泥土"
+	DryadDialogue: "{0}告诉了我你们世界中的“腐化”。那究竟是什么？是在世界上播撒疯狂与仇恨的瘟疫，抑或是大自然造就的更加怪诞骇人之物？这有点类似我认知中的“腐化”概念，确切来说，是“同化”。我的同类也会被同化，同化成一具没有自由思想与个性的空壳，只对吉鲁斯唯命是从。"
+	NurseDialogue: 那个护士，{0}，对辐射以及如何治疗辐射一无所知。如果你不幸患上了ARS（急性放射病），她根本无力帮助你。我建议你从我这儿买个盖格辐射计，或者从什么地方捡一个，来检测可能导致ARS的辐射威胁。
+	ArmsDealerDialogue: "{0}的武器对我而言毫无用处。我已经拥有了众多破坏性枪支以及近战武器，我不会对生物动武，这违背了机器人第一定律。"
+	CyborgDialogue: 那个…东西，机器侠，让我深感不安。
+	PrincessDialogue: "{0}每次和我对话都会找我要棒棒糖。这让我想起了某个我曾关心过的人，嘿嘿。"
+	MechanicDialogue: 我和{0}都擅长摆弄机械。我们相处的不错。
+	TruffleDialogue: "{0}的生理状况令我困惑。"
+	Morning: 早上
+	Afternoon: 下午
+	Evening: 晚上
+	Today: 今天
+	Tonight: 今晚
 	// 1: Good {0}, Epidotran.
-	// 2: Where I'm from, you rarely get to see anything beyond the clouds. Last time I saw the sky unclouded, was half a lifetime ago.
-	// 3: I catch myself staring at the plantlife outside from time to time. It's a pleasant change of scenery for me.
-	// 4: What brings you in here {0}?
-	// 5: Ah, hello. Do you need something?
-	// 6: How may I help you {0}?
-	// Healthy1: You look healthy. What is it you need of me?
-	// Healthy2: You look good today. Something else on your mind?
-	// Day1: The warmth of the sun and vibrant colours of the plantlife remind me of bygone times.
-	// Day2: Good day today, wouldn't you agree?
-	// Night: The moon is always a sight to behold.
-	// Unhealthy1: You look hurt. Let me- ...Please, seek the Nurse's aid.
-	// Unhealthy2: I would offer to help you with your injuries, but... {0} is more qualified to help someone like you.
-	// Unhealthy3: ..! Please, seek immediate medical attention!
-	// AdamHeadDialogue1: Am I looking at a mirror? Oh wait, it's just you. Hey.
-	// AdamHeadDialogue2: You look exactly like the first T-Bot.
-	// AdamHeadDialogue3: Your cable management looks swell, if I say so myself.
-	// VoltHeadDialogue1: ...Your model looks familiar... TOO familiar...
-	// VoltHeadDialogue2: *He seems suspicious of you.*
-	// VoltHeadDialogue3: You look like this one bot I mauled. Unfortunately they survived. Same areas damaged aswell.
-	// VoltDialogue1: One wrong move and I can't guarantee your survival.
-	// VoltDialogue2: *He glares at you.*
-	// VoltDialogue3: You were lucky the first time... There won't be a third time.
-	// DialogueRad: You look ill. Come back to me if you feel nauseous. Could be nothing, but... better safe than sorry.
-	// DialogueRad2: You look VERY ill. Continuing monitoring your vitals... I recommend keeping your medicine close.
-	// DialogueRad3: ..! You have severe radiation poisoning! Please, take a dosage of these pills, urgently!
-	// NewShop: Apologies for not being much use to you thus far. I have new supplies that may benefit you in the off chance you encounter irradiated areas. Take a look if you wish, just... ignore the warhead. I don't know where to safely dispose of it just yet.
+	2: 在我的家乡，你很少能在天上看到云层之外的东西。上一次看到没有云的晴空，已经是半辈子前的事了。
+	3: 我时不时会盯着外面的植物发呆。这种景色的转换对我来说挺愉快的。
+	4: "{0}什么风把你吹来了?"
+	5: 啊，你好，需要些什么吗?
+	6: "{0}能为你做些什么呢?"
+	Healthy1: 你看起来挺健康的。需要我为你做些什么呢？
+	Healthy2: 你今天气色不错。心里还有什么其他心事吗？
+	Day1: 温暖的阳光和鲜活的植物让我想起了逝去的时光。
+	Day2: 今天天气不错，你也这样觉得吧？
+	Night: 月亮总是令人赏心悦目。
+	Unhealthy1: 你看起来受伤了，我来…算了，你去找护士吧。
+	Unhealthy2: 我本来想帮你疗伤，但是…{0}更有资格帮助你这样的人。
+	Unhealthy3: …！请立即就医！
+	AdamHeadDialogue1: 我在照镜子吗？哦，等等，那只是你而已。嘿。
+	AdamHeadDialogue2: 你看起来和第一个T机器人一模一样。
+	AdamHeadDialogue3: 用我形容自己的话来说，你的电缆管理得真棒。
+	VoltHeadDialogue1: ……你这样子看起来有些眼熟……实在是，太眼熟了……
+	VoltHeadDialogue2: *他似乎有些怀疑你*
+	VoltHeadDialogue3: 你看起来像我袭击过的一个机器人。不幸的是它们活下来了。那地方也被摧毁了。
+	VoltDialogue1: 错误的举动，我可不能保证你能活下来。
+	VoltDialogue2: *他怒视着你*
+	VoltDialogue3: 第一次你很幸运……但事不过三。
+	DialogueRad: 你看起来生病了。感觉不适的话可以回来找我。可能没什么大碍，但是…小心点不足为过。
+	DialogueRad2: 你看起来病得非常重。我得持续为你监测生命体征…我建议你把药带在身边。
+	DialogueRad3: …！你已经严重辐射中毒了！快点，请快点把这些药片吃了！
+	NewShop: 之前一直派不上用场，真是不好意思。现在我弄到些新补给，万一你碰上辐射区应该用得上。要看看吗？只是……先别管那个核弹头——我还没找到安全处理的地方。
 	// StrangeVoice0: A strange voice? ...So she'd follow me even here, to deny me peace.
 	// StrangeVoice1: Girus. Like me, she was made for a purpose. Unlike me... to kill, indiscriminately. A walking weapon of mass death.
 	// StrangeVoice2: She most likely took interest in you, because you resemble someone we knew.
@@ -116,76 +116,76 @@ TBot: {
 		As I expected. Girus took Slayer's technology. She has now become an existential threat to all of you, thanks to him. Whatever he wished to get out of that collaboration, I hope he got it before he paid the price. ...I will have to start making preparations now.
 		''' */
 	// AIChipLine: This is a robot brain, believe it or not. These look vaguely similar to our microchips, yet it functions the same. It seems cross-compatible with our tech.
-	// MemoryChipLine: You'd like me to take a look at this? Alright... . . . ...Oh. Wow. That took me longer than expected to read it. From what I could understand, it stores an entire brain-map, with all its memories intact! This is unheard of back home, truly a stunning piece of tech. You mentioned Slayer gave this to you, for safe-keeping? Then take good care of it, for it's irreplaceable. Not everyday someone hands you their "brain-in-a-thumbstick".
+	MemoryChipLine: 你想让我看看这个？好吧，我看看……哦。哇。花的时间比我预想的要长。就我所能理解的，它储存了整个大脑的图谱，所有记忆都完好无损！这在我的家乡是闻所未闻的，真是一项了不起的技术。你说弑君者把这个交给你保管？那好好保管吧，这可是不可替代的宝物。不是每天都有人会把他的“便携大脑”交给你的。
 	// NoFloppyDisk: Seems like you aren't holding any floppy disks. If you show me them, I can tell you what they say.
-	// Revived: Condition: Recovered. Resuming...
+	Revived: 状况：已恢复。修复中……
 	// Liden: See you on Liden.
 	// AIChipLine: 这是一个机器人大脑，信不信由你。看起来与我们的微芯片有点相似，功能基本相同。似乎与我们的技术交叉兼容。
 }
 
 Daerel: {
-	// IntroDialogue1: Hello again, sorry for the intrusion but I've lost my friend through that portal. Mind if I stay here to get some supplies? I'm sure I'll find him eventually.
+	IntroDialogue1: 你好啊，再次见面了，很抱歉打扰到你，但是我在穿过传送门的时候跟我朋友走丢了。介意我留在这里搞一些补给吗？我相信我最终会找到他的。
 	// IntroDialogue2: Thank you. I'm just here for some resources, not any of your own stuff. Just a few things to help me find my friend. I'm Daerel, by the way. Nice to meet you.
 	// IntroDialogue3: Oh yes, sorry, I'm Daerel. I'm decent with a bow and.. that's about it. I hope my presence doesn't intrude on anything.
 	// IntroDialogue4: Thank you. I'm just here for some resources, not any of your own stuff. Just a few things to help me find my friend. Nice to meet you.
-	// PartyGirlDialogue: I swear {0} reminds me of a technicoloured pony from another universe...
-	// Dialogue1: The atmosphere here is making my spine shiver, please let me live somewhere less spooky.
-	// Dialogue2: Need anything? I can restring your bow, or poison your weapon. It'll cost you though.
-	// Dialogue3: The tipper-tapper of rain in the confines of a cosy home never gets old.
-	// Dialogue4: You don't mind me staying here, right?
-	// Dialogue5: Have you noticed how docile the critters are here? I could walk up to a bunny and pet it, easy as that! It's great!
-	// Dialogue6: I'm only a fan of rain while in the confines of a cosy home, not when it's dampening my clothes.
-	// Dialogue7: I got some pretty nice loot I can sell you, I kinda need money right now.
-	// Dialogue8: My favourite colour is green, not sure why I'm telling you though...
-	// Dialogue9: Cats are obviously superior to dogs.
-	// Dialogue10: Have you seen a guy with slicked back, hazel hair? He carries a sword and wears a green tunic last I saw. I lost him before travelling through the portal, hope he's doing alright.
-	// Dialogue11: One time me and Zephos were in a cave, and then a skeleton with flowers stuck in its ribcage appeared. Zephos thought it was a powerful druid skeleton. He likes to exaggerate. It didn't have any magic, it was just a normal skeleton.
-	// Dialogue12: Cool Bug Fact: Coast Scarabs are small beetles that live on sandy beaches and eat grains of sand as their primary diet. When wet, their cyan shells will shine. Their shell is normally used to make cyan dyes.
+	PartyGirlDialogue: 我敢肯定，{0}让我想起了另一个宇宙里的彩虹小马……
+	Dialogue1: 这里的气氛让我不寒而栗，请把我安排在不那么恐怖的地方。
+	Dialogue2: 需要什么东西吗？我可以给你的弓装弦，也能给你的武器淬毒。不过要花一些钱。
+	Dialogue3: 在舒适的家中听着外面的雨声淅沥，这种感觉永不过时。
+	Dialogue4: 你不介意我待在这里，对吧。
+	Dialogue5: 你注意到这里的小动物有多温顺了吗？我可以直接走过去抚摸小兔兔，就这么简单！太棒了！
+	Dialogue6: 只有在家里的时候我才喜欢下雨，淋湿衣服的时候不喜欢。
+	Dialogue7: 我拿到了一些很不错的战利品可以卖给你，现在手头有点紧。
+	Dialogue8: 我最喜欢的颜色是绿色，不知道为什么要告诉你这个……
+	Dialogue9: 很显然，猫比狗更胜一筹。
+	Dialogue10: 你见过一个剃着平头、棕色头发的家伙吗？最后一次看到的时候他带着一把剑，穿着绿色上衣。我在穿过传送门的时候和他走丢了，希望他能一切顺利吧。
+	Dialogue11: 有一次我和泽弗斯在洞穴里探险，突然出现了一具胸腔里插着鲜花的骷髅。泽弗斯觉得这是个法力强大的德鲁伊骷髅。他喜欢夸大其词。其实它没什么魔力，这就是一具普通的骷髅。
+	Dialogue12: 酷虫小知识：海岸圣甲虫是在沙滩上生活的甲壳虫，以沙子为主要食物。被浸湿时，他们的青色外壳会闪闪发光。这些外壳常被用于制作青色染料。
 	// Dialogue13: Cool Bug Fact: Sandskin Spiders live in deserts, roaming around at night when other tiny insects come out to eat. When the hot day arrives, the spider will burrow a foot under the sand to sleep. Yes, I like bugs.
-	// Dialogue14: Living Blooms roam this island? They are native to Anglon's lush forests. Living Blooms are more plant than animal. Seems like many creatures got to this island from the portal.
-	// Dialogue15: There are zombies here? Not that I'm surprised, there are many types of undead on the mainland too.
+	Dialogue14: 有生命花在这个岛上游荡？它们原产于安格隆繁茂的森林里。比起动物，生命花更接近于植物。看来有很多生物都通过这个传送门来到了岛上。
+	Dialogue15: 这里有僵尸？我并不感到惊讶，大陆上也有着各种亡灵。
 	// DialogueFool: You know that weird guy who likes gems? His ramblings are getting... more coherent? They're still confusing, but I feel like I'm getting what he says more often.
-	// NoMoneyDialogue1: You're as poor as me?
-	// NoMoneyDialogue2: You really don't have enough money? Ah whatever, not like I can complain.
-	/* BookQuestComplete:
+	NoMoneyDialogue1: 你跟我一样穷？
+	NoMoneyDialogue2: 你钱真的不够吗？啊，行吧，不论如何我也不会埋怨的。
+	BookQuestComplete:
 		'''
-		Hey looks like you filled out that [i:Redemption/BookOfBonuses]book I gave you! How long did that take? Let me have a look...
-		Hmm... interesting... .. ...Nice work! Oh, and as promised - your reward! I found it in some abandoned wizard's rise, hope it helps.
-		''' */
+		嘿，你好像把我给你的那本书[i:Redemption/BookOfBonuses]填满了！你花了多长时间？我看看……
+		嗯…有意思…干得漂亮！哦，我也信守承诺——这是给你的报答！这东西是我在废弃的法师塔里找到的，希望能对你有用吧。
+		'''
 
 	Advice: {
-		// StarSerpent: Honestly, I'm surprised you still come to me for advice. You seem like a smart person, far more than I. But anyway, I've recently been seeing interesting wyverns in the sky - purple and gold. Give it a check if you wish.
-		// UkkoEye: Hmm, that glowing eye you got looks rather... mythical. And it's giving you a riddle too? "Surround it with the stones of its origin"... Well you need to place some stone around it, the question is what kind? Maybe ask {0}.
-		// Androids: I've seen some robots meandering about the island, scanning random objects and creatures. No idea where they came from, but I did see one get attacked. Near death, it stopped moving and teleported into the sky. Their purpose is a mystery to me. Maybe you could figure it out?
-		// ForestNymph: The dryad, {0}, says she's seen a Forest Nymph on this island at one point. They're rarely seen, usually nearby giant trees. If you do come across one, I wouldn't linger around for too long, they don't like humans getting in their personal space. I wonder if there were a way to befriend one though?
-		// UGPortal: "{0} has told me he came from another portal underground. Apparently it leads to some catacombs in Gathuram. He's told of some rather intriguing things lying by the portal, might be an cool find."
-		// EaglecrestGolem: While I was having a walk I came across some oddly-shaped stones - looked like a boulder with legs. I was curious of course, so I shot it from a safe distance. Nothing happened... and yet I sensed a presence inside it. You, as a slayer of many things, should search around and find it, might be another foe to face.
-		// Spirits: Ever see tiny lights dancing from a slain skeleton? Or a lantern-carrying ghost underground? Those are lost souls, and I believe only {0} weapons may bring them harm. Not that I'd suggest harming those helpless things.
-		// Insects: Wanna know about some insects? If you wanna find tree bugs, then chop down some trees. They live on tree tops, with their green shell camouflaging them in the foliage. Coast Scarabs can also be found on palm trees at the beach, their shells sparkle when wet. Grand larvae are, well, rather gross - though they can make excellent bait. That is, if you're brave enough to get close to one.
-		// Undead: When encountering skeletons and undead, a {0} weapon won't help as much as a {1} weapon. I used to like exploring the caves, until me and Zephos encountered a skeleton Vex...
-		// Slimes: Best way to deal with slimes? Burn them. Alternatively, {0} weapons can freeze them in their place, THEN you can burn them!
+		StarSerpent: 说实话，我挺惊讶的，你竟然还来找我寻求建议。你看起来是个聪明人，比我聪明多了。算了，不说这个，我最近在天空中看到了一些有意思的飞龙，黄紫相间的。想看的话可以去看看。
+		UkkoEye: 嗯……你拿到的那个发光眼睛看起来相当的……相当的神秘。它还给了你一个谜语？“用最初包裹它的石头再次将其包裹”……好吧，你大概需要在它旁边摆上一些石头，问题是，需要什么类型的石头？也许可以问问{0}。
+		Androids: 我见过一些机器人在岛上游荡，还随意地扫描各种物品和生物。虽然不知道它们是从哪来的，但是我看到过一个机器人被袭击。当它受到损伤时，它就停止运动并被传送到了天上。它们的目的对我来说仍是个谜团。说不定你能弄明白？
+		ForestNymph: 树妖{0}说她曾经在岛上看到过一只森林仙女，不知道你相不相信。她们非常罕见，你只能在那些大树周围找到她们。如果你真的遇到了一只，我不会在那周围逗留太久的，她们不喜欢人类接近她们的私人空间。我想知道有没有办法和她们交朋友。
+		UGPortal: "{0}告诉我他是从另一个位于地下的传送门里过来的。很明显它通往加苏拉姆的一些地下墓穴，但是你无法穿过其中。不过，他告诉我传送门旁边有一些有意思的东西，如果我是你的话我会去看看的。"
+		EaglecrestGolem: 我散步的时候发现一块形状奇特的石头，看起来像是有腿的岩石。我当然很好奇，就在安全距离射了一箭。无事发生……不过我感觉里面有什么东西。你，作为身经百战之人，应该四处搜寻把它找到，这可能是另一个需要面对的强敌。
+		Spirits: 见过在死去的骷髅身上闪动的微光吗？亦或地下的提灯鬼魂？那些都是迷失灵魂，据我所知，只有{0}或是{1}武器才能对它们造成伤害。当然，这不代表我建议你去伤害这些无助的小东西。
+		Insects: 想知道一些昆虫知识吗？如果你想找到叶甲虫，你们这里叫它树虫，就砍下一些树。它们生活在树梢上，用它们的绿色外壳伪装成树叶。海岸圣甲虫也经常能在沙滩的棕榈树上找到，它们的外壳被浸湿时会闪闪发光。巨蛆是，呃……太恶心了，不过它们能当作不错的鱼饵。前提是，你得有勇气去靠近这些家伙。
+		Undead: 遭遇骷髅和亡灵时，假设{0}武器对其无效是合乎逻辑的，{1}武器反之。我曾经喜欢探索洞穴，直到我和泽弗斯遭遇了一个骷髅Vex……
+		Slimes: 对付史莱姆最有效的手段？烧了它们。或者，{0}武器可以将其冻结在原位，然后再把它们烧了！
 		// Invisibility: If you ever wanna sneak up on the Epidotran skeletons or chickens, invisibility potions are real handy for the job. Though I wonder how the native creatures of this island always seem to know where you are...
-		// DirtyWound: The weapons skeletons can wield are very rusty, so it'd be bad to be wounded by them. If you do, take a dip in some water and the dirty wound will disappear.
-		// GuardPoints: See foes wearing armor or holding shields? You'll need to break their Guard to deal with them. A [i:Redemption/Hammer]hammer or [i:Redemption/Explosive]explosives should be most efficient, just make sure your weapon isn't super weak.
-		// Fool: I felt a strange presence beneath that portal I hopped out of, which is quite peculiar. Maybe you should check it out.
-		// Erhan: I noticed a scroll sitting atop a small table next to the portal I came out of, did you pick it up yet? It looked rather... demonic.
-		// Chalice: Did I drop something on my way back into the portal? Oh, those glowing fragments? It seems to be guiding you somewhere important, I'd follow it before taking on any major foes.
+		DirtyWound: 骷髅的武器都已经严重锈蚀，所以被它们伤到会很糟糕。如果被伤到了，蘸一点水，化脓的伤口就会消失。
+		GuardPoints: 看到身披坚甲手持护盾的敌人了吗？你需要打破他们的格挡来应对他们。一把[i:Redemption/Hammer]锤子或是一次[i:Redemption/Explosive]爆炸是最高效的，之后只要确保你的武器不是太弱就行。
+		Fool: 我觉得我跳出来的那个传送门底下有个奇怪的东西，感觉真是怪异。也许应该去看看。
+		Erhan: 我注意到有个卷轴放在了我出来的那个传送门旁的桌子上，你把它捡回来了吗？那个看起来真是……像恶魔一样。
+		Chalice: 我钻回传送门的时候是不是掉了什么东西？哦，那些发光的碎片？它好像在指引你去一个重要的地方，在遇到强敌之前我都会跟随它的指引。
 		// Eymen: Some templars have taken the old ruins as a base of operations. Something about "demons" underground. They seem capable, but it wouldn't hurt to ask if they need any help.
 		// Noza: Rumours of demon activity have grown quite prevalent, enough to draw the attention of templars from Anglon. You've been in these lands' depths plenty of times, but maybe give it an extra check.
-		// Elements: Weapons or foes may have elements tied to them. Certain ones are more effective against others, like {0} against {1}. Keep it in mind when choosing your weapons of choice. You have a bestiary, right? It'll show which elements a foe is weak or resistant to.
-		/* ElementsBook:
+		Elements: 武器或敌人本身可能会有元素属性。某些元素对其他元素会效果更强，比如{0}对{1}。在选择武器时，请记住这一点。你有一本图鉴对吧？上面会显示敌人的弱点或抗性。
+		ElementsBook:
 			'''
-
-
-			I don't know everything, so when you discover new things about elements, write it down in this book. If you fill it all in, I'll reward you with something worth your time.
-			''' */
+			
+			
+			我并不是什么都知道，所以当你发现关于元素的新东西时，请写在这本书里。如果你能都写出来，我会给你一份回礼，绝对不会让你浪费时间的。
+			'''
 		// FoolLeft: I saw that weird guy leave through some dark gateway, no clue where he's off to. His face had a very stern look.
 		// DemonFort: I came across an old map in the Hallow, it shows the location of a ruined fort far below the earth marked with an 'X'. I'll put a pin in your map so you can check it out.
 	}
 
-	// Revived1: Did I just get knocked out? Thanks for waking me.
-	// Revived2: I'm up. Wide awake. What did you give me? Some sort of potion?
-	// Revived3: Was I asleep or unconscious? Most likely unconscious since, well, I wouldn't just go to sleep on the floor.
+	Revived1: 我刚刚被打倒了？谢谢你救了我。
+	Revived2: 我醒了。完全清醒了。你给了我什么？某种药水？
+	Revived3: 我是睡着了还是昏倒了？很可能是昏倒了，因为，嗯，我不会睡在地上的。
 	// TheFool1: That weird guy who likes gems.. I can't help but be intrigued by him. I've spoken to a lot of people and asked a lot of questions. If you want to know what I've learnt, I'll tell you. ...
 	// TheFool2: ... Our nurse, {0}, believes he might be suffering from amnesia. It doesn't seem to be a typical case however...
 	// TheFool2B: " but that leads me to the next person I asked. ..."
@@ -198,62 +198,62 @@ Daerel: {
 }
 
 Zephos: {
-	// Bro: bro
-	// Broette: broette
-	// IntroDialogue1: Oh hey! Terrible news! I couldn't find my friend beyond that portal! It's quite dangerous back there, so mind if I stay a while to get more prepared?
-	// IntroDialogue2: Thanks {0}! I may have been a pirate when I was a youngster, but rest assure I will not steal any of your possessions. Just a few bits and bobs needed to help me find my friend, ya know? I'm Zephos, by the way. Nice to meet ya.
+	Bro: 兄弟
+	Broette: 小姐
+	IntroDialogue1: 哦，嘿！坏消息，我在传送门那边找不到我朋友了！那后面还是蛮危险的，所以介意我在这里多准备一会吗？
+	IntroDialogue2: 谢谢你，{0}！虽然我年轻时是海盗，但请放心，我不会偷你的东西的。只需要一点点补给就能帮助我找到我朋友，明白吧？对了，我叫泽弗斯。很高兴见到你。
 	// IntroDialogue3: Oh sorry! M'name is Zephos, and remember it well! I'll be a legendary swordsman one day, but as of now, I got to save my friend! I hope my presence doesn't annoy ya.
-	// IntroDialogue4: Thanks {0}! I may have been a pirate when I was a youngster, but rest assure I will not steal any of your possessions. Just a few bits and bobs needed to help me find my friend, ya know? Nice to meet ya.
-	// Dialogue1: How's it goin' {0}!
-	// Dialogue2: Hey I came from the mainland through that portal, but you don't mind me staying here, right?
-	// Dialogue3: Yo, I have some pretty cool things, you can have them if you got the money.
-	// Dialogue4: My favourite colour is orange! Donno why I'm tellin' ya though...
-	// Dialogue5: I don't know what the deal with cats are. Dogs are definitely better!
-	// Dialogue6: Have you seen a guy in a cloak, he carries a bow around. I lost him before travelling through the portal, hope he's alright.
-	// Dialogue7: Wanna know about the time I was a pirate, sailing abroad the vast ocean with fellow pirate people? Actually, it wasn't a very nice time. Nevermind!
-	// Dialogue8: Did I ever tell you about my victory against a powerful undead druid? It was a close match, it was giant, and its magic was insane! But yeah, I beat it, pretty cool huh? It had flowers growing everywhere on it!
-	// Dialogue9: This place has gotta lotta chickens! Ever wonder where they came from? Back in Anglon, there are way deadlier chickens. Funny story, I was with Daerel on one of his walks through the forest, then out of nowhere a giant hen charges through the bushes straight at him! I've never seen him run so fast! You'd never expect a chicken to be so scary! Oh, that reminds me of another story I had... Oh sorry, rambling, what did you want again?
-	// Dialogue10: I swear I saw a Blobble around here. I didn't expect them to be here, they're native to, uh, Ithon I think. Don't quote me on that though, Daerel's a lot better at remembering useless info than I.
-	// Dialogue11: You never told me there'd be undead here! What, they're called zombies? There's also a few skeletons out here, normally they like to stay underground. This place is pretty weird. How do you live here?
+	IntroDialogue4: 谢谢你，{0}！虽然我年轻时是海盗，但请放心，我不会偷你的东西的。只需要一点点补给就能帮助我找到我朋友，明白吧？很高兴见到你。
+	Dialogue1: 最近如何，{0}！
+	Dialogue2: 嗨，我是通过那个传送门从大陆来这里的，不过你不介意我待在这里，对吧？
+	Dialogue3: 哟，我有一些相当炫酷的东西，你有钱的话可以把它们拿走。
+	Dialogue4: 我最喜欢的颜色是橙色！不知道为什么我要告诉你这个……
+	Dialogue5: 我不知道怎么和猫打交道。狗狗明显更好一些！
+	Dialogue6: 你加过一个穿着斗篷，拿着弓的人吗？我和他在穿过传送门的时候走丢了，希望他还好吧。
+	Dialogue7: 想知道我还是海盗的时候，和海盗同伴一起在浩瀚的大海中航行的事情……实际上，那段日子并不好过，别介意！
+	Dialogue8: 我有没有告诉过你我打败过一个强大的亡灵德鲁伊？这是场势均力敌的较量，它体型巨大，魔力近乎癫狂！但是，对，我打败了他，太酷了对吧？它让自己身上长满了花！
+	Dialogue9: 这地方有好多鸡！想过它们从哪里来的吗？回到安格隆，这里有一些非常致命的鸡，叫做安格隆森林母鸡。一个有趣的故事，有一次我和戴雷尔在森林里散步，然后不知道从哪冒出来一只巨大的母鸡穿过灌木丛冲向他！我从来没见他跑那么快过！你绝对想不到一只鸡会这么可怕！哦，这让我想起了我的另一个故事……哦，对不起，我说得太多了，你到底想要什么来着？
+	Dialogue10: 我发誓我在这附近看到过一只弹弹史莱姆。没想到它们竟然还在这里，它们大概原产于……呃……以桑吧我觉得。不要外传这些话，戴雷尔比我更擅长记住这些没用的知识。
+	Dialogue11: 你没告诉过我这里还有亡灵！什么，它们叫僵尸？这里也有一些骷髅跑到了外面，一般它们更喜欢待在地下。这地方真是诡异啊。你是怎么住在这里的？
 	// Dialogue12: Odd. When I watch the sunsets here I only see one sun... Isn't there meant to be two?
 	// DialogueFool: You know that weird guy who likes gems? His ramblings are confusing, but I feel like they're getting more clear? Who is that guy anyway?
 	// NoMoneyDialogue1: "{$Mods.Redemption.Dialogue.Daerel.NoMoneyDialogue1}"
 	// NoMoneyDialogue2: "{$Mods.Redemption.Dialogue.Daerel.NoMoneyDialogue2}"
-	// BookQuestComplete: Wow! You really filled out that [i:Redemption/BookOfBonuses]book I gave you! How long did it take? I can't read, but my friend would love to see it.. once I find him. Here's something cool as a reward, hope it helps!
+	BookQuestComplete: 哇，你真的把我给你的那本书[i:Redemption/BookOfBonuses]都给写满了！你花了多长时间？我看不懂，不过我朋友会很高兴的……如果我能找到他的话。作为回报，这个炫酷小玩意儿给你吧！希望对你有用！
 
 	Advice: {
-		// StarSerpent: Honestly, I'm surprised you still come to me for advice! I know I certainly ain't the smartest fella out there. But anyway, I've recently been seeing peculiar lookin' wyverns in the sky - purple and gold. Give it a check!
-		// UkkoEye: Hmm, that shinin' eye you got looks rather... mythical. And it's giving you a riddle too? "Surround it with the stones of its origin"... Eh, I got nothin', maybe ask {0}.
-		// Androids: I've seen some strange metal folk meandering about the island, firing beams of light on random objects and creatures. No idea where they came from, but I did see one get attacked. Near death, it stopped moving and vanished into the air! Their purpose is a mystery to me. Maybe you could figure it out?
-		// ForestNymph: Ya know {0}? She's seen a Forest Nymph on this island at one point. Super rare creatures those are, you'd only find them near giant trees. If you do come across one, I wouldn't linger around for too long, they don't like humans getting in their personal space. I wonder if there were a way to befriend one though?
-		// UGPortal: "{0} has told me he came from another portal underground. Apparently it leads to some catacombs. He's told of some rather cool things lying by the portal, I'd give it a search if I were you!"
-		// EaglecrestGolem: While I was having a stroll I came across some oddly-shaped stones - looked like a boulder with legs. I was curious of course, so I gave it a WHAM with my sword! Nothing happened... and yet I sensed a presence inside it. You, as a slayer of many things, should search around and find it, might be another challenge to face!
-		// Spirits: Ever see tiny lights skitterin' from a slain skeleton? Or a lantern-carrying ghost underground? Those are lost souls, only {0} weapons can harm them.
-		// Insects: Insects? Why do you want me to tell you about insects? That's more Daerel's thing, he'll yap to you for ages about random bugs. If only he were here.
-		// Undead: When dealin' with skeletons and undead, {0} weapons smite them hard! On the other hand, {1} weapons won't do as well. I hate skeletons, used to think they looked kinda funny, until me and Daerel met a skeleton Vex.
-		// Slimes: If you hate slimes, burn them! They'll burn brighter than my passion for attractive ladies{0}. Or, you could use {1} weapons to freeze them, but that isn't as fun.
+		StarSerpent: 说实话，我挺惊讶的，你竟然还来找我寻求建议！我知道我肯定不是最聪明的人。算了，不说这个，我最近在天空中看到了一些外表很特别的飞龙，黄紫相间的。快去看看！
+		UkkoEye: 嗯……你拿到的那个发光眼睛看起来相当的……相当的神秘。它还给了你一个谜语？“用最初包裹它的石头再次将其包裹”……呃……我猜不出什么，或许可以问问{0}。
+		Androids: 我见过一些金属人在岛上游荡，还随意地朝各种物品和生物发射光束。虽然不知道它们是从哪来的，但是我看到过一个机器人被袭击。当它受到损伤时，它就停止运动并被传送到了天上！它们的目的对我来说仍是个谜团。说不定你能弄明白？
+		ForestNymph: 你认识{0}吗？她曾经在这个岛上看到过森林仙女，不知道你信不信。她们是非常罕见的生物，你只能在那些大树周围找到她们。如果你真的遇到了一只，我不会在那周围逗留太久的，她们不喜欢人类接近她们的私人空间。我想知道有没有办法和她们交朋友。
+		UGPortal: "{0}告诉我他是从另一个位于地下的传送门里过来的，很明显它通往一些地下墓穴。他告诉我传送门旁边有一些有意思的东西，如果我是你的话我会去看看的。"
+		EaglecrestGolem: 我散步的时候发现一块形状奇特的石头，看起来像是有腿的岩石。我当然很好奇，所以我直接给了它一剑！无事发生……不过我感觉里面有什么东西。你，作为身经百战之人，应该四处搜寻把它找到，这可能是需要面对的挑战！
+		Spirits: 见过在死去的骷髅身上闪动的微光吗？亦或地下的提灯鬼魂？那些都是迷失灵魂，据我所知，只有{0}或是{1}武器才能对它们造成伤害。
+		Insects: 昆虫？你为什么想要我讲关于昆虫的东西？那是戴雷尔的事，他会跟你唠叨好久关于虫子的事。要是他在就好了。
+		Undead: 遭遇骷髅和亡灵的时候，{0}武器是对付他们最有效的。反之，{1}武器就不那么有效。我讨厌骷髅，以前觉得它们看起来很有意思，直到有一次我和戴雷尔遇到一个骷髅Vex。
+		Slimes: 如果你不喜欢史莱姆，就烧了它们！它们会烧得比我对漂亮姑娘的热情还剧烈{0}。或者，你可以用{1}武器把他们冻住，但是这没那么有趣。
 		// Invisibility: Ever want to sneak up on an Epidotran skeleton? Or perhaps a chicken? Well invisibility potions are real handy for the job!
-		// DirtyWound: Skeletons can wield some super rusty weapons, not something you'd wanna get cut by. If you do get a dirty wound, take a dip in some water and it'll disappear!
-		// GuardPoints: See foes wearing armor or holding shields? You'll need to smash their Guard to deal with them! A [i:Redemption/Hammer]hammer or [i:Redemption/Explosive]explosives will be your best bet, just make sure your weapon isn't super weak.
-		// Fool: I felt a weird presence beneath that portal I hopped out of, it was super uncanny! Maybe you should check it out.
-		// Erhan: I saw a scroll sitting atop a small table next to the portal I came out of, did you pick it up yet? It looked rather... demonic.
-		// Chalice: Did I drop something on my way back into the portal? Oh, those glowing fragments? Looks like it's guiding you somewhere important, I'd follow it before taking on any major foes!
+		DirtyWound: 骷髅通常使用已经严重锈蚀的武器，你绝对不想被砍到。如果你被砍到，伤口化脓了，沾点水洗洗，它就消失了！
+		GuardPoints: 看到身披坚甲手持护盾的敌人了吗？你需要打破他们的格挡来应对他们！一把[i:Redemption/Hammer]锤子或是一次[i:Redemption/Explosive]爆炸是最高效的，之后只要确保你的武器不是太弱就行。
+		Fool: 我觉得我跳出来的那个传送门底下有个奇怪的东西，这真是不可思议！也许你应该去看看。
+		Erhan: 我注意到有个卷轴放在了我出来的那个传送门旁的桌子上，你把它捡回来了吗？那个看起来真是……像恶魔一样。
+		Chalice: 我钻回传送门的时候是不是掉了什么东西？哦，那些发光的碎片？它好像在指引你去一个重要的地方，在遇到强敌之前我都会跟着它的指引！
 		// Eymen: Some templars have taken the old ruins as a base of operations. Somethin' about "demons" underground. They look like a decent bunch, but it wouldn't hurt to ask if they need any help.
 		// Noza: There's been rumours of demon activity in the depths of these lands, enough to draw some templars' attention. You've been in these lands' depths plenty of times, but maybe give it an extra check.
-		// Elements: Weapons or foes may have elements tied to them. Certain ones are more effective against others, like {0} against {1}. Keep it in mind when choosing your weapons of choice. You got a bestiary, right? It'll show which elements a foe is weak or resistant to.
-		/* ElementsBook:
+		Elements: 武器或敌人本身可能会有元素属性。某些元素对其他元素会效果更强，比如{0}对{1}。在选择武器时，请记住这一点。你有一本图鉴对吧？上面会显示敌人的弱点或抗性。
+		ElementsBook:
 			'''
-
-
-			I don't know everything, so take this book and write down your discoveries of what all the elements do! If you fill it all in, I'll give you something cool!
-			''' */
+			
+			
+			我并不是什么都知道，所以拿着这本书，写下你对元素作用的新发现！如果你能都写出来，我会给你一个有意思的东西！
+			'''
 		// FoolLeft: I saw that wacky dude leave through some dark gateway, no clue where he's off to. His face had a very stern look.
 		// DemonFort: I came across some random map in the Hallow, it shows the location of a ruined fort underground marked with an 'X'. I'll put a pin in your map so you can check it out!
 	}
 
-	// Revived1: *Yawn* Why'd ya wake me up? I was havin' a dream about... being cool and famous.
-	// Revived2: Alright, I'm up. Did I fall asleep or somethin'?
-	// Revived3: Yuck, what did you make me drink? Tastes bitter... like strawberries...
+	Revived1: *打哈欠* 为什么叫醒我？我做了个梦…梦里我意气风发，声名显赫。
+	Revived2: 好的，我醒了。我是睡着了还是怎么了？
+	Revived3: 哎呀，你喂我喝了什么？尝起来有点苦…味道像草莓…
 	// TheFool1: That weird guy who likes gems.. he interests me a lot! I've spoken to lots of people and asked lots of questions. If you wanna to know what I've learnt, I'll tell you. ...
 	// TheFool2: ... Our nurse, {0}, thinks he's suffering from amnesia. It doesn't seem to be a typical case though...
 	// TheFool2B: " but that leads me to the next person I asked. ..."
@@ -267,36 +267,36 @@ Zephos: {
 
 Fallen: {
 	// Dialogue3: It is a Fallen custom to offer old rags to vagrants that pass us by. We're not sure if it keeps them warm, but they show us appreciation for it. I guess even a useless gift can grant one happiness when offered with a good heart.
-	// OkvotDialogue1: You saved the Keeper? Thank you for that, I can't imagine the pain she was feeling. However, I doubt this is over... Her husband died too, apparently of depression. But he didn't become an undead, his inverted soul made him into something far worse.
-	// OkvotDialogue2: I may be undead, but I hope for a world where no tears are shed, and no pain is spread. A world of peace. That is who I was before dying, and despite the undead tendency to be more aggressive, I feel the same as I always have.
-	// OkvotDialogue3: Do not worry, human. I bring no hatred where I go, despite my undead look, I won't harm you. And I hope you won't harm me either.
-	// OkvotDialogue4: Times may come when you have hardship, maybe you struggle fighting a tough enemy, maybe you feel alone on this island with only enemies everywhere you go, but I'll still be here. Don't let my rotten looks deceive you, young one. I will help you.
-	// OkvotDialogue5: The wind sings the longest tune... Do you hear it?
-	// OkvotDialogue6: In the lowest level of the Catacombs of Gathuram, the floor is littered with broken bones and puddles of water. Dim blue lights often were visible in this level, and nothing is alive there. So if any were to survive the fall, they would be alone forever.
-	// OkvotDialogue7: My name's Okvot, I usually sell equipment to other Fallen to help them survive in the Catacombs of Gathuram, however, destiny has brought me into the outside world. I hope my junk can be of use to you.
-	// TenvonDialogue1: You saved the Keeper? Bah, I guess that's nice of ya.
-	// TenvonDialogue2: I'm not very interested in talking, what ya want?
-	// TenvonDialogue3: Darkness... Ha! What a strange term. You humans fear it more than death itself. You cower in the face of the overwhelming shadow of the night. Pitiful creature! It is not the darkness you should fear, but what lurks within it. So, did I spook ya?! Hahaha!
-	// TenvonDialogue4: Ya know what Willpower is, right? It's the essence of yer soul! The stronger yer will to live, the bigger the soul. Did you know you can die of depression? Apparently if you have no will to live, your soul can invert! I got a ton'a willpower! I ain't dying anytime soon... again.
-	// TenvonDialogue5: Give me some of ya sweet doruls! I got some junk to sell.
-	// TenvonDialogue6: Once a soul leaves the body, they cannot infuse with it again. When the soul has found a worthy vessel, it fuses with it. Most of the time, a skeleton will be made. However, if the soul is strong enough, it will form pale-brown flesh on the skeleton, creating a Fallen. Like me!
-	// TenvonDialogue7: Ever been to Spiritpeak Forest? A quarter of the forest is a giant graveyard, meaning there be a staggerin' number of skeletons, wandering souls and spirits. I used to take walks there when I was still alive.
-	// TenvonDialogue8: M'name is Tenvon, I'm a blacksmith, but I guess I'm here now. I also should mention, I got some junk for sale, if ya interested.
-	// HappinsDialogue1: You saved the Keeper? That's great to hear, she gave me trouble when she had escaped the catacombs.
-	// HappinsDialogue2: In my first few days of becoming Fallen, every other undead tried to kill me. It was a very scary experience, but I escaped the catacombs and now I'm here.
-	// HappinsDialogue3: Do you want to know about Pure-Iron? It's an extremely durable metal only found in the southern region of the world, in Gathuram. I am wearing a helmet made of Pure-Iron right now in fact.
-	// HappinsDialogue4: At the start, this whole 'Fallen' thing was a little overwhelming. I didn't want to 'live' with the fact that I had died, even though I'm not 'living', haha. But I'm more accepting of this now, I'm undead, humans hate me, deal with it. Actually, you're a human, right? Why aren't you attacking me?
-	// HappinsDialogue5: Would you like to know about the Warriors of the Iron Realm? They are the domain of Gathuram's primary warriors. They normally wear armor of Pure-Iron.
-	// HappinsDialogue6: The Catacombs of Gathuram - where my soul found a vessel - are a seemingly endless network of underground tunnels, crypts, and dungeons spanning all across the Iron Realm. It is considered the largest underground structure in Epidotra.
-	// HappinsDialogue7: Hello, the name's Happins. I used to be a Warrior of the Iron Realm... Until I was killed of course.
-	// GolemEyeDialogue: That eye comes from Ukon Veistos? Been many an age since I've heard tales of such things. It was carved from the stone of Gathuram, with the eye being placed in the center. Tales tell of an old God's spirit, said to reawaken once the time was right. The eye was said to be the catalyst, seeping its energy into stone moulded to take a diamond form. Tales as ancient as these twist and morph as time marches on, thus I believe not of what I speak of, yet I'd still be cautious of what you are about to do.
-	// ZweihanderRepairDialogue: All done and repaired, here you go. The Zweihander is a fine blade, it originates from my home domain - Gathuram.
+	OkvotDialogue1: 你拯救了守夜人？谢谢你，我真是无法想象她遭受的痛苦。不过，我怀疑这事还没有结束……她的丈夫在过度消沉中逝去了。但是他却没有变成亡灵，他那反转的灵魂让他变成了远比亡灵更糟糕的东西。
+	OkvotDialogue2: 我也许是个亡灵，但我期盼一个没有泪水流淌、没有痛苦相传的世界。一个和平的世界。那就是我生前的样子，虽然亡灵通常更有攻击性，但我仍感觉与我生前无二。
+	OkvotDialogue3: 别担心，人类。我身在何处都不会带着仇恨，虽然我看起来像个亡灵，但我不会伤害你。我希望你也不会伤害我。
+	OkvotDialogue4: 也许你会遇到困难，也许你会与强敌斗争，也许你会在这个仅有敌人环伺的岛上倍感孤独，但我会坚守在你身边。不要被我腐朽的外表欺骗了，年轻人。我会帮你的。
+	OkvotDialogue5: 风声鸣唱着最悠扬的曲调……你听到了吗？
+	OkvotDialogue6: 在加苏拉姆地下墓穴的最底层，地上散布着碎骨与水坑。昏暗的蓝光在此处随处可见，一切都归于死寂。如果有什么生物跌落到此处却又活了下来，等待他们的将是永恒的孤独。
+	OkvotDialogue7: 我叫奥克沃特，我经常向其他堕落者出售装备，帮助他们在加苏拉姆的地下墓穴里生存，然而，命运把我带到了外面的世界。希望我卖的这些旧物能对你有用吧。
+	TenvonDialogue1: 你拯救了守夜人？啊，我猜你人一定很好。
+	TenvonDialogue2: 我对谈话不怎么感兴趣。你想要什么？
+	TenvonDialogue3: 黑暗……哈哈！好奇怪的词语。你们人类恐惧它甚于死亡本身。直面黑夜与暗影的威压，你会畏缩逃避。可怜的家伙！你害怕的不是黑暗本身，而是潜藏于其中的东西。所以，我吓到你了吗？哈哈哈！
+	TenvonDialogue4: 你知道意志力是什么，对吧？这是你灵魂的本质！你活着的意志越强，你的灵魂就越大。你知道你可能会死于消沉吗？如果你没有活下去的意愿，你的灵魂就会反转！我的意志力就非常强大！我是不会很快死去的……再一次死去。
+	TenvonDialogue5: 给我一些，你亲爱的金币！我有一些旧物要卖。
+	TenvonDialogue6: 一旦灵魂离开身体，便不能回归体内。等它找到一个合适的容器时，便可以与其融合。大多数情况下，这个过程会诞生一具骷髅。不过，如果灵魂足够强大，它就能在骷髅上形成浅棕色的肉体，诞生一个堕落者。比如我！
+	TenvonDialogue7: 去过灵峰森林吗？森林的四分之一是一个巨大的坟墓，这就意味着那里会有数量惊人的骷髅、游荡灵魂与灵体。我还活着的时候经常去那里散步。
+	TenvonDialogue8: 我叫滕文，我是一个铁匠，但我想我现在就该在这里。顺带提一下，我有一些旧物，感兴趣的话我可以出售给你。
+	HappinsDialogue1: 你拯救了守夜人？很高兴听到这个，她在逃离地下墓穴的时候给我惹来不少麻烦。
+	HappinsDialogue2: 我刚成为堕落者的那几天，所有其他的亡灵都在试图杀掉我。真是可怕的经历，好在我已经逃出了地下墓穴，来到了这里。
+	HappinsDialogue3: 你想了解净钢吗？那是一种极其耐用的金属，只能在世界南端的加苏拉姆发现。事实上，我现在就戴着一顶净钢做的头盔。
+	HappinsDialogue4: 最开始，我难以接受我成为了“堕落者”这件事。我不想“活在”我已经去世的事实之中，虽然我也并没有“活着”，哈哈。不过我现在更能接受事实了，我是亡灵，人类憎恶着我，那多去打交道就是了。事实上，你看，你不就是人类吗？为什么你不攻击我呢？
+	HappinsDialogue5: 想了解钢铁联邦的战士吗？他们是加苏拉姆同盟国的首席战士，一般装备净钢做的盔甲。
+	HappinsDialogue6: 我的灵魂在加苏拉姆地下墓穴中找到了合适的容器，那个地方有无穷无尽的地下隧道、墓室与迷宫，横贯整个钢铁联邦。一般被认为是埃庇多特最大的地下结构。
+	HappinsDialogue7: 你好，我叫哈皮斯，曾经是钢铁联邦的一名战士……直到被杀。
+	GolemEyeDialogue: 这只眼睛是乌戈·维斯托斯的？我已经很久没听到过那些事情了。他由加苏拉姆的石头雕刻而成，眼睛被安置在中央。传说里讲，一位古老神灵的灵魂，会在时机成熟的时候苏醒。据说这只眼睛就是催化剂，能将其中的能量渗透入塑造成钻石形状的岩石之中。这些古老的故事会随着时间扭曲与失真，尽管我并不相信自己讲的这些，但还是会对你要做的事情保持谨慎。
+	ZweihanderRepairDialogue: 全部修复完毕，给你。这把双手大剑是一把好刀，它来自我的故乡——加苏拉姆。
 	// OphosRepairDialogue: I recall hearing mumblings about this "Ophos" man, even all the way in Gathuram. Although my memory is vague, these notes are testament enough of his high renown among Epidotra's blacksmiths. It pains me to say, but I cannot replicate his expertise. Apologies.
-	// WaraxeRepairDialogue: This waraxe originates from Gabra, a domain of the Iron Realm west of Gathuram. Those Gabric brutes meld the bones of their casualties into their weaponry - quite the contrast to our shining and sterling iron.
-	// WaraxeNoBoneRepairDialogue: Ah, I'll need some [i/s14:Bone]bones to give this waraxe a proper repair job.
+	WaraxeRepairDialogue: 这把战斧来自加布拉，钢铁联邦加苏拉姆的西部领土。那些野蛮的加布拉人把死去同胞的骨头融合到了武器之中——和我们闪闪发光的铁制武器形成了鲜明对比。
+	WaraxeNoBoneRepairDialogue: 啊，我需要一些[i/s14:Bone]骨头来修理这把战斧。
 	// GodslayerRepairDialogue: I refuse. Don't ask me to repair a weapon of this disposition again, and be cautious with it. Don't let it get into the wrong hands.
-	// NoRepairDialogue: You don't seem to have any fragments on your possession. Once a weapon is repaired by my hands, it'll never be broken again!
-	// NotSameRepairDialogue: You have fragments, but none of them are for the same weapon.
+	NoRepairDialogue: 你身上没有什么碎片。要知道武器一旦被我修好，就再也不会坏掉了！
+	NotSameRepairDialogue: 你这些碎片，没有一对能配对成同一把武器的。
 	// BrokenSwordRepairDialogue: If you're asking me to fix that broken sword, no can do. That thing is beyond repair.
 	// SCArtifactRepairDialogue: My my, this artifact feels as ancient as me. Unfortunately this wasn't my finest work, but it'll do.
 	// WaterRelicRepairDialogue: I'm not too familiar with Anglonic relics, but I fixed it best I could.
@@ -309,93 +309,93 @@ Fallen: {
 }
 
 ForestNymph: {
-	// FaeCalm: Your fae says you're kind-hearted.[0.5] I will put it in good faith.
-	// FaeShy: Your fae tells me you're safe.[0.5] I'm still rather sceptical,[0.1] but I'll trust it's words.
-	// FaeJolly: Your fae just told me how pleasant you are.[0.5] A friend of nature is a friend of me.
-	// FaeAggressive: Are you sure, fae?[0.5] This human doesn't look very kindly,[0.1] but I will trust your word.
-	// Fae: Your fae says you have a good heart.[0.5] I will be less wary of you from now on.
-	// HerbBagDialogueCalm: Oh, how lovely. I'll accept this beautiful array of flowers, and return the gesture by giving you this.
-	// HerbBagDialogueShy: For me? How interesting. Would this be a gesture of kindness? I will accept. You may have this in return.
-	// HerbBagDialogueJolly: What a cute little collection of flowers, I shall accept this gift with glee. Have this in return.
-	// HerbBagDialogueAggressive: Trying to win my trust with flowers? Whatever, I will accept. Take this in return, if you want.
-	// HerbBagDialogue: Is this a gesture of friendship? Interesting. I will accept this lovely array of flowers, and in return I will give to you this.
-	// MysticBlossomDialogueCalm: Offering this to me is quite the shock. Whatever I may bestow in return would not rival such rarity. T
-	// MysticBlossomDialogueShy: For me? Are you sure? It is such a rarity I can not simply comprehend as a mere gift. It almost makes me nervous - to give away so freely, you must have a golden heart. But I do not know what to give in return! Forgive me, t
-	// MysticBlossomDialogueJolly: Goodness me! Such a rarity to bequeath to me, I am astounded by your generosity. Unfortunately I have not one thing in my possessions that may match your gift. T
+	FaeCalm: 你的小精灵说你人还挺好的。[0.5]我会相信它的。
+	FaeShy: 你的小精灵说你是安全的。[0.5] 我还是比较怀疑。[0.1]但是我会相信它的。
+	FaeJolly: 你的小精灵刚刚告诉我你非常讨人喜欢。[0.5]大自然的朋友就是我的朋友。
+	FaeAggressive: 你确定吗，小精灵？[0.5]这个人看起来不是很友善，[0.1]但是我相信你的话。
+	Fae: 你的小精灵说你有一颗善良的心。[0.5]我对你会减少一些戒心的。
+	HerbBagDialogueCalm: 哇，太可爱了。我会收下这一袋花的。这个给你，作为你心意的回报吧。
+	HerbBagDialogueShy: 给我的？真是有趣。这是在表示对我的善意吗？我会收下的。这个作为给你的回礼吧。
+	HerbBagDialogueJolly: 这袋花朵真是太可爱了。好高兴，我会收下这份礼物的。这个给你作为回礼吧。
+	HerbBagDialogueAggressive: 想用鲜花赢取我的信任吗？行吧，我收下了。如果你想要回礼的话，拿走这个吧。
+	HerbBagDialogue: 这是友谊的象征吗？有意思。我会收下这些可爱的花朵的，送你这个作为回礼。
+	MysticBlossomDialogueCalm: 太令人震惊了，你竟然能把这个送给我。我无论回赠什么都无法与这稀世珍宝媲美。
+	MysticBlossomDialogueShy: 这是……给我的吗？真的吗？这么珍贵的东西，我不能把它当一份简单的礼物看待呢。好紧张啊……这么直率主动地赠与我，你一定有一颗金色的心灵吧。但是我不知道我要回赠什么了！请原谅我，
+	MysticBlossomDialogueJolly: 哇！天哪！把这么珍贵的东西送给我，太慷慨了，太惊讶了。但是，我完全没有能媲美这个礼物的东西啊，太遗憾了。
 	// MysticBlossomDialogueAggressive: You... Goodness. Why would you possibly give me such a rarity! I cannot help but sense malicious intent. And yet, your fae said you are good... In return for this, t
-	// MysticBlossomDialogue: This is... To offer such rarity to me is bewildering, to say the least. What may I bestow that may rival this? My possessions are limited, however my blessings are boundless. T
-	// MysticBlossomDialogueCont: ake my weapon, for it is the only tangible gift I have.
-	// HomeDialogue1: We usually live in giant hollowed-out trees with a body of water nearby. The tree is only good for hiding, but the water is vital for our survival. The living trees of this land are the closest things to the great oaks back through the portal, but they could use some sprucing up. They aren't exactly homely.
-	// HomeDialogue2: Your fae spoke truthfully about you. If it wouldn't be too much work, I will accept a home you create for me. I have requirements, however. For one, I would prefer if it was made of living wood - I give you permission to renovate an existing living tree if so inclined. Secondly, I need a body of water nearby. A small one is fine, just as long as I can submerge my roots into it.
-	// HomeDialogue3: I would prefer if it was made of living wood - I give you permission to renovate an existing living tree if so inclined. Secondly, I need a body of water nearby. A small one is fine, just as long as I can submerge my roots into it.
-	// HomeNeedWaterDialogueCalm: Make a nice body of water close at hand, and I'll accept this new home.
-	// HomeNeedWaterDialogueShy: If you can, please create a body of water close to my new home.
-	// HomeNeedWaterDialogueJolly: A small lake or pond is very important for us forest nymphs. I'll be most pleased if one was present.
-	// HomeNeedWaterDialogueAggressive: I did ask for a body of water, did I not? Make one and I'll accept this place as my home.
-	// HomeNeedWaterDialogue: If you can get a body of water to be close to my new home I will accept it.
-	// HomeNeedWaterDialogueStart: "It is suitable. I can see myself getting comfortable in here for now, however I see no pools of water nearby. "
-	/* NeedWaterRequirement:
+	MysticBlossomDialogue: 这个是……你能送我这个真是令人费解，毫不夸张地说。我能回赠什么呢？什么都无法与其媲美吧？我的所有之物是有限的，但我的祝福是无限的。
+	MysticBlossomDialogueCont: 拿走我的武器吧，这是我唯一有价值的礼物了。
+	HomeDialogue1: 我们通常住在水源附近的大空心树里。这种树木只适合躲藏，但是树周围的水源对我们的生存至关重要。在这个岛上，与传送门另一侧世界中巨型橡木最相似的东西是生命树，不过需要再装修一下。这些树并不是非常宜居。
+	HomeDialogue2: 你的仙灵如实介绍了你。如果不是很费事的话，我可以接受你为我建造一个居所。但是，我有要求。首先，房子要是生命木做的——如果你愿意的话，可以翻新现有的生命木。其次，我需要附近有一片水源。一小片就好，只要够我的根浸入就可以。
+	HomeDialogue3: 房子要是用生命木做的——如果你愿意的话，可以翻新现有的生命木。其次，我需要附近有一片水源。一小片就好，只要够我的根浸入就可以。
+	HomeNeedWaterDialogueCalm: 再在这周围安置一片宜人的水源，我能就把这里当成新家了。
+	HomeNeedWaterDialogueShy: 如果不麻烦的话，能在我的新家旁边安置一片水源吗。
+	HomeNeedWaterDialogueJolly: 一个小湖或者水池对于我们森林仙女而言是很重要的。如果能有一个在附近的话，我会很高兴的。
+	HomeNeedWaterDialogueAggressive: 我之前清清楚楚地要求过了吧，要有一片水源，是吧？等你造一片后我就把这里当作新家。
+	HomeNeedWaterDialogue: 如果你能在我的新家这里安置一片水源，我会接受的。
+	HomeNeedWaterDialogueStart: 很合适。我已经能想象到我在这里安逸地生活的场景了。不过，我没看到附近有水池啊。
+	NeedWaterRequirement:
 		'''
-
-		({0}/20 water required)
-		''' */
-	// HasHomeDialogueCalm: This is a pleasant place. I am thankful for it, and all you have done. If only the other humans were so kind...
-	// HasHomeDialogueShy: This place is warm and cosy, I was very nervous around most humans, but it would seem my fear was misplaced...
-	// HasHomeDialogueJolly: Oh, it is beautiful! A wonderful little abode for me. I cannot thank you enough, to think a human would be so giving...
-	// HasHomeDialogueAggressive: It's alright. Nothing too special, I guess. Actually, nevermind, I am being too harsh. Most humans have not been too kind to me...
-	// HasHomeDialogue: It is a lovely abode. You have helped me more than most humans...
+		
+		(还需要{0}/20格水)
+		'''
+	HasHomeDialogueCalm: 真是个宜人的地方。太感谢了，感谢你所做的这一切。要是其他人也能这么善良就好了……
+	HasHomeDialogueShy: 这地方温暖又舒适，我在大多数人类旁边就会非常紧张，现在看来我的恐惧是错误的呢……
+	HasHomeDialogueJolly: 哇，太美了！对我而言，这个小居所真是美丽宜人。太感谢你了，没想到一个人类也能如此慷慨……
+	HasHomeDialogueAggressive: 这样就行了。我觉得，也没什么特殊的。实际上……算了……没什么事，是我太苛刻了。往常大多数人类都对我不是很友善……
+	HasHomeDialogue: 真是个可爱的住所。你对我帮助好多，比大多数人都要多……
 	// HasHomeDialogueCont: " You are human, are you not? My connection with the World seems to be severed here... but no matter. You have my gratitude."
-	// FollowDialogueCalm: Sure. It better be worth it.
-	// FollowDialogueShy: I'm not sure... Alright, fine, just don't take me too far from home.
-	// FollowDialogueJolly: Follow? I'll agree, but to where I wonder?
-	// FollowDialogueAggressive: Fine. But if you lead me into a pack of ghouls I will not be happy in the slightest.
-	// FollowDialogue: As you wish. I will not be pleased if you make me wonder too far from my territory though.
-	// CruxDialogue: Fascinating. I never would've expected one such as yourself to have this ability. As you wish, I will give to thee the spirit of my kind.
+	FollowDialogueCalm: 好的。这最好是值得的。
+	FollowDialogueShy: 我不太确定……好吧，行吧，只要……别把我带到离家太远的地方。
+	FollowDialogueJolly: 跟着你吗？可以哦，不过要到哪里散步呢。
+	FollowDialogueAggressive: 好吧。不过如果你把我带到一堆怪物中间，我可一点也不高兴。
+	FollowDialogue: 如你所愿。不过，如果让我离我的领地太远，我会不高兴的。
+	CruxDialogue: 有趣。没想到像你这样的人类会有这种能力。如你所愿，我会把我同类的灵魂赠与你。
 	// NoCruxDialogue: You bare no object to imbue.
-	// Dialogue1: Do you wonder why there aren't more of us around? It is simply the matter of strict requirements for our seeds to grow, and the centuries it takes for them to fully blossom. We usually produce seeds in the Spring season once every decade - a long time for humans. If you see a peculiar bulb near my pond, I'd recommend saying farewell to me and this place indefinitely. A blooming nymph is a fragile thing, and I won't take any chances.
-	// Dialogue2: I have learnt many things from my observations of humans, along with the languages they speak. I understand they have a false perception of us, some say we were created by the World to replicate the "perfect image of humans". Of course, that is merely a rumour fuelled with egotism. Humans are far from perfect, form or otherwise.
-	// Dialogue3: Artistic depictions created by humans show us having a much more similar appearance to them than what is accurate. They seldom get the chance to get a close look at us so it is understandable. I came across such artwork in a book I stole, it was... the complete opposite of flattering.
-	// Dialogue4: Humanity's intrigue of us have generated assumptions of how we act and our culture. I've even heard of a fictional figure known as Nyssa, the Forest Nymph Queen - which is based on the idea that we have some sort of hierarchy, which is false.
-	// Dialogue4Cont: " I found it so humorous that I renamed myself to Nyssa."
+	Dialogue1: 想知道为什么周围没有多少我的同类吗？这是因为我们的种子对生长环境有着严苛的要求，并且完全绽放需要数百年的时间。我们每过十年在春天结出种子，十年，这对人类来说是很长的一段时间。如果你在我家水池附近看到了一朵奇怪的花苞，我建议你与我，以及这个地方永远告别。我不想冒任何风险，一只正在绽放的森林仙女是很脆弱的。
+	Dialogue2: 从观察到的人类的所为与所说中，我了解到了很多东西。我知道他们对我们有一种错误的认知，就是说，我们是由这个世界创造来复刻“完美的人类形象”的。当然，这只是类充斥着自我主义的诳话。无论是外形还是什么别的，人类都远非完美。
+	Dialogue3: 人类的文艺作品里，把我们的外表描述的太过接近人类，实在是不够准确。不过毕竟人类很少有机会接近我们，可以理解。我在到手的一本书里看到过这种作品，简直是……完全的挖苦与讽刺。
+	Dialogue4: 人类对我们的好奇逐渐演变为了对我们行为、文化的臆断。我甚至听说过一个虚构人物，叫奈莎，森林仙女的女王——这应该是基于我们存在的某种等级制度编造的，不过，这是完全错误的。
+	Dialogue4Cont: " 这真是太幽默了，所以我改名为奈莎。"
 	// Dialogue5: You're curious about our connection with the World, are you not? It is a rather well-kept secret, but... I trust you enough for me to say. With meditation, we nymphs are able to call upon Epidotra and speak to it; this grants insight beyond human limits, which can be used to figure out a creature's true intentions or to be alerted of dangers - natural and unnatural - that besiege the earth.
-	// Dialogue6: You're curious about our connection with the World, are you not? Hmm... It is a secret well-kept from others, and I will keep it that way for the time being.
-	// Dialogue7: A forewarning to you, I will never forget your act of felling towards the tree-folk. I only speak to you now for the good you have done despite that.
-	// Dialogue8: I had sensed the return of a great presence, however it was short-lived. You defeated her I presume? A wise decision - Akka was a friend of Nature only in soul. Her mind, however, was only filled with demand and grim desires. Ukko, her husband, was the same.
-	// Dialogue9: I do not approve of the horrific destruction you have caused to a portion of the land, what manner of power caused this? A blast that withers earth, mutates plant, and decays air. Such power is otherworldly.
-	// Dialogue10: Common Guard, are you? Members of their troop used to lurk around the forests I came from. They got too close for comfort so I left and found the portal here.
+	Dialogue6: 你很好奇我们与这个世界的联系，对吧？嗯……这是个保守得很好的秘密，我会暂时继续保密。
+	Dialogue7: 只是警告一下，我无法原谅你砍伐树人的行为。现在愿意和你交流只是因为你所行的善事。
+	Dialogue8: 我感受到一个至高存在的复苏，不过只是为时短暂的。明智的决定：只有以灵魂形式存在时，阿卡才与自然为友。她的内心，仅仅充斥着冷酷的苛求与欲望。她的丈夫乌戈也是如此。
+	Dialogue9: 我不赞成你对那部分陆地的恐怖摧残，那究竟是什么力量造成的？一场使土壤凋零、植物扭曲、空气腐败的爆炸。这力量真是不同凡响。
+	Dialogue10: 共同卫队，对吧？他们的部队成员之前经常潜伏在我所在的森林周围。他们靠得太近了，实在是让我不自在，所以我离开了森林穿越传送门来到了这里。
 	// Dialogue11: A tree-folk tells me you slew that blighted warden of Faywood. Shame he had to fall, but at least that horrid blight is ceasing. I kept my distance from people back at my old home, though I do recall his name - Alder, it was.
-	// Dialogue12: I see you too have no use for neither fancy nor practical attire.
-	// Dialogue13: "I see you have decorated your hair with various flowers, to mimic or to mock me? That remains unclear. "
-	// Dialogue13ContCalm: Although, I do find it quite cute.
-	// Dialogue13ContShy: I'll take it as a compliment.
-	// Dialogue13ContJolly: It definitely suits you though!
-	// Dialogue13ContAggressive: Probably the latter.
-	// Dialogue13Cont: It suits you.
+	Dialogue12: 我看你对花哨与实用的衣服都不感兴趣。
+	Dialogue13: 我看到你头上戴了各种各样的花，这是在模仿我还是在取笑我？我不大明白。
+	Dialogue13ContCalm: 不过，它们真的很可爱。
+	Dialogue13ContShy: 我会当作你是在赞美我……
+	Dialogue13ContJolly: 不管怎么说，很适合你！。
+	Dialogue13ContAggressive: 我想可能是后者吧。
+	Dialogue13Cont: 对你来说还挺合适。
 	// DialogueDistrust: Leave. The fae's trust in you was an act of folly, I need not the World's word to deem you a danger by my own accord.
-	// Dialogue14: Oh, how vulgar. You are able to see within the other realm and as such are bearing witness to my ethereal form. Or mayhaps you aren't submerged deep enough to see it in full? No matter.
-	// Dialogue15: You aren't blighted, are you? No, it is just a mask.
-	// Dialogue16: You better hope that wood you don is not from my home.
-	// Dialogue17: You don the wood of a living tree. If I find out you've taken it from my home, I won't be happy.
-	// Dialogue18: Better watch yourself.
-	// Dialogue19: Don't make yourself too comfy, I only trust you because of your fae's kind words about you.
-	// Dialogue20: The blossom you gave me is often gifted to others to bring good luck and the blessing of a long life. Being who I am - a forest nymph, as you'd call me - I can use these blossoms to grant me a greater soul and connection with the World; Epidotra, people call it.
-	// Dialogue21: Come to talk to me? I don't mind the company, as long as nature deems you well.
-	// Dialogue22: What do you want? I'd rather be left alone.
-	// Dialogue23: We nymphs are rather solitary beings, so consider the fact that I don't mind your presence a blessing.
+	Dialogue14: 唉，真是粗俗。你能观察另一个领域，看到我的空灵形态？或是，你没能完全进入其中，无法看到全貌？不得而知。
+	Dialogue15: 你没有染上枯萎诅咒，没有吧？额，这只是个面具啊。
+	Dialogue16: 我希望你身上的木头不是我家的。
+	Dialogue17: 你在用生命木的木头。我要是发现你是从我家拿的，我会不高兴的。
+	Dialogue18: 当心。
+	Dialogue19: 不要太放肆了，我之所以信任你只是因为你的仙灵对你的赞美之词。
+	Dialogue20: 你送我的花通常被作为好运与长寿的祝礼赠与他人。对于你所说的这位森林仙女也就是我而言，我可以用这些花赋予我更崇高的灵魂，来与这个世界取得联系；人们一般叫这个世界埃庇多特。
+	Dialogue21: 来和我说说话吗？我不介意你的陪伴，只要大自然认为你是善良的。
+	Dialogue22: 你要干嘛？我只想自己一个人待着。
+	Dialogue23: 我们森林仙女是相当孤傲的种族，所以我不介意你的存在对你而言真是一件幸事。
 	// Dialogue24: Your land is oddly silent. I hear not the World's voice here, it is almost... calming. This, and the single light in the sky, leads me only to assume this place is not of the World I know.
 }
 
-// HazmatGhost.Dialogue: ... What the hell is going on? Alarms are blaring, lockdown was initiated, yet no alerts over the intercom! I'm not going to wait, I want out of here ASAP!
+HazmatGhost.Dialogue: ……这到底是怎么回事？警报响了，封锁启动了，但对讲机却说没有警报！我不能再等了，我要尽快离开这里！
 // SpiritScribeAutomaton.Dialogue: This c-can not be forgotten... F-Fear the red... I beg... stay a-away from our bless..ed... ki..n...
 
 KS3: {
-	// UraniumDialogue1: You really went out of your way to give me some uranium. Thanks I guess.
-	// UraniumDialogue2: I could've found some myself you know.
-	// UraniumDialogue3: Thanks... ?
-	// NoUraniumDialogue3: You don't have any uranium, idiot.
-	// Quest1CompleteDialogue: You actually bothered to do it... Good job.
-	// Quest2CompleteDialogue: How can you even carry that? Uh, thanks, I suppose.
-	// Quest3CompleteDialogue: Was helping me with all that really necessary for you? You don't gain anything from it. But thanks. Uh, here, I normally wouldn't give this for simple ship repairs, but there's something different about you I can't quite pinpoint.
+	UraniumDialogue1: 你真的不辞辛苦地去给我找铀了，谢谢你。
+	UraniumDialogue2: 我本可以自己去找一些的。
+	UraniumDialogue3: 谢谢……？
+	NoUraniumDialogue3: 你根本就没有铀，白痴。
+	Quest1CompleteDialogue: 你真的费心去做了……干得好。
+	Quest2CompleteDialogue: 你怎么拿到这个的？嗯，我觉得，谢谢你。
+	Quest3CompleteDialogue: 帮我做这些对你来说很重要吗？你并不会从中收获到什么。但我还是谢谢你。呃，这个给你。其实只是简单的帮我修飞船的话我是不会给你这个的，不过你有些与众不同…我不确定。
 	/* Quest1Dialogue:
 		'''
 		You want to do something? Craft me a wiring kit, should be simple enough. I would do it, but I can't be bothered to get off this chair. {0}
@@ -404,71 +404,71 @@ KS3: {
 		''' */
 	// Quest1DialogueA: Use that Cyber Fabricator the room under me.
 	// Quest1DialogueB: Use that Cyber Fabricator you stole without permission.
-	/* Quest2Dialogue:
+	Quest2Dialogue:
 		'''
-		You seem rather eager to help... Well, just get me some hull plating would you? Thanks.
-
-		Requires: [i/s50:Redemption/Cyberscrap], [i/s12:Redemption/Plating], [i/s6:Redemption/CarbonMyofibre]
-		''' */
-	/* Quest3Dialogue:
+		你似乎很想帮忙……好吧，帮我弄点船体钢板行吗？谢了。
+		
+		Requires: [i/s50:Redemption/Cyberscrap]，[i/s12:Redemption/Plating]，[i/s6:Redemption/CarbonMyofibre]
 		'''
-		This is probably a bit too complicated for you, but craft me a AFTL engine. AFTL stands for 'Almost Faster Than Light' since, well, I don't know if going faster than light is even possible. I'm planning on leaving soon, so be quick.
-
-		Requires: [i/s70:Redemption/Cyberscrap], [i/s8:Redemption/Plating], [i/s6:Redemption/Capacitor], [i/s8:Redemption/CarbonMyofibre], [i/s20:Redemption/Plutonium], [i/s20:Redemption/Uranium], [i/s50:Wire]
-		''' */
-	// Quest4Dialogue: You've done a lot for me, thank you, I guess. There isn't anything else that you can do now. But I appreciate the help you've given me.
-	// NotInShipDialogue: Wait a second... This isn't my ship. Did you move my chair?
-	// Dialogue1: Hey, I'm busy... Procrastinating.
-	// Dialogue2: What is it?
-	// Dialogue3: Come to help again or what?
-	// Dialogue4: Leave me alone.
-	// Dialogue5: Hey, what's up?
-	// Dialogue6: Come by to talk or what?
-	// Dialogue7: You've been a big help, thanks.
-	// Dialogue8TBot: Oh great, the robot is here... What do you want?
-	// Dialogue8: Oh great, the flesh bag is here... What do you want?
-	// Dialogue9: Did you really feel the need to break into my ship?
-	// Dialogue10: Fight's over. I'm busy. Get lost.
-	// Dialogue11: Could you just leave me alone.
-	// Dialogue12: I'll be leaving here soon, make it quick.
-	// Dialogue13: What have you got on your head? Are you trying to cosplay as me or something?
-	// Dialogue14: Look at you all well fed... Good for you.
-	// Dialogue15: How did a chicken break into my ship?
-	// DialogueAndroidHead: I'm not stupid, I know one of my own androids when I see one.
-	// A0: I can ask you the same question. If you've come here to just chit-chat after our fight I'm not interested.
-	// A0B: Fixing this crashed ship, and just reflecting on our fight. Honestly I'm just doing it because I got nothing else to do.
-	// A0C: The ship is fixed... I just can't be bothered to get up.
+	Quest3Dialogue:
+		'''
+		为我制作一个AFTL引擎，这对你来说可能有点太复杂了。AFTL的意思是“几乎比光还快”，呃，好吧，我其实不知道超越光速是否可能。我很快就要离开了，你得快点。
+		
+		Requires: [i/s70:Redemption/Cyberscrap]，[i/s8:Redemption/Plating]，[i/s6:Redemption/Capacitor]，[i/s8:Redemption/CarbonMyofibre]，[i/s20:Redemption/Plutonium]，[i/s20:Redemption/Uranium]，[i/s50:Wire]
+		'''
+	Quest4Dialogue: 你为我做了很多，谢谢你。现在没什么需要做了，但还是我很感激你给我的帮助。
+	NotInShipDialogue: 等一下……这不是我的船。你是不是动了我的椅子？
+	Dialogue1: 嗨，我在忙……于尽力拖延离开时间呢。
+	Dialogue2: 这是什么？
+	Dialogue3: 又来帮忙了还是怎样？
+	Dialogue4: 让我一个人静静。
+	Dialogue5: 嘿，怎么了？
+	Dialogue6: 来找我聊聊天还是怎样？
+	Dialogue7: 你帮了我大忙，谢谢你。
+	Dialogue8TBot: 太好了，机器人来了……你想要什么？
+	Dialogue8: 哦，太好了，小肉包在这里……你想要什么？
+	Dialogue9: 你真的觉得有必要闯入我的飞船吗？
+	Dialogue10: 战斗结束了，我很忙，滚。
+	Dialogue11: 你能让我一个人静静吗。
+	Dialogue12: 我很快就要离开这里了，快点。
+	Dialogue13: 你戴的什么东西？你是想cosplay我还是咋地？
+	Dialogue14: 看起来你吃饱了……这对你真好啊。
+	Dialogue15: 一只鸡是怎么闯进我的船的？
+	DialogueAndroidHead: 我不蠢，当我看到自己的机器人时，我就知道了。
+	A0: 我也可以问你同样的问题。如果你在战斗后只是想来闲聊，抱歉我并不感兴趣。
+	A0B: 修理这艘坠毁飞船，反思我们之间的战斗。老实说，我这么做只是因为我没别的事可干。
+	A0C: 飞船修好了……只是我懒得起来。
 	// A1: What's the matter, you never seen a spaceship before? Some android thought it'd be a good idea to 'borrow' it, and ended up driving it 20 feet under. Unfortunately I've ran out of Uranium, but I can't be bothered to find it right now.
-	// A1B: Yes. An android thought it'd be a good idea to 'borrow' it, and ended up chucking it 20 feet under. The uranium you gave me should help.
-	// A1C: Yes. An android thought it'd be a good idea to 'borrow' it, and ended up chucking it 20 feet under. The things you gave me should help.
-	/* A1D:
+	A1B: 是的。有个机器人认为“借用”它是个好主意，最后却把它丢在了20英尺的地下。你给我的铀应该有用。
+	A1C: 是的。有个机器人认为“借用”它是个好主意，最后却把它丢在了20英尺的地下。你给我的东西应该有用。
+	A1D:
 		'''
-		One of the cruisers I sent out into this universe's space to look around. I left it to the Androids for a bit but I SUPPOSE one malfunctioned and got terminal stupidity.
-		..Why are you still here anyway? Ship's fixed now.
-		''' */
-	// 1: I'm not some dude in a spacesuit, I'm a complete robot with a human mind. You may think that's cool, but it's really not. I seriously regret becoming one.
-	// 1B: I was long ago, I became a robot when I realised it would be the only way to survive my world's end.
-	// 1C: I wish I still was. I can't eat or sleep in this robot body, but I still feel the pain of hunger and tiredness I can't satisfy. If it weren't for the AI I created for myself, I wouldn't be able to talk or move.
-	// 2: You saw my statue there? Yeah, I'm part of the Heroes. But it's pretty boring, I'm always assigned to kill the weaklings, like the Keeper.
-	// 2B: I did say I'm part of the Heroes, but I'm considering leaving. It's getting in the way of my... other projects.
-	// 2C: The members of the Heroes are all dingbats. The leader just travels around the world without aim, and I don't even know what the other 2 members are up to.
-	// 2D: There are 4 members of the Heroes. The first is that demigod doofus, honestly he's a chill guy, I just hate how much stronger he is compared to me. The 2nd member is some moron who's supposedly invincible, not once have I seen him get hurt. 3rd is... Well she's probably the most normal out of all of us, but I don't know what she's up to now.
-	// 2E: ... There's something strange about the Demigod's statue... It doesn't look like him. Did someone change it?
-	// 3: Haven't been there myself, but I'm looking into it. Could have plenty of supplies to fix this ship. It had a security system, but it malfunctioned, so I might take a look and maybe steal some supplies.
-	// 3B: I'm planning to check it out soon, it's located on the other world but I can easily fly there with the SoS.
-	// 4: What? You don't even know the name of the planet you're on? Maybe read a book for once in your life.
-	// 4B: The world is called Epidotra, it's where the Heroes are from.
-	// 4C: This tiny island appeared on this planet out of nowhere, I was going to check it out a year or so ago, but I remember seeing the demigod here so I didn't bother. There's what appears to be a dimensional bubble surrounding this place, making it impossible to see or enter from the outside - portals or teleportation being the only way. Judging by how there is only one sun here, the bubble not only contains this island, but its entire universe alongside it. What's the matter? Too complicated for your monkey brain? I'll put it this way: we technically aren't in "Epidotra" here.
-	// 5: The other world just suddenly appeared out of nowhere, I'm interested in it though. I've scanned the surface and it seems to be rather frozen, with so far no signs of human life. Reminds me of a planet I checked out while in space... In fact, reminds me of many planets.
-	// 5B: You see the planet on the right in that one hologram? That's what I've named Liden, a radioactive and desolate wasteland devoid of any life.
-	// 5C: I'll be leaving soon to check it out. Scans show barely any life, just a frozen radioactive wasteland.
-	// 6: Can you not read through my data logs please.
-	// 6B: I really just wrote those to keep my sanity. I don't want to tell you how boring travelling through space for a million years is.
-	// 6C: I wrote those every day I was in space, waiting for my world to be restored. Even though I'm back now, I don't feel satisfied.
+		这是被我派到太空巡逻的巡逻舰之一。我把它留给机器人操作了一小会，但是我觉得它出了故障，变成了这副蠢样子。
+		…你为什么还在这里？飞船已经修好了。
+		'''
+	1: 我不是什么穿着宇航服的家伙，我是一个拥有人类思维的真正机器人。你可能认为这很酷，但事实并非如此。我真的很后悔变成这样。
+	1B: 很久以前，当我意识到这是我在世界末日幸存下来的唯一方法时，我把自己变成了一个机器人。
+	1C: 我希望我现在还是人类。这个机器身体使我既不能吃也不能睡，但却会感到永远无法满足的饥饿和疲惫。如果没有我为自己构造的AI，现在我连说话和移动都做不到。
+	2: 你看到我的雕像了吗？对，我是英雄中的一员。不过在里面也挺无聊的，我总是被派去杀那些弱者，比如守夜人。
+	2B: 我说过我是英雄中的一员，但我其实正打算脱离这个组织。它妨碍了……我的其他项目。
+	2C: 英雄组织的成员都是蠢货。那位领导者只会漫无目的地环游世界，我甚至不知道其他两名成员现在都在干些什么。
+	2D: 英雄组织有4名成员。第一位的就是那个半人半神蠢货，老实说他是个冷静的家伙，我只是讨厌他比我强得多。第二位成员是个据说无敌的白痴，我从没见过他受伤。第三位……她大概是我们当中最正常的一个，但我不知道她现在在做什么。
+	2E: ……半神雕像有些奇怪……看起来不像他本人。有人对它动了什么手脚吗？
+	3: 我还没去过那里，但我正在调查。那里可能有足够的补给来修理这艘船。里面有个安全系统，但出了故障，所以我可能会去看看，也许还能偷一点补给。
+	3B: 我计划不久后就去看看，它位于另一个世界，但我可以用SoS轻松飞到那里。
+	4: 什么？你甚至不知道你所在的星球的名字？也许你这辈子就读一本书吧。
+	4B: 这个世界叫做埃庇多特，是英雄们的故乡。
+	4C: 这个小岛突然出现在这个星球上，大约一年前我就打算来看看了，但我想起来我曾在这里见过半神，就没过来。这地方似乎被一个亚空间泡泡包围，使其无法从外部看到或是进入——传送门或者传送术是仅有的进入途径。考虑到这里只有一个太阳，这个泡泡不止包裹了这个小岛，还包括它旁边的的宇宙空间。这是怎么回事？对你的猴脑来说太复杂了对吧？这样解释吧：严格来说，我们并不在“埃庇多特”上。
+	5: 有个世界是凭空出现的，我对它很感兴趣。我已经扫描了它的地表，看起来高度冻结，到目前为止，我还没有发现人类存在的迹象。这让我想起了我在太空中看到过的一颗行星……事实上，我想起了许多行星。
+	5B: 你看到全息图上星球的右部了吗？那就是我所称的利登，一片放射性的、荒凉的、没有任何生命的荒原。
+	5C: 我很快就会去看看。扫描显示其表面几乎没有生命，只有一片冰冻的放射性废土。
+	6: 请不要看我的数据日志。
+	6B: 我写这些只是为了保持我的理智。我无法告诉你在太空航行一百万年能有多无聊。
+	6C: 我在太空的每一天都在写这些，等待我的世界恢复。然而当我回来之后，我却并不感到欣慰。
 }
 
 Fool: {
-	// WokeDialogue1: I saw what you did.
+	WokeDialogue1: 你所做的一切，我都看到了。
 	// WokeDialogue2: I have something to say to you, but not here. Meet me where my life began.
 	// WokeDialogue3: Apologies for such a sudden leave. My death, my sleep within the earth, had undone myself. Once I had regained my mind, I took off to see my friends... and then...
 	// WokeDialogue4: That traitor...
@@ -476,41 +476,41 @@ Fool: {
 	// WokeDialogue6: I never should've ran, but what other choice did I have..?
 	// WokeDialogue6A: " ..Oh, sorry, just talking to myself..."
 	// WokeDialogue6B: " ..What's with that look on your face? It is none of your concern."
-	// KingSlayerMaskDialogue: Heheh, hi mister Slayer! Wait...who's that?
-	// ChickenDialogue: IT'S A CHICKEN! Come on mister chicken, time for your walk!
-	// 1: Chickens are funny! I wanted to feed one but I dropped a crown instead, but it pecked at it anyway! ...And then it exploded!!
-	// 2: My shoes aren't muddy! Where is all the mud!?
-	// 3: Trees here are funny colours! Where are the yellow leaves? They're all green! ...Green's good too.
-	// 4: What's your name? Is it Garry? I bet it's Garry, the Gentle! That is your name now.
-	// 5: This island is not MY island! Where are my people!? That yellow knight took me somewhere weird...
-	// 6: They're coming, the red is coming! Don't stay! ...Oh, heyo!
-	// 7: I like emeralds, they are nice and green! But rubies I hate, red is scary...
-	// 8: '''"What is beyond the portal? Let's find out, Johnny!" Or was it uhhh...'''
+	KingSlayerMaskDialogue: 嘿嘿嘿！哈哇，弑君者先生！等等……那是谁？
+	ChickenDialogue: 是只鸡！！！来吧，鸡先生，该散步了！
+	1: 鸡非常有趣！我正想喂一只，突然掉出来一个王冠，但鸡还是啄了它！……然后就，爆！炸！了！
+	2: 我的鞋子上怎么没有泥巴！我的泥巴去哪了！？
+	3: 这里的树有好多好有趣颜色！黄叶在哪里！他们怎么都是绿色的！……还好绿色也是个好颜色。
+	4: 你叫什么名字？是加里吗？我打赌是加里！绅士加里现在是你的名字了！
+	5: 这个岛不是吾的岛！我的人民在哪里！？那个黄色的骑士把我带到了奇怪的地方…
+	6: 他们来了，红色来了！不要停下！……噢哈哇！
+	7: 我喜欢绿宝石，它们是绿色的！我讨厌红宝石，红色很吓人…
+	8: 传送门之外是什么？乔尼，我们去看看吧！……等等，你不叫这个……
 	// 9: Look Garry! I made a bubble! A time bubble!! ...Garry?
-	// HuhDialogue: Your ambitions are futile, your will decayed, dare not proceed down the path of sin lest you face the very earth you walk upon. The death which lingers on your soul will consume you from within until you are but a husk unworthy of swift retribution.
-	// HomeDialogue: I love gems, fill my house with them! Any gem is good, but NO RUBIES!! Too red...
-	// PianoDialogue1: There's a PANO in my room! Come on Janna, let's play a tune!
-	/* PianoDialogue2:
+	HuhDialogue: 你的野心终是徒劳，你的意志已然腐朽，你不敢踏上罪恶之路，否则被你践踏过的这片焦土会一览无遗。徘徊在你灵魂深处的死亡会从内部将你啃噬殆尽，直到你仅余一具空洞的躯壳，徒受这漫长的罪罚。
+	HomeDialogue: 我喜欢宝石，喜欢把家里放满宝石！什么宝石都行，但是别放红宝石！！太红了…
+	PianoDialogue1: 我屋里有个 冈 琴 ！来吧珍娜，我们弹奏一曲！
+	PianoDialogue2:
 		'''
-		♫ I, the stranger in the wind~ ♫
-		♫ A man of many sins~ ♫
-		♫ Alone with memories- oh HELLO THERE!! What was I singing about?
-		''' */
-	// 10: Why did he stay behind... Uh, oh! Heyo friend!
-	// 11: I hate it here! So muddy!
-	// 12: Oh heyo friend! Have you been well?
-	// 13: They've all lost their minds! Why have they lost their minds!?
-	// 14: We never should've come here.
-	// 15: Didn't I die? No surely not... I'd be dead if I died! That's how it works, I think.
-	// 16: They need me. They can't live without me...
-	// 17: I think I met someone called Doppy once! No, wait, I don't think I did.
+		♫ 我本是风中的过客~ ♫
+		♫ 躯体上遍布着罪恶~ ♫
+		♫ 记忆在孤独中褪色——哦，你好！！我刚刚在唱什么？
+		'''
+	10: 他为什么要留下来…啊，哦哦！你好啊朋友！
+	11: 我讨厌这里！全是泥巴！
+	12: 哦哦你好啊朋友！你还好吗？
+	13: 他们都失心疯了！他们为什么会失心疯了！？
+	14: 我们不该来这里的。
+	15: 我没死吗？我不确定……我死了就会死！我觉得应该是这样。
+	16: 他们需要我。没有我他们活不下去的…
+	17: 我觉得我曾经遇见了个叫多比的人！哦，等等，我觉得我没遇见过。
 	// 18: A pretty pink tree... It was burning! Who's tree was it?
-	// 19: Slayer? I know a slayer! He was shiny and grumpy! What else was he like..?
-	// 20: I'll get that nasty demon! Come on Janna! We'll get it together!
-	// 21: I'm... I feel like... my thoughts are becoming... clear..?
-	// 22: I went through a portal with someone... I arrived here and then... I met you..?
-	// 23: I must go back to them.
-	// 24: What are you saying Slayer? Another world?
+	19: 弑君者？我知道他！他光鲜亮丽又脾气暴躁！他还像什么来着…？
+	20: 我要抓住那个讨厌的恶魔！来吧珍妮！我们一起！
+	21: 我…我感觉…我的思绪正逐渐变得清晰…？
+	22: 我和一个人穿过了传送门…我来到了这里然后…我遇见了你？
+	23: 我必须得回去找他们。
+	24: 你在说什么弑君者？另一个世界吗？
 }
 
 Noza: {
@@ -560,7 +560,7 @@ Noza: {
 	// Final6: Lucky you, huh? Well, forget about it. I don't think you'll find them very... well, appealing employers.
 	// Final7: All that is to say... well...
 	// Final8: Stick around. Play along. I'm sure we'll be seeing more of each other soon.
-	// Final9: ...
+	Final9: ……
 	// Final10: I didn't think you'd be such a wild card, shortie!! Whehehe!
 	// Cage0: Just you wait until I feel like getting out of here!
 	// Cage1: This won't be the last you see of me! Just don't tell Eymen I said that!
@@ -570,16 +570,16 @@ Noza: {
 }
 
 SkullDigger: {
-	// WeddingRingDialogue1: What's this..? A ring..? Oh! Her spirit, her jolly spirit! It still remains infused within this ring. Why thank you, gracious soul, for this gift hath lifted my sorrowful shoulders. With this as a reminder, mayhaps I find peace too.
-	// WeddingRingDialogue2: What's this..? A ring..? And your attire... Is this a proposal? ..Oh! Her spirit, her jolly spirit! It still remains infused within this ring. Why thank you, gracious soul, for this gift hath lifted my sorrowful shoulders. With this as a reminder, mayhaps I find peace too.
-	// Talk: What would a meaningless protector offer in the ways of discussion..? Perhaps I may tell you about my past life... No, it's nothing but a blur now. Octavia resurrected me and kept my withering body moving for so long I have lost my old self. I'm barely an undead anymore, more so a spirit. But don't pity me, I enjoyed my time with her, it made me feel I had a purpose...
-	// Dialogue: Oh... I thank you for freeing my mistress from her sorrow. But now without her, what is my purpose. I do not yet feel fulfilled. If only I could have a token of her, an object of remembrance...
-	// SpiritDialogue: Hmmmm... Oh! I never expected for you to see me again, seeing as I am a full-fledged spirit now. Hm, I care not that our paths cross again so soon, as perhaps you may assist my worried thoughts.
+	WeddingRingDialogue1: 这是什么…？一枚戒指…？哦！她的灵魂，她快乐的灵魂！还在这个戒指里。感谢你，仁慈的心灵，你的礼物解救了我忧伤的双肩。用它作为一个提醒，我也许也能找到平静。
+	WeddingRingDialogue2: 这是什么…？一枚戒指…？还有你的服装……这算是求婚吗？……哦！她的灵魂，她快乐的灵魂！还在这个戒指里。感谢你，仁慈的心灵，你的礼物解救了我忧伤的双肩。用它作为一个提醒，我也许也能找到平静。
+	Talk: 一个失去意义的保护者能在对话中提供什么？也许我可以告诉你我过去的生活……不，现在已经一片模糊了。奥克塔微娅复活了我，让我枯萎的身体活动了很长时间，失去了原来的自我。我已经不算是亡灵了，更像是灵魂。但别可怜我，我是很享受和她在一起的时光的，让我觉得我有了目标……
+	Dialogue: 哦……谢谢你将我的女主人从悲伤中解救出来。但现在没有了她，我又有什么意义。我还没有感到满足。要是我能有一件她的信物，一件纪念品就好了……
+	SpiritDialogue: 嗯……哦！我没想到你会再见到我，因为我现在已经是一个真正的灵魂了。嗯，我并不介意我们这么快就再次相遇，你也许能帮我减轻一下烦恼。
 	// SpiritDialogue2: Octavia...
 	// SpiritDialogue3: Thank you for all you have done for me and my mistress. My spiritual form was not yet fulfilled enough to reach the other spirits, but now I am sure I will rest peacefully in the safety of the Spirit Realm.
-	// CruxSpiritDialogue: For all the kindness you have brought, I will accept. May I serve you well.
-	// NoCruxSpiritDialogue: Of course, but I cannot without an object to imbue.
-	// A0: You see, I was expecting to join my mistress in this realm, seeing as we were both freed of our sorrows. Contrariwise, I have no sight of her, none at all... I have looked and looked, but alas, I feel I am searching for a ghost - in the metaphorical and literal sense. If you know not of where she lies, I suppose I must continue my search. I must not let my vexation sway me, lest I turn vengeful.
+	CruxSpiritDialogue: 感谢您给我带来的一切善意，我会接受您的请求。我会为您服务。
+	NoCruxSpiritDialogue: 当然可以，但你得给我一个载体我才能进行灌输。
+	A0: 你看，我期待着和我的女主人一起进入这个领域，我们都摆脱了痛苦。但与我所想相悖，我看不见她，一点也看不见……我看了又看，但唉，我觉得我在寻找一个幽灵——无论是隐喻的还是字面上的。如果你也不知道她在哪里，我想我得继续寻找。我不能让我的烦恼左右我，以免我仇火复燃。
 	// A0B: Oh-- oh dear! To think she'd be in such a horrible place. I know not of these caverns you speak of, yet I cannot help but sense their danger. I must get to her at once! Please, allow me entry into the gateways you create, let me find and protect her once more...
 	// A1: You have my gratitude. Whoever stole her away from a freeing end will reap what they sow.
 	// B0: But I must know of her safety! Ah, but I guess you speak truth, seeing as you have traversed those caverns before. Alas, if you may, find her a way out of there. Do anything to help her. Please?
@@ -588,9 +588,9 @@ SkullDigger: {
 }
 
 SpiritAssassin: {
-	// CruxDialogue: Hm, yes I can give you it. Within me lies the spirit of assassins, take it and may it give you a chance in this harsh world.
-	// NoCruxDialogue: I'll need something to imbue, if you please.
-	// OfferCruxDialogue: I shall, if only you give unto my remains three flowers of the night. One for each of my band to fall to that vile demon.
+	CruxDialogue: 嗯，是的，我可以给你。我的内心中还留着刺客的灵魂，接受它吧，愿它能让你在这个残酷的世界上得到一个机会。
+	NoCruxDialogue: 麻烦你，我需要点东西进行灌注。
+	OfferCruxDialogue: 我会的，只要你给我三朵黯夜花。我组织的每一个人都被那个邪恶的恶魔杀死了。
 	// Dialogue1: Anything you need of me? As long as it isn't putting a hit out on someone, haha.
 	// Dialogue2: Gorhal'on! Mur ye bagaiha ta? Mudarok abo.
 	// WhatDialogue: Hm? Ah, you're not Gathic. Should've figured. You're lucky us spirits know all tongues, for we roam to hear and learn for eternity. What do you want?
@@ -607,14 +607,14 @@ SpiritAssassin: {
 }
 
 SpiritCommonGuard: {
-	// CruxDialogue: Aye, take it, within me lies the Common Guard's spirit! May it ward and beshield thee against the greatest of foes.
-	// NoCruxDialogue: I'll need something to imbue first.
-	// OfferCruxDialogue: Gladly, however I request something in return. My remains lay empty-handed, if thou'st may bid upon them a weapon of my unit, then I shall be complacent. A lone corpse tells a bare tale.
-	// Dialogue: What manner of sorcery is this? And here I thought us immune to the physical world's presence...
-	// A0: Behold, for I am Kleo! Common Guard of Ricusa City! I'm sure if ye were a resident of Anglon you'd be jumping in shock to face such a legendary figure! Oh who am I kidding, my name barely made it past my own district. But no matter! I did my job well and that is all that matters!
-	// B0: By Grace! To think anyone who walks this earth be unaware of the greatest domain in Epidotra! Lo Anglon is where I'm from, and Ricusa City is where I resided. 'Tis a peaceful and prosperous land, home to great cities and castles and all the protection thou canst get!
-	// A1: Ah, Ricusa... It was such a grand capital - also one of the largest in the domain. It had humble origins and filled with promise. All seemed well for ages to come... That was until the demons came.
-	// A2: Indeed! A great demon terror invaded the capital with his underlings, never before had I seen such power and brute strength come from a single creature. The walls were broken down and the two legendary brothers - Archon and Vargo - fought against them. They were great heroes said to trounce the demon forces back to Demonhollow. Yet for all their talk they were quickly killed by the leader with very little resistance, and so Ricusa City fell to the scourge. Like much else before it.
+	CruxDialogue: 好，拿着，我的内心中还留存着共同卫兵的灵魂！愿它保护你抵挡最强大的敌人。
+	NoCruxDialogue: 我需要一件物品以注入灵魂。
+	OfferCruxDialogue: 很乐意，但我要求一点回报。我的遗体两手空空地躺着，如果你能给他一件我所属部队的武器，那我就心满意足了。一具孤零零的尸体足以讲述一段故事。
+	Dialogue: 这是怎样的法术？我本来以为我们不会受物质世界存在的影响……
+	A0: 看过来，因为我是Kleo！里克萨市的共同卫兵！我敢肯定，如果你是安格隆的居民，面对这样一个传奇人物，你一定会被吓得跳起来！呵，我在骗谁呢，我的名字甚至没法传出我所在的管区。不过没关系！我的工作做得很好，这才是最重要的！
+	B0: 天哪！你作为在世上行走的人，竟然不知道埃庇多特最伟大的土地！洛-安格隆是我的故乡，里克萨市是我的居住地。这是一片和平繁荣的土地，这里有伟大的城市和城堡，还有你所能得到的一切保护！
+	A1: 啊，里克萨……这是一座宏伟的都城，也是当时领土上最大的城市之一。它本出身贫苦，但是满怀希望。在以后的岁月里，似乎一切都很好……直到恶魔来了。
+	A2: 真的！一个巨大的恐怖恶魔带着他的爪牙入侵了首都，我从未见过一个生物有如此强大且野蛮的力量。城墙被摧毁了，传奇般的两兄弟阿尔孔和瓦戈与他们作战。他们是伟大的英雄，说他们会把恶魔势力打回魔窟。然而，尽管他们说了这么多，他们很快就被恶魔首领杀死了，几乎没能做出任何抵抗。里克萨市自此落入灾难之中，和过去的许多城市一样。
 	// C0: Renard? Must be after my time. Still, it is good to know the city is in safe hands. Perhaps I visit it again someday, and look upon this new generation of protectors.
 	// D0: That is indeed the demon's name. What of it?
 	// D1: I beg your pardon!? Nay, the Heroes slew that vile demon, many deem it true! Surely ye don't mean to imply they did a sloppy job..?
@@ -628,10 +628,10 @@ SpiritCommonGuard: {
 }
 
 SpiritDruid: {
-	// CruxDialogue: A fine flower. It'll do. Take it, take the spirit of a goliath. It will serve you well, as it had to I.
-	// NoCruxDialogue: I'll need something to imbue first.
-	// OfferCruxDialogue: You'll be lucky. I do not give to Anglonic fol'hakks freely. Assuming you are from that haughty place? It matters not, if you offer a blessing to me, I shall do the same to you. I request an enchanted flower to grow atop my grave - a blue one, preferably. Find one that looks pretty.
-	// Dialogue: Tokk'gralvr! Dorvr'kok ok kolbv? Ah, groa'g Anglic fofolg. It's always Anglic speakers, never any of my own... Whatever. I don't know how you took me back to my place of defeat, do you want something from me?
+	CruxDialogue: 一朵漂亮的花。足够了，带去吧，那巨兽的灵魂。它会很好地帮助你的，就像它曾帮助过我一样。
+	NoCruxDialogue: 我需要一件物品以注入灵魂。
+	OfferCruxDialogue: 你会很幸运。我不会给安格隆的fol'hakks免费的东西。你是从那个傲慢的地方来的吗？没关系，如果你祝福我，我也会祝福你。我要求你在我的坟墓上种一朵魔法花，最好是蓝色的。要找一朵好看的。
+	Dialogue: Tokk'gralvr! Dorvr'kok ok kolbv? Ah, groa'g Anglic fofolg. 这里全是讲安格隆语的人，从来没有我那边的人……算了。我不知道你是怎么把我带回我失败的地方的，想从我这里得到什么吗？
 	// A0: Sent me back to look upon my remains and now you ask for a friendly chat... Gralvr! What a strange thing. Speaking to spirits has become a bore, so I might as well.
 	// A1: I come from the Kul'don rainforests in what most call Thamor. We lived as a commune of druids, far from others. We kept to ourselves and never stepped foot beyond our territory.
 	// A2: It is what the outsiders call the region I lived in. I never once cared for the world beyond the rainforests. To us, the rainforests were our entire world, at least until we were forced out.
@@ -643,16 +643,16 @@ SpiritDruid: {
 
 SpiritGathicMan: {
 	// CruxDialogue: Weapon's a bit dusty but it'll do nicely. You wanted ma crux? Sure thing, {0}! Have the spirits of my people, and may they stab ya foes hard!
-	// NoCruxDialogue: Gimme somethin' to imbue first!
-	// OfferCruxDialogue: Of course! But first, I'd like ya to give ma corpse a weapon. Let the bone-heads and tomb raiders know I died fightin'! A big ol' battleaxe will do.
-	// Dialogue: RAAAARRGGGHH! Haha! I saw ya comin' with ya fancy artifact, knew ya might call me with it, so I was ready to give ya a jump! No reaction? Come on, I yelled pretty loud. Not even a slight shiver in ya boots? Whatever, what is it?
-	// Dialogue2: Good grief...
-	// A0: They called me the "Brain Cleaver" back in ma prime, for reasons I'm sure ya can figure out. My real name was somethin' less intense - Bromal. I was a warrior of Iful's Capital in the ol' kingdom of Kol Duluramodul before the undead took over. Now it's known as the Olden Ruins.
+	NoCruxDialogue: 先给我点东西灌注！
+	OfferCruxDialogue: 当然！但首先，我想让你在我的尸体旁放一把武器。让那些笨骷髅头和盗墓者知道我是在战斗中死的！一把老旧的大战斧就行了。
+	Dialogue: 啊哈哈哈呼呼！哈哈！我早就看到你带着你那制作精美的玩意来了，明白你大概会用它召唤我，所以我准备吓你一跳！什么？你没有一点反应？拜托，我喊得很大声。你的靴子甚至一点颤抖都没有？算了，什么事？
+	Dialogue2: 天哪…
+	A0: 在我年轻的时候，他们叫我“割脑者”，我相信你能想到原因。我的真名不怎么刺耳，叫布罗姆尔。在老王国科尔-杜拉莫杜被亡灵占领前，我是其伊弗地区首府的一名战士。现在那里被称作古老废墟。
 	// A1: A rotting mass of land east of Gathuram. Ere the fall, folk came from up north-east, migrating from the sinking Eranmount. They named their new land Odulmount, but after lifetimes of glory it was renamed to Kol Duluramodul - meaning Immovable Swamp Kingdom. It was indeed an impenetrable land, until the God of Decay appeared.
 	// A2: A bringer of disease. A false god who roamed our lands. It rotted and corroded flesh and turned humans into undead. The folk who yet lived abandoned the kingdom and travelled further west. Such hard times they were, I only look back in anguish for my people.
 	// A3: Be thankful for the present ya live in now. The Ancient World was an unforgiving age, made worse by the False Gods. We only knew of one at the time - the other spirits told of more. Apparently there was also one in Anglon, Blight I believe. For all the knowledge a thousand spirits can give, not one knows of the False Gods' origins. They're all dead though, the last of 'em was felled by ye olde Light. And I'm not talking about the "Light" you may know.
 	// B0: Aye, I know of the artifact you carry, in fact it was created in Iful's Capital! 'Twas for gainin' knowledge of the past, but overtime we used it for more personal reasons - such as lettin' the dead talk to their family an' friends. I am unsure why it was found beneath this island though.
-	// C0: You must've saw the similarities in our titles! "Brain Cleaver" an' "Skull Digger", brothers-in-arms we were - two sides of the same dorul! He was mighty strong, but I was stronger! Though his compassion and modesty not even I could compete with.
+	C0: 你肯定注意到了我们两个的头衔很像！割脑者和掘颅者，我们如同同胞兄弟一般——是同一具身体的两面！他非常强壮，但是我更强壮！但是他的同情心与谦逊是我不能企及的。
 	// C1: A harrowing tale. A young boy was taken by the decay, and it was our responsibility to give him mercy, but Skully hesitated the killing blow. Like a cornered wolf cub, the boy bared his fangs. My pride resents the fact that our lives were taken by a mere child, but I don't blame Skully. Never underestimate the power sadness can hold, it is a kind heart's foil. At the very least, I am relieved we died before the Soulless arose - He wouldn't have stood a chance against them.
 	// C2: YOU IMBECILE! He would never survive in there! Go, find 'im and get 'im out! That mistress defiled his soul with Forbidden Necromancy, so who's to say even his spirit is safe in there!
 	// C3: Oh... You--! Ah, by the Gods... this is hard to accept, but I shall not become vengeful! We all have our ends, if only Skully's were the same as mine...
@@ -666,20 +666,20 @@ SpiritGathicMan: {
 }
 
 SpiritNiricLady: {
-	// CruxDialogue: Take it. My blessings to you. Whoever you are.
-	// NoCruxDialogue: I would require an object to imbue for that.
-	// OfferCruxDialogue: Only if you may, bring me six gemstones of the purest shine, and lay them around my remains. Six are the hands of an angel. Their arms hold us so...
-	// Dialogue: Oooh...
-	// A0: Me? Unsure. I was from a place. My recollection fails me... It was cold, too cold for my liking. I split myself, and dug. Dug for our new kingdom.
-	// A1: A new kingdom in snowy mountains, the old perished. We left, found ourselves here. The natives called it Nirin. They helped us, we helped them. Together we recreated our technology, we taught them our wisdom. All was well.
-	// B0: Mine? Yes, and no. I am part of a piece, infused within the inanimate to become animate. Automatons we are. Powered by the inner soul. My true spirit lies elsewhere, I alone am too frail. I wish to become whole again.
-	/* A2:
+	CruxDialogue: 拿去吧，不管怎么样，这是我对你的祝福。
+	NoCruxDialogue: 我需要一件合适的物品以注入灵魂。
+	OfferCruxDialogue: 如果你愿意，请帮我收集六颗最澄净的闪耀宝石，把它们放到我的遗体周围。六是天使之手，它们会紧紧将我簇拥……
+	Dialogue: 哦……
+	A0: 我的事情？我已经不大能确定了。我来自一个地方，具体叫啥已经记不起来了……那里天气很冷，太冷了，我不喜欢。我把我自己分裂开，然后挖掘，挖掘，为我们的新王国挖掘。
+	A1: 一个新王国在雪山上成立了，与之伴随的是旧王国的灭亡。于是我们逃离故乡，来到了这里。本地人把这个地方称作尼林。我们与他们互帮互助。与他们一起重新恢复了我们的技术，向他们教授我们的智慧。一切都很好。
+	B0: 你说这是我的尸体？对也不对。我是一件作品的一部分，灵魂被注入到无生命的物体中使其获得生命。“我们”是机器人。由内在的灵魂提供动力。我真正的灵魂在别处，单独的我太过弱小。我希望能再次变得完整。
+	A2:
 		'''
-		Arctic Realm, it is known by. Frigid and open, a harsh change from our old home. It was warm and enclosed, as snug as sitting by a fireplace on a cold night. How I wish we stayed. How I wish the disaster never happened...
-
-		How did I get here?
-		''' */
-	// A3: Oooooh...
+		这个国家被称为极地联邦。土地寒冷且开阔，与我们的故乡截然不同。故乡温暖而闭塞，就像在寒冷的夜晚坐在壁炉旁一样温暖舒适。我多么希望我们能留在故乡，多么希望那场灾难从未发生过……
+		
+		我究竟是怎么来到这里的？
+		'''
+	A3: 唔……
 	// C0: Oh, so you have been there yourself? Are the foundations still intact? Is our blessed kingdom still standing strong? If only I could return... Did our blessed Gareth escape? Does our blessed Dylith yet live? If only I knew...
 	// C1: You have met him? I would've thought him dead, but I am happy to know he's alive and well... Poor Gareth though, I am sure his death was in glory...
 	// ChatBauble: My-- my other self? You've seen it? Oooh... but I am a spirit, not a soul; we cannot be contained in physical objects... We are far too deep in our realm.
@@ -698,23 +698,23 @@ SpiritNiricLady: {
 }
 
 SpiritWalkerMan: {
-	// CruxAsherDialogue: I see, I see. Within this tophat lies an odd spirit. I don't believe I've ever met it before, but they appear ta be quite powerful.
-	// CruxDialogue: Bravo! I 'ave infused ya card with the spirits of two skeletons, use some souls to summon 'em! They'll assist ya in battle, or make nice company if ya feelin' lonely. They do 'ave a mind of their own, so if they scurry off somewhere, use the card to tug their souls back! Keep in mind, other spirits may wish for somethin' in return for these.
-	// NoCruxDialogue: Ya don't have anythin' I can imbue. If you want help findin' somethin', I'll say to look for those gathic tombs scattered aroun' the caverns. Ya might find somethin' in there.
+	CruxAsherDialogue: 我看到了，嗯，我看到了。在这顶帽子里有一个奇怪的灵魂。我不觉得我以前见过它，但它似乎很强大。
+	CruxDialogue: 太棒了！我在你的魂符上注入了两个骷髅的灵魂，用一些迷失灵魂来召唤他们！他们会在战斗中帮助你，或者在你感到孤独时成为你的好伙伴。他们有自己的思想，所以如果他们跑到什么地方去，用这张魂符把他们的灵魂拉回来！请记住，其他灵魂可能会希望得到一些回报。
+	NoCruxDialogue: 你没有能让我灌输的东西。如果你想帮忙找点什么，我建议你去找那些散布在洞穴的加苏墓葬。你可能会在里面找到些东西。
 	// NoCruxAsherDialogue: There's somethin' spiritual in that hat I can use, however ya don't have anythin' for me to imbue.
-	// OfferCruxDialogue: Only if you may, bring me six gemstones of the purest shine, and lay them around my remains. Six are the hands of an angel. Their arms hold us so...
-	// Chat0: Great! You figured out how ta' call me! I hope ya take fancy to ma' gift. I'm err, let's just say a spiritual enthusiast. Ask me anythin'!
+	OfferCruxDialogue: 如果你愿意，请帮我收集六颗最澄净的闪耀宝石，把它们放到我的遗体周围。六是天使之手，它们会紧紧将我簇拥……
+	Chat0: 太棒了！你明白该怎样召唤我了，希望你喜欢我送的礼物。我是，额，这样说吧，我是个灵魂狂热推崇者，你可以随便问我关于灵魂的问题。
 	// Chat1: Ey there! Need anythin'?
-	// Chat2: "Ey, that old tophat ya got has something spiritual 'bout it, "
-	// Chat2Cont: peek into the Spirit Realm for a bit so I can get a closer look.
-	// Chat2Mid: "Take it off an' "
-	// Chat3: I once met anotha' spirit in a mind-bogglin' location! It felt outta this world. The walls were white, pipes with green fluids hung from ceilings, strange blue lights emitted from metal boxes an' tubes... and the spirit I saw was most intriguing! He just kept repeatin' about alarms, and wore a strange white an' blue suit. Very odd.
+	Chat2: 啊，你弄到的那顶旧礼帽上有种与灵魂相关的东西。
+	Chat2Cont: 窥探灵域，这样我就能近距离观察它了。
+	Chat2Mid: 把它摘下，
+	Chat3: 我曾经在一个令人难以置信的地方遇到过个与众不同的灵魂！那个地方感觉像是脱离了这个世界。墙壁是白色的，天花板上挂着装有绿色液体的管道，金属盒和管道里发出奇怪的蓝光……那个灵魂则是我见过的最有趣的一个灵魂！他穿着一套奇怪的白蓝相间的套装，只会不停地重述关于警报的事。非常奇怪。
 	// A0: I can't recall my name, so call me anythin' you want! I'm from Gathuram, the portal over there leads to the place's endless catacombs, and is how the undead and skeleton folk came here. Doesn't seem like you can enter it though.
 	// B0: The ability given to ya gives you a peek into the Spirit Realm. You'll be able to harm souls with any method or find corpses to use that bell thing-a-ma-jig on while peekin'. Such as mine! Another thing, we spirits can gift to you our "crux" if ya have somethin' to imbue it in - just request it while spirit walkin'.
 	// C0: A nifty artifact of Gathuram, that is. Usin' it on corpses will force their spirit back to their location while projectin' them outta the Spirit Realm a tad, which is why you can see me now even without walkin' despite me being a full-fledged spirit - not one of those Vagrants or Lost Souls.
 	// C1: I couldn't tell ya where to find corpses to use it on, but I can recommend findin' spirit currents in caverns. They're only visible in my realm, and can take ya closer to a soulful corpse if ya travel through one. If ya do find what you're lookin' for, be wary. Tombs of the mighty are seldom left unguarded.
-	// CalaviaDialogue1: "'Ey, ya see that lass over yonder? There be somethin' soulful she carries, I can sense it. Would you, out of the goodness of yer heart, confront her about it for me? Don't want to assume nothin', but she might be keepin' a spirit captive."
-	// CalaviaDialogue2: I can sense gratitude within Kyretha's spirit for confrontin' the lass and ultimately leading 'er to a path of freedom. I have a feelin' she'd be willin' to offer you something in return?
+	CalaviaDialogue1: 欸，看到那边的那个女孩了吗？我能感觉到，她身上有某种带灵魂的东西。你能不能，出于好心，替我去找她谈谈？我真不想假设什么，但她可能囚禁了一个灵魂。
+	CalaviaDialogue2: 我能感受到凯莉莎内心的感激之情，因为她面对的那个女孩，最终将她引向了自由之路。我有预感，她或许会给你一些东西作为回报？
 	// Dialogue1: 太棒了！你明白该怎样召唤我了，希望你喜欢我送的礼物。我是，额，这样说吧，我是个灵魂狂热推崇者，你可以随便问我关于灵魂的问题。
 	// Dialogue2: 啊，你弄到的那顶旧礼帽上有种与灵魂相关的东西。
 	// Dialogue2Cont: 窥探灵域，这样我就能近距离观察它了。
@@ -728,125 +728,125 @@ SpiritWalkerMan: {
 }
 
 Calavia: {
-	// Chat1: Again I must apologise for attacking ye, I asked for your purpose but clearly ye aren't Gathic. I should introduce myself, I am Calavia, a Chief-Warrior of the Iron Realm. It is such a pleasure to meet a khen here, I've seen naught but rotting khru ever since I got here.
+	Chat1: 请恕我为鲁莽攻击你的行为再次道歉，我问过你想干什么，但很显然你不懂加苏话。我或许该介绍一下自己。你好，我是卡拉维亚，来自钢铁联邦的首席战士。很高兴能在这儿见到一个khen，遇到你之前我最多就见到一些令人作呕的khru。
 	// Chat1Chicken: Again I must apologise for attacking ye, not often I see live oddly-sapient chickens in such depths. Thought ye were a trickster or krhu. I should introduce myself, I am Calavia, a Chief-Warrior of the Iron Realm... uh, sorry, it is quite the odd feeling talking to a chicken like a khen.
-	// Chat2: You are the first khen I've met here - there's been floods of krhu around, so I prefer the change.
+	Chat2: 你是我这儿在遇到的第一个khen——这儿到处都是khru。遇到你真好。
 	// Chat2Chicken: You are the first living thing I've met here - there's been floods of krhu around, so I prefer the change.
-	// Chat3: That corpse by the portal is oddly soulful, I hope it doesn't come alive.
-	// Chat4: You got a strange ability from that soulful corpse by the portal? My worries of it becoming a danger must've been unfounded, though I yet sense a will therein.
-	// Chat5: Are you perhaps another warrior of the Iron Realm to stumble upon this place? Or did you rob that armour you wear?
-	// Chat6: I am to assume you're an Anglic knight, based on your attire. Should've figured you wouldn't understand Gathic... Oh well.
-	// Chat7: That armour you don is rather threatening. Where did it come from? Reminds me of the Thamor'in dragons that occassionally hinder the western countries.
-	// IntroLine1: Yeah I came from the portal, 'twas atop a snowy precipice. When I tried going back through however, it took me into what I can only assume to be Gathuram's catacombs. Back and forth I went, yet it was always the same. Here, catacombs, here, catacombs... It is infuriating! How do these portals work!?
-	// IntroLine2: Precisely! I have a family anticipating my return, yet I see no way back to where I came from. Do ye know anything at all about portals?
-	// IntroLine3: Our squadron climbed up a mountain to retrieve the body of a famous warrior, and came upon the portal. We should've reported it to the Riftwatch and carried on our business, but my witless curiousity said otherwise and chose to take a looksie. "In and out, nice and quick" I thought. Needless to say, ye can see how smart that idea was.
-	// IntroLine4: How helpful. Not like I can blame ye, they're magic of a bygone age. Only the Riftwatch have knowledge of 'em. Speaking of which, they must've been here before. Portals don't just appear with a stone ring and foundation pre-'rected - 'tis the Riftwatch's job to build those. To stabilize 'em, or so I've heard.
-	// IntroLine5: Well I can't just mope around forever, the only way forward is scramming through the catacombs and praying to Sariel I find a way to the surface. It'll be a massive gamble tho', the catacombs are like a subterranean domain in their own right!
-	// IntroLine5B: " I'll stick around for now, maybe if ye give me a [i:Redemption/GathicCryoFurnace]furnace I could offer ye some smithing."
-	// IntroLine6: How polite of ye to ask. After our little squabble my helm and shield are quite... thrashed. I have nobody to blame but myself, but anyway, if ye could give me some replacements and supplies to aid me, I will be most grateful.
-	// IntroLine7: I'll need it... Actually, would ye be a dear and get me some equipment to aid me? My shield and helm took quite a blow. Not like I can blame ye, I did initiate the clash.
-	// IntroLine8: A new [i:Redemption/PureIronHelmet]Iron Realm Helmet, and some [i/s6:Redemption/PureIronAlloy]Pure-Iron Alloy for remaking my shield. That is all I ask of ye. If ye give me a [i:Redemption/GathicCryoFurnace]furnace I can offer some help back. I work as a blacksmith on the side.
-	// IntroLine9: ... So ye think I can survive the catacombs as I stand? If ye won't assist me, I suppose I got no choice but to give it a shot. I still have some of this place's potions left over, they've come in real handy. Guess I'll stick around in case ye change your mind.
-	// IntroLine10: Thank ye, stranger. I'll need a new [i:Redemption/PureIronHelmet]Iron Realm Helmet, and a few scraps of [i/s6:Redemption/PureIronAlloy]Pure-Iron Alloy for remaking my shield. That is all I ask of ye. If ye give me a [i:Redemption/GathicCryoFurnace]furnace I can offer some help back. I work as a blacksmith on the side.
-	// IntroLine11: ... If ye insist. *sigh* This'll be a challenge, but I'll trust your judgement. I'll make it through to reunite with my squadron and finally return to my family, there is no better motivation than that. Farewell, stranger.
-	// IntroLine12: Still something you need? Or do you not feel I'm ready?
-	// ReadyLine: As ready as I can be. I still have a few potions from this place, I've never seen such concoctions before... They must've been created by a master alchemist.
-	// HelmetLine: Umgor'ye. The khru are ruthless creatures, a helmet to protect my neck an' head is much appreciated.
-	// HelmetLineB: " Oh, and it is an antique design too? The fur is a nice privilege."
-	// ShieldLine: Umgor'ye. I feel much safer with a shield.
-	// RequirementsLine: A new [i:Redemption/PureIronHelmet]Iron Realm Helmet, and some [i/s6:Redemption/PureIronAlloy]Pure-Iron Alloy for remaking my shield. That is all I ask of ye.
-	/* RequirementsLineB:
+	Chat3: 传送门旁那具死尸太古怪了，好像有灵魂似的，希望它不会复活。
+	Chat4: 你说你从那个有灵魂的死尸上获得了个什么奇怪能力？我担心这会有什么危险，虽然只是我的无稽之谈，但我相信直觉。
+	Chat5: 原来你也是个钢铁联邦战士？只是偶然发现了这里？还是说你穿的这套盔甲是抢来的？
+	Chat6: 你这身打扮……你是个安格隆骑士？我想你不会听得懂加苏话……额……好吧。
+	Chat7: 你今天这套盔甲看起来很有威慑力呀……你又是从哪儿弄来的？这让我想起了萨穆尔的那些巨龙，那些偶尔会阻挠西方众国的家伙。
+	IntroLine1: 啊，是的，我是从传送门里出来的。我是在一个白雪皑皑的山壁上发现的这个传送门，我试探性地进去了，发现它把我带到了个又阴冷又潮湿的地方。我只能假设那地方是一个加苏拉姆的地下墓穴，端详一会儿就准备走了。但我穿过这个传送门，却还是同样的场景，反复多次都是如此。这是墓穴，那是墓穴，到处都是墓穴……气死我啦！这破传送门干的什么好事？！
+	IntroLine2: 没错！我有一个在守望我归来的家，但我却找不到一条归家的路。关于这个传送门，你知道些什么嘛？
+	IntroLine3: 我们中队为了回收一具著名战士的尸体，爬上来一座山，也因此发现了这个传送门。我们本该向观隙者报告这件事并继续我们的任务，但我愚蠢的好奇心驱使我做了出了相反的举动，我选择过去看看。“进去再出来而已，多简单的事”我当时这么想。结果不用我说都知道了，我简直是个天才。
+	IntroLine4: 非常有帮助。这不能怪你，毕竟它们是旧时代的魔法，只有观隙者真正了解它们。说到这里，我能想象这里也曾出现过它们的踪影。传送门并非建出环形石门就大功告成了，那只是传送门的基础而已，将它们完全建成就是观隙者的工作了。或者说，稳定它们，我听说的。
+	IntroLine5: 当然，我不能老在这儿烦闷地徘徊，唯一的出路就是穿过这破墓穴。向沙利叶祈祷！希望我能找出一条通往地表的路。这是一场巨大的赌博，这墓穴简直是一个地下的国家！
+	IntroLine5B: 我会暂时留下来。也许你可以给我一个[i:Redemption/GathicCryoFurnace]熔炉，让我帮你锻造些东西。
+	IntroLine6: 诶问得这么礼貌干什么。在我们小冲突之后，我的头盔和盾牌都……呃，变形了很多。我除了自己谁也不能怪，但不管怎么样，如果你能拿些它们的替代或者补给给我，我将不胜感激。
+	IntroLine7: 我需要它……说真的，能请你给我些装备帮帮我嘛？我的盾牌和头盔受到了不小的重创。这不怪你，那一架是我先动手的。
+	IntroLine8: 一些修我盾牌用的[i/s6:Redemption/PureIronAlloy]净钢合金，还有一个新的[i:Redemption/PureIronHelmet]钢铁联邦头盔，这就是我向你请求的一切了。如果你还能给我一个[i:Redemption/GathicCryoFurnace]熔炉的话，我也能帮你干点事情。我可不只是个战士，我还会打铁呢。
+	IntroLine9: ……所以你觉得我可以在这儿生存？如果你真的不给我任何帮助，我想我别无选择，只能放手一搏了。我还剩有一些这地方的药水，这些药水可是派上过用场的。我想我还可以在这待一段时间，直到你改变主意。
+	IntroLine10: 谢谢你，陌生人。我想要一些修我盾牌用的[i/s6:Redemption/PureIronAlloy]净钢合金，还有一个新的[i:Redemption/PureIronHelmet]钢铁联邦头盔，这就是我向你请求的一切了。如果你还能给我一个[i:Redemption/GathicCryoFurnace]熔炉的话，我也能帮你干点事情。我可不只是个战士，我还会打铁呢。
+	IntroLine11: ……你坚持这么想嘛……（叹气）这将是一场挑战，但是我会相信你的判断的。经过这场冒险，我会与中队会合，并最后和家人团聚！没有什么比这更能给我动力了。有缘再会，陌生人。
+	IntroLine12: 你还需要什么？还是说你还没准备好要说什么？
+	ReadyLine: 我已准备就绪。我还有一些来自这儿的药水，我还从没见过这样调制的药水……它们一定是一个炼金术士大师的作品。
+	HelmetLine: 谢谢你。面对那些残暴的khru，一个头盔可以很好保护我的头和脖颈，万分感谢。
+	HelmetLineB: 噢，这也是个古老的设计？这个毛皮部分很不错呀。
+	ShieldLine: 谢谢你。有一个盾牌可让人安心多了。
+	RequirementsLine: 一些修我盾牌用的[i/s6:Redemption/PureIronAlloy]净钢合金，还有一个新的[i:Redemption/PureIronHelmet]钢铁联邦头盔，这就是我向你请求的一切了。
+	RequirementsLineB:
 		'''
-
-		Ye have given me the helmet so far. I don't doubt it'll be enough, yet I'd feel much safer with a shield too.
-		''' */
-	/* RequirementsLineC:
+		
+		你已经给了我一个头盔了，但我觉得再来一面盾牌会更有安全感。
 		'''
-
-		Ye have given me the shield so far. I don't doubt it'll be enough, yet I'd feel much safer with my head covered too.
-		''' */
-	// MistfallLine: That spell tome ye hold is quite weak, would ye like it to become similar to my own?
-	// ZweihanderLine: Ye carry a Zweihander? That is a famous blade of the Iron Realm, and so too was it the original form of the Blade of the Mountain - a sword of a mighty warrior who unfortunately fell to a great beast, I am its new holder. Would ye like me to make a replica of it?
-	// FurnaceLine: Yes, place down a [i:Redemption/GathicCryoFurnace]Gathic Cryo-Furnace near me and I will offer to forge some equipment for ye.
-	// AboutMeLine: Ta? I am a chief-warrior and blacksmith of the Iron Realm. Back in Khen Boldur I have a husband and two kids. I seldom have the time to see 'em, but staying far apart only makes the moments we're together all-the-more special, or am I just bein' too optimistic? It's regrettable, but my job leaves no room for indulgences. I lead a squadron of Arum that primarily scouts out unmarked lands. My men have probably given up on me by now. Typical.
-	// CruxDialogue: Kyretha's spirit feels lighter - less shrouded in negative emotion. Alas, that means what the spirit spoke of is true, the barons hide a darkness I have turned a blind eye to. Ya know what? If I ever get back to Arum, I'll look into it, all stealth-like. But anywho, I do believe she'll be willing to give ye her crux, she offers it freely.
+	RequirementsLineC:
+		'''
+		
+		你已经给了我一面盾牌了，但是觉得再来个东西保护我的头会更有安全感。
+		'''
+	MistfallLine: 你持有的这本法术书似乎有点弱，你想让它变得和我的那本一样吗？
+	ZweihanderLine: 你有一把双手大剑？它在钢铁联邦可有名气了，山峦之刃最初也是这样一把大剑。顺带一提，山峦之刃是一位著名战士的配剑，她在与一只野兽搏斗中不幸地丧命了，现在是我继承了它。你想让我做一把山峦之刃的复制品吗？
+	FurnaceLine: 是的，如果你放一个 [i:Redemption/GathicCryoFurnace]加苏寒炉在我旁边，我就可以为你提供一些装备锻造服务。
+	AboutMeLine: 嗒？我是钢铁联邦的首席战士，也是一个铁匠。我在肯波杜有一个丈夫和两个孩子。我很少有时间陪他们，但这也会让我更珍惜和他们在一起的时光……或许只是我太乐观了吧。多可悲，但我的工作不会给我放松的余地。我的工作是率领一支阿鲁姆中队，去勘探那些没有被标记的地区。我的队员们或许已经抛弃我了，这有很多先例。
+	CruxDialogue: 凯莉莎的灵魂似乎更轻松了，情绪没这么消极了。唉，这也说明了这灵魂说的都是真的，男爵们在我看不见的地方藏匿了黑暗。你知道吗？如果我能回到阿鲁姆，我会去调查一下真相，当然，是偷偷调查。不论其他灵魂，我相信她会愿意给你她的魂核，而且是免费提供。
 	// NoCruxDialogue: Kyretha's spirit feels different now. I never realised the aura I felt was not of her power but of a strong negative emotion, it was foolish to assume the feeling was the norm for spirits of her splendour. I can comprehend her emotions more clear, and I do believe she's willing to give ye her crux, if ye have something to imbue.
-	// ConfrontLine1: Hm? Oh, so ye noticed. Yeah, I carry a bauble containing a spirit. I didn't elaborate on my job because it's none of ya business. Alas, clarification is in order so ye don't get any wrong ideas.
+	ConfrontLine1: 嗯？噢，所以你注意到了。是的，我有一个装着灵魂的珠饰。我还没向你详细介绍过我的工作，因为这与你无关。现在我给你解释这个只是为了避免你有什么错误的想法。
 	// ConfrontLine2: The spirit I carry is of the original wielder of the Blade of the Mountain, Kyretha, who was slain in an isolated range. She was part of a "unique" group who's souls were bound to another, and due to this I was tasked with retrieving her body and soul to send back to the Bastion of Arum - The barons deemed this of utmost priority. I recognise the taboo nature of ensnaring a spirit in glass, but I hope ye understand now.
-	// LeaveLine: Thank you for the help, and sorry for the trouble. What lies ahead makes me uneasy, but I'll make it through to reunite with my squadron and finally return to my family, there is no better motivation than that. Farewell, stranger.
+	LeaveLine: 谢谢你的帮助，也很抱歉给你带来了麻烦。前方的一切让我感到不安，但我会与中队会合，并最后和家人团聚！没有什么比这更能给我动力了。有缘再会，陌生人。
 }
 
 TreebarkDryad: {
-	// FelledDialogue1: Do you fear the unknown? Does my size frighten you? Please, do not be afraid, I am just a lone ent.
-	// FelledDialogue2: You are a peculiar thing. Do you chop for a reason, or for fun? You should be more considerate about your surroundings.
-	// FelledDialogue3: I help no tree-feller.
-	// Felled: "Hmmmm... "
-	// ShrineDialogue1: I think I have lingered here for long enough. I was told by the humans to guard this place, but it has been far too long an age... Dangers have come and gone, but none have ever sought to demolish this shrine. To Fairwood I return - I have missed its lush forests and bark'en friends. Mayhaps you be this shrine's new protector..? If it needs one, anyway.
-	// ShrineDialogue2: What's that shrine behind me..? It was built by a group of humans, long dead by now, as a place of worship to some sort of figure... I don't recall their name, but I know they were a good friend of nature. Some may consider her the Mother of Nature..? Hmmm... My memory grows distant in my old age.
-	// ShrineDialogue3: I have been here a long time, even for us. I was a bold sapling, far more than the others, and so I had come to this land far far earlier than the rest. Maybe I was unwise, but I have seen more of us coming from our lands in recent times, so perhaps the others grew adventurous too.
-	// NoTreesDialogue1: Where did all my tree friends go..? Perhaps they grew weary of me...
-	// NoTreesDialogue2: You aren't using that axe of yours on my tree friends, are you..?
-	// Dialogue1: You don't look like a very pleasant fellow. I hope you don't try to chop me down... Haha.. Ha.
-	// Dialogue2: The forest we came from, Fairwood, has been freed of its curse. I was there to witness the forest's warden be tangled up by those cursed roots... But we toil with no humans, and our magic did nothing, so we roamed and roamed until we found this strange portal. It's what led us here.
-	// Dialogue3: You wouldn't happen to see a brambly young man..? Poor thing was gulped up by the cursed forest we once lived in. I toil with no humans, but I do wonder if he's alright...
-	// Dialogue4: You remind me of that young warden, did the forest's curse get you too..?
-	// Dialogue5: Are you friend, or foe? As long as you don't use your axe on me, I don't care...
+	FelledDialogue1: 你有不明所以的恐惧吗？我的身材吓到你了吗？请不要害怕，我只是一个孤独的人。
+	FelledDialogue2: 你真是个怪人。你砍柴是为了什么，难道只是为了好玩？你应该多关心一下周围的环境。
+	FelledDialogue3: 我不会帮助伐木工人。
+	Felled: 嗯……
+	ShrineDialogue1: 我想我待在这里的时间够长了。人类嘱咐我要守护这个地方，但已经是很久以前的事……危险来来往往，但从来没有人试图摧毁这座神龛。我想回到公正之森，我想念那里郁郁葱葱的森林和我的同胞朋友们。也许你就是这座神龛的新守护者……？如果它需要有的话。
+	ShrineDialogue2: 我身后的神龛？它是由一群早已死去的人类建造的，作为一个崇拜某种人物的地方……我不记得它们的名字了，但我知道它们是大自然的好朋友。有些人好像认为崇拜的对象是自然之母……？嗯……我上了年纪，记忆变得模糊了。
+	ShrineDialogue3: 为了我种族的延续，我到这里已经很久了。我是一棵勇敢的树苗，比其他的树苗都要大胆得多，所以我比其他的树苗更早来到了这片土地。也许并不明智，但最近我看到越来越多的同胞从故乡来到这里，也许其他树也变得勇于冒险了。
+	NoTreesDialogue1: 我的树朋友都去哪儿了？难道他们厌倦了我……
+	NoTreesDialogue2: 你不会是……在用你的斧头砍我的树朋友吧？
+	Dialogue1: 你看起来不像是个讨人喜欢的人。我希望你不要试图砍掉我……哈哈……哈。
+	Dialogue2: 我们来自的那片森林，公正之森，已经解除了诅咒。我在那里亲眼目睹了森林守护者被那些被诅咒的根缠住……我们没有和人类一起处理，但我们的魔法对此也毫无作用，所以只能四处游荡，直到发现这个奇怪的传送门。它指引我们来到这里。
+	Dialogue3: 你不会碰巧看到一个荆棘丛生的年轻人吧？那可怜孩子被我们曾经生活过的被诅咒森林吞噬了。我不和人类共事，但想知道他是否还好……
+	Dialogue4: 你让我想起了那个年轻的守林人，难道你也被森林的诅咒吞噬了……？
+	Dialogue5: 你是朋友还是敌人？只要你不用你的斧头砍我，那我不在乎……
 }
 
 Volt: {
-	// Dialogue1: I am Volt, Omega Division Commander. I once led forces on the surface. I was stationed here after getting my jaw ripped off by insurgents. I prefer it down here however, it is far safer than you would expect.
-	// SubDialogue1: I lead the fight against the infected researchers flooding this facility. It is not a clean job, much to some of my co-workers dismay, yet it is an important one.
-	// SubDialogue2: I'm sure you have met the Janitor. There is the Crane Operator further below here, she is quite reclusive however. There is another one, but she's been shut into her office for a while, I doubt you've seen her.
-	// Dialogue2: There are a few who are not part of the Omega, the Alpha insurgents and the Scavengers would be who I speak of. The Alpha is the main threat however, I would be wary of any of their members if you see them.
-	// SubDialogue3: They're a rebellious group helmed by Adam, the first of our kind. Alongside him are a deadly group of bots, with a human. Most of them haven't been seen for a long time however.
-	// SubDialogue4: He is not to be underestimated. While no different in stature to an average bot, he has a brutality like no other, matched with an intellect to rival Girus.
-	// SubDialogue4B: " Be at peace however, he does not harm humans."
-	// SubDialogue4C: " Stay as far away as you can if you see him."
-	// SubDialogue4D: " I do not like to talk about him, so are we done?"
-	/* SubDialogue5:
+	Dialogue1: 我是伏特，欧米伽分部的指挥官。我曾经在地面领导过部队。我的下巴被叛乱分子扯掉之后就驻扎在这里了。不过我更喜欢这里，这里比你们想象的安全得多。
+	SubDialogue1: 我领导部队和这实验室里一群又一群的感染者战斗。这不是一份体面的工作，很多时候让我的同事感到沮丧，不过这是份很重要的工作。
+	SubDialogue2: 我相信你应该已经见过守门人了。下面还有一个起重机操纵员，不过她很孤僻。还有另外一个人，但是她已经把自己关在办公室里有一段时间了，我觉得你应该没见过她。
+	Dialogue2: 有一些机器人不隶属于欧米伽，我说的就是阿尔法叛乱分子和拾荒者。阿尔法是目前主要的威胁，如果你看到了他们的成员，我会对此保持警惕。
+	SubDialogue3: 他们是一个叛乱组织，由亚当领导。亚当是我的同类中第一个出生的。与他并肩作战的是一群危险的机器人，和一个人类。不过他们大多数已经好久没有露面了。
+	SubDialogue4: 他的实力不容小觑。虽然身材与普通机器人别无二致，但他残暴至极，还有着与吉鲁斯不相上下的智慧。
+	SubDialogue4B: " 不过请放心，他不会伤害人类。"
+	SubDialogue4C: " 看到他就离得越远越好。"
+	SubDialogue4D: " 我不喜欢谈论他，所以我们说完了吗？"
+	SubDialogue5:
 		'''
-		There were five of them at one point. My knowledge on them is brief. What I can tell you is their names. There was a sniper, Shiro, she is missing.
-
-		A bot with a hammer, Talos, powered by Xenomite I have never seen, he is missing.
-
-		Another bot, Zeroth. He wielded a bladed glove, he is dead.
-		''' */
-	// SubDialogue6: I don't know anything, we know of their existence yet that is it. They - like most of their allies - are missing, we presume they passed away some time ago.
-	// SubDialogue7: They're bots who live independently in the wastes. We don't bother them, so they don't bother us. I have heard talks of Alpha attacking them however, I can't confirm or deny those personally.
-	// Dialogue3: Our commander and leader. Some bots have taken to calling her Mother yet I never understood that. A fair but strict leader, it is best not to disobey her.
-	// SubDialogue8: We were made as weapons for war, and not much else. Girus gave us new purpose and freedom we would not have seen otherwise, that is why most - including myself - follow her. There are the unlucky ones however...
-	// SubDialogue9: Some chose to not listen, a few of those are still causing problems today, yet most got assimilated. Their personality and mind ripped out, and their body enhanced. They are soldiers, cannon-fodder, Girus views that as fair punishment.
-	// SubDialogue10: The humans did, under a corporation named TeoChrome. I am told they were a weapon manufacturer, yet nobody except Girus and Adam were activated before the humans died out.
-	// SubDialogue11: From my understanding, she gained access to the weapon controls and launched several nuclear bombardments, causing a conflict that killed off most of mankind. Those who survived were found and killed off.
-	// Dialogue4: This is the base of operations for us in the Omega. It used to be a weapons research and development facility for the humans. It fell to the Xenomite Outbreak little before Girus took power. I do not know much more, perhaps some of my co-workers could elaborate further.
-	// SubDialogue12: That is a question we have yet to solve. It has been fifty years since the Xenomite outbreak, yet more keep coming. The facility surely didn't have this much staff.
+		叛乱者一共有五位。我对他们的了解也非常有限，只能告诉你他们的名字。狙击手希罗，已失踪。
+		
+		拿锤子的机器人塔洛斯，以我从未见过的一种特殊异辉晶体为能源，他也失踪了。
+		
+		另一个装配着利刃手套的机器人，泽洛斯，已阵亡。
+		'''
+	SubDialogue6: 我什么都不知道，我只是知道他们的存在。他们就像大多数他们的盟友那样，已经失踪了，我推测他们已经过世一段时间了。
+	SubDialogue7: 他们是在垃圾堆里独立生活的机器人。我们不会去打扰他们，他们也不来打扰我们。我听说阿尔法攻击过他们，但我个人无法证实或证伪。
+	Dialogue3: 她是我们的指挥官与领袖。有些机器人叫她妈妈，不过我一直都不理解这种行为。她是一位公正严苛的领导者，所以最好不要违背她的命令。
+	SubDialogue8: 我们作为战争机器而生，除此之外再无意义。吉鲁斯给了我们新的目标与自由，这些东西是我们仅凭自身无法知晓的。这也是为什么包括我在内的大多数机器人愿意追随她。不过也有一些不幸的家伙…
+	SubDialogue9: 有些机器人选择充耳不闻，其中一些至今还在惹麻烦，但大多数机器人都被同化了。他们的个性与思想被撕得粉碎，只剩下更加强大的躯体。他们被当作士兵、炮灰，吉鲁斯认为这是相当公正的惩罚
+	SubDialogue10: 那些人类创造的，他们隶属于一个叫帝铬的组织。我听说他们是一家武器制造商，但是在人类灭绝之前，除了吉鲁斯和亚当之外，没有别的机器人被激活。
+	SubDialogue11: 据我所知，她夺得了武器控制权，发射了数枚核弹，引发了一场大战，最终导致大部分人类丧生。幸存下来的人类也被发现并杀死。
+	Dialogue4: 这里是我们欧米伽的行动基地，曾经也做过人类的武器研发基地。在吉鲁斯掌权之前，它就被异辉感染摧毁了。我知道的也不多，或许我的同事能告诉你更多。
+	SubDialogue12: 这个问题我们至今仍未解决。异辉爆发已经过去五十年了， 但是还是有源源不断的感染者。这个实验室肯定没那么多职员的。
 	// SubDialogue13: Do not anger him, I beg of you. I would not wish the Janitor's wrath upon even the Alpha. Nobody except Girus herself would wish to do something to offend him.
-	// SubDialogue14: That old machine was a project by one of the human engineers. It has since gone under the care of the Crane Operator. I am guessing it went awry, I heard quite the ruckus down there.
-	// SubDialogue15: Sector Zero, the infirmary. We are forbidden from going in there by Girus as well as the Janitor. I understand the Janitor's reason, he doesn't want the gunk from down there all over. Yet Girus' reason remains unknown.
-	// Bot1: Promoted to a soldier? Welcome. I'm your commander. At ease.
-	// Bot2: Regular check-ups on your non-lethal tesla weapons are advised. You do not want to overload an insurgent in front of Girus. Obedient mindless slave are better than scrap metal, she says.
-	// Bot3: See an insurgent while patrolling? Do not engage alone. They have lethal weaponry. We don't. Get backup.
-	// Normal1: Do you wish to ask something? I may be able to answer.
-	// Normal2: I ask you not to be scared, I am here to protect. Do not let our misunderstanding cloud your judgement.
-	// Normal3: Please make sure you are not bringing in any sludge or dirt. I do not want the Janitor to storm in here.
-	// TBot1: You are new here, are you not? I am your commander. You are free to ask anything you may like.
-	// Volt1: Had your eye augmented? Very useful. You've also lost your jaw, like me. Hopefully not as dramatically as I. Torn off by the leader of Alpha.
-	// Volt2: Your jaw... It's gone. Hopefully not torn off violently. Really hope I don't face HIM again without a squad... *Shudders*
+	SubDialogue14: 那台旧机器是一位人类工程师的杰作。此后，它一直由起重机操纵员负责。我觉得它可能出什么毛病了，因为我听到过底下的骚动。
+	SubDialogue15: 零区是医务室。吉鲁斯和清洁工禁止我们入内。我知道清洁工不让我们进去的理由，他不想让里面到处都是垃圾。但吉鲁斯的理由仍是未知的。
+	Bot1: 你晋升为士兵了？欢迎。我是你的指挥官。放轻松。
+	Bot2: 建议定期检查你的非致命特斯拉武器。你不会想在吉鲁斯面前让一个叛乱者超负荷吧。要知道她声称顺从无脑的奴隶比废金属要好。
+	Bot3: 巡逻时看到叛乱分子了吗？不要单独行动。他们有致命武器。我们没有。你该找队后援。
+	Normal1: 你要问点什么？我兴许能回答。
+	Normal2: 不要害怕，我是来保护你的。不要让我们之间的误解影响你的判断。
+	Normal3: 请确保你没有带进来什么污泥烂土。我不想让清洁工骂骂咧咧地闯进来。
+	TBot1: 你是新来的，对吧？我是你的指挥官。你可以问任何想问的问题。
+	Volt1: 你的眼睛变大了？这会派上大用场。你的下巴也没了，跟我一样。希望命运对我开的玩笑不要降临到你身上，下巴被阿尔法的领袖亲手掰下来
+	Volt2: 你的下巴……它不见了。希望不是被暴力撕下的。真的希望以后不要在没有队伍的情况下再单独面对他了……*颤抖*
 	// Adam1: Code R- Oh, i-it is just you. Please do not wear that around me, or in this facility, if you would be so kind.
-	// Janitor1: Have they finally given the Janitor a partner? It is about time, he has spent five decades cleaning this facility by himself.
+	Janitor1: 他们终于给清洁工派搭档了吗？也是时候了，他已经独自在这里打扫了50年的卫生了。
 }
 
 Chalice: {
-	// Dialogue1: Greetings, I am the Chalice of Alignment, and I judge the actions of my possessor.
-	// Dialogue2: Do you wish for an explanation of Alignment?
-	// Dialogue3: Very well.
-	// Dialogue4: Certain actions will align you with good or evil forces.
-	// Dialogue5: Fighting evil or helping those in need sets you along a righteous path with unique items and quests.
-	// Dialogue6: Assisting evil or slaying its opposition sets you along a path of abominable acts and forbidden power.
-	// Dialogue7: Battles and available materials will be altered by your path.
-	// Dialogue8: Foes may take you more seriously, some less so.
-	// Dialogue9: Some actions can be redeemed, restoring your lost alignment and possibly raising it higher.
-	// Dialogue10: The path you choose is up to you.
+	Dialogue1: 你好，我是调谐圣杯，我会对接受我的人的行为进行评判。
+	Dialogue2: 你希望我解释一下什么是“调谐”吗？
+	Dialogue3: 很好。
+	Dialogue4: 某些行为将使你与善或恶调谐。
+	Dialogue5: 对抗邪恶或帮助那些需要帮助的人会让你带着独特的道具和任务走上正义之路。
+	Dialogue6: 协助邪恶或杀死它们的反抗者会让你沿着充满可憎行为与禁忌力量的道路前进。
+	Dialogue7: 战斗和可获得的材料会因不同的道路而变化。
+	Dialogue8: 敌人或许会更认真地对待你，也可能相反。
+	Dialogue9: 有些行为是可以挽回的，调谐值会因此恢复，甚至可能变得比原先更高。
+	Dialogue10: 你的道路由你自己决定。
 	/* GGDialogue1:
 		'''
 		With this, we should be able to open this Gateway,
@@ -871,20 +871,20 @@ Chalice: {
 }
 
 Janitor: {
-	// ChatJanitor1: So you've been assigned to janitor duty, eh? Here's a task, go to the reactors and remove that dense lava stuff from under the reactor. My Nano-chisel won't even leave a mark on it!
-	// ChatJanitor2: About time she got me an assistant to help clean this mess of a place. Remember to check under the tables for dust.
-	// Chat1: Bugger off, you're bringing a whole bunch of dust in here!
-	// Chat2: Oh it's you again. You better not interrupt my cleaning.
-	// Chat3: Make it quick, I've got to resume mopping the floor.
-	// ChatClean: Without grime what is my purpose? Doesn't matter, I'll continue mopping until all particles of dust are wiped from this place. It's my job after all.
-	// A0: You've probably seen the personnel who are basically walking corpses, ye? Our security usually deals with them, but it's not enough. They crawl out of overrun rooms like goddamn cockroaches! And I am the one who has to clean all the mess left by them and security.
-	// A0Clean: The ceiling. Now leave me to my mopping! No floor is truly freed of muck.
-	// A1: The other bots have learned to fear me. Good for me, I can actually focus on my job. Except now there is a certain someone bugging me. Hmm, I wonder who it could be... Now bugger off!
-	// B0: The big bot at Sector Omicron is a cool guy, if you ask me. Probably the only bot I don't feel annoyed by. Now if you excuse me, you brought in some of that slime with ya and I have to clean that up!
-	// C0: There's this one copper-haired bot that I can recall, who works as the crane operator in the Mech Storage room. I don't know that much about her, but her design is a little peculiar. Not that she's more feminine, but the hair... Why tho'?
-	// D0: Don't you dare go into Sector Zero, that place is absolutely filled with the impossible-to-remove black slime! And I don't want ye to bring that stuff here for me to try to pry off the steel plating of the lab! Takes ages.
-	// D0Clean: I dunna. Girus forbids it, and I wouldn't wanna cross her.
-	// E0: Respect Girus and she will learn to respect you. Quite sure I'll get a change of a job after half a century of cleaning the lab after the... incident. Don't ask me 'bout it, I was activated AFTER it happened.
+	ChatJanitor1: 所以你被派来做清洁工了，是吗？这里有个任务，去反应堆那里把反应堆下面的致密熔岩移走。我的纳米凿子居然无法在那玩意上面留下任何痕迹！
+	ChatJanitor2: 她确实是该给我找个助手帮我打扫这个乱七八糟的地方了。记得检查桌子下面有没有灰尘。
+	Chat1: 滚，你把一大堆灰尘带进来了！
+	Chat2: 哦，又是你。你最好别打扰我打扫卫生。
+	Chat3: 快点，我还要继续拖地。
+	ChatClean: 如果没有污垢，那我来这干什么？没关系，那样的话我还是会继续拖地，直到这个地方所有的灰尘都被除去。毕竟清理灰尘也是我工作的一部分。
+	A0: 你已经看到了那些几乎成为行尸走肉的人类员工，对吧？我们的安保经常要对付他们，但是这还是不够。他们像该死的泛滥成灾的蟑螂一样从房间中爬出来！而我就是那个要给安保擦屁股，替安保清理这些蟑螂的人。
+	A0Clean: 那是天花板。现在走开，我要拖地！这里没有一层地板是真正不脏的。
+	A1: 其他的机器人现在都害怕我。对我来说是一件好事，我终于可以集中精力花在我的工作上。只是现在某人在我工作时烦我。嗯，我想知道那是谁……现在，给我滚！
+	B0: 要我说，奥密克戎区那位大机器人是个很酷的家伙。可能是我唯一不烦的机器人。如果你不介意的话，不好意思，你带了一些黏液进来，我得把它们清理干净！
+	C0: 我记得有个铜发的机器人，她在机械储藏室当起重机操纵员。我不太了解她，但她的设计确实很独特。不是指她更加女性化，而是她的头发……为什么呢？
+	D0: 你敢进入零区？那地方绝对到处充满了无法清除的黑色淤泥！我可不想你带那些玩意到这来，这会浪费我很多时间去撬实验室的钢板以清理它们！
+	D0Clean: 我不知道零区的情况。吉鲁斯不准许我进入，我也不想惹她。
+	E0: 尊重吉鲁斯，她也会尊重你。我很确定我得换份工作了，我已经打扫了半个世纪的实验室……自那件事以来。别问我关于那件事的情况，我是在那件事，发生后！才启动的。
 	// 1: 你已经看到了那些几乎成为行尸走肉的人类员工，对吧？我们的安保经常要对付他们，但是这还是不够。他们像该死的泛滥成灾的蟑螂一样从房间中爬出来！而我就是那个要给安保擦屁股，替安保清理这些蟑螂的人。
 	// 1Clean: 那是天花板。现在走开，我要拖地！这里没有一层地板是真正不脏的。
 	// 2: 其他的机器人现在都害怕我。对我来说是一件好事，我终于可以集中精力花在我的工作上。只是现在某人在我工作时烦我。嗯，我想知道那是谁……现在，给我滚！
@@ -896,8 +896,8 @@ Janitor: {
 }
 
 Toaster: {
-	// 2: Oh hey, how are you holding up? BECAUSE I AM A TOASTER.
-	// 1: Just a normal toaster.
+	2: 哦吼，你还好吗？因！为！我！是！烤！面！包！机！！！
+	1: 只是一个普通的烤面包机。
 }
 
 SpiritJoe: {
@@ -1579,7 +1579,7 @@ AnglonicTemplar: {
 		// StartBad1: Ah, here we-
 		// StartBad2: I apprec-
 		// StartBad3: Good w-
-		// StartBadDavid: ...
+		StartBadDavid: ……
 		// StartBadReid: Positively scrumptious.
 		// WrongIngredients0: " ...Um, I didn't ask for this."
 		// WrongIngredients1: " ...Uh, this isn't exactly what I asked for."
@@ -1634,7 +1634,7 @@ Eymen: {
 	// Chat3: Thou dost don a demonic set of armour, be wary of fooling the others around here.
 	// Chat4: The light of Grace shines upon thy steel. Thou hast become a true templar.
 	// Chat5: For what purpose dost thou place the horns of a demon atop thy head..?
-	// Chat6: ...
+	Chat6: ……
 	// Chat6B: That helm thou wearest... 'tis just like my boy's. I am aware he came to this island once, I wonder if he's doing well.
 	// ChatStoleBattlePlans: Good Grace... The demons must've been bold to send one man against us. And lo, he ran away, tail between his legs. How pitous.
 	// Quest1: One of our erstwhile scout expeditions went missing. Ye shall search for any sign of them. I have arranged [c/FFFFA0:Francis] to join thee in the event of a worst-case scenario, let him know when thou art ready. The scout unit's last known location was within the [c/FFFFA0:ashen caverns.]
@@ -1804,7 +1804,7 @@ ElderBalvath: {
 
 HollowfireDemon: {
 	// Hired0: If it is Noza's will, I accept.
-	// Hired1: Very well.
+	Hired1: 很好。
 	// Hired2: Why did Noza send a human to do this? You must be something special.
 	// Hired3: I wish only for the Templar's downfall.
 }
@@ -1977,7 +1977,7 @@ Dylith: {
 	// Joe3: I met his friend. Doppel was his name. He was a kind, innocent boy. He begged me to rescue his friend but.. I did not have the magic capabilities to reopen the gateway.
 	// Joe4: On the island of mud and gemstones, I was alone with only husks of my proud Ryogan people for company.
 	// Joe5: Like a twist of the knife, the island housed a curse that afflicted all but me. Just when we were rebuilding from our fall, just when we were recovering from our scars...
-	// Joe6: ...
+	Joe6: ……
 	// Joe7: When Doppel came out of that gateway, I hadn't seen such a bundle of life in many, many centuries.
 	// Joe8: We shared in our sorrows, he helped me tend to my people, and before I knew it... he was gone.
 	// Joe9: Before departing on a boat we built, we exchanged farewell gifts.
@@ -1992,7 +1992,7 @@ Dylith: {
 	// Forest4: Well, anyway... The acorns never took root. And it seemed wrong for Jo to force it.
 	// Forest5: This age, like many in my days, is far behind me. To dig it up and relive those old memories would betray my new calling.
 	// Forest6: These old trees, I will remember. But Epidotra is my land now, and I am its Protector.
-	// Lift0: ...
+	Lift0: ……
 	// Lift1: Down there lies what the World fears the most...
 	// Lift2: The dark influence spread long after this kingdom's ruin, from a source I cannot comprehend.
 	// Lift3: Our Ryogan temple vandalised, overrun by those masked beings. They built upon it as if seeking a figure of any kind to worship.
@@ -2002,7 +2002,7 @@ Dylith: {
 	// JournalGarethIdle: What do you have there? That book looks rather familiar, I cannot pin it as to where though.
 	// JournalGareth0: Oh, now I remember, this is Gareth's old journal. Thank you, please give me a moment to read...
 	// JournalGareth1: ...Hm, he'd write in this day and night, never did have a chance to peer at it myself.
-	// JournalGareth2: ...
+	JournalGareth2: ……
 	// JournalGareth3: He was a joyful man, but stoic nonetheless, I appreciate being given this view into my father. I don't believe I would've found this on my own.
 	// JournalGareth4: However I believe it shall serve you better. Ryogans often personalised their journals with a spell that most resonates with them, use it to your heart's content.
 	// JournalRiki0: The journal of the famed Riki? This is quite a find indeed.
@@ -2023,7 +2023,7 @@ DemonYapper: {
 }
 
 HollowfireSmith: {
-	// Chat0: You look inquisitive, {0}. Well, it's as I said; everyone else left years ago. Just as well that they left me behind, bein' that I'm not welcome back there anyway. A-he-he-he-hem, my Demonspeak ain't all it used to be, for one.
+	Chat0: 你看起来很好奇啊，{0}。嗯，就像我说的，其他人都走光啦。把我撇下倒也好，反正我回去也不招人待见。咳呵呵呵——咳咳，就说我这恶魔语吧，也早就不比当年喽。
 	// Chat1: Ello! Can't tell if yer Epidotran, or just a succubus in disguise. Well, no matter to me! Lemme be the first to say-- welcome to our humble-not-humble Blazing Bastion! You'll meet the high-up soon enough.
 	// Chat1B: Ello, {0}! 'Spose you can tell, Noza's made 'erself known, and I could'n be happier! Folks abound, the right rowdy type, but no issue here, long as I got company! Well, I'll let you find your way around. Catch up soon, yeah?
 	// Chat2: That ore, it's Shinkite, yeah? I'll admit, I'm no good at distinguishing metal'n ores, but I've worked with Shinkite enough by now. 'Sa fine metal, Tougher'n most, but it takes some familiarity ta make it work. Get permission from Noza though, and I'll do it for ya! Once I have a moment...
@@ -2032,17 +2032,17 @@ HollowfireSmith: {
 	// Chat5: Not you too! Ah, it's whatever. Guessin' whatever I've got against that ol' tailor is more my problem than 'is. It don't 'elp that he just seems so blasted content, yknow? Not alla' us can be out 'ere doin' what we love for a livin', is all. Ah, ignore me. It's nothin'.
 	// Chat6G: Y-you're back! Never thought you'd be showin' yer face again 'round here, after the whole ordeal with Noza. No hard feelings. I'm sure you had your reasons, an' you've been nothin' but good to me so I'll let you off. Lucky me! Some fine folks took her place proper quick. Friendsa' yours?
 	// Chat6B: Hey you're back! Would'a thought you'd be on your way with Noza gone an' all. Some fine folks took her place proper quick. Friendsa' yours?
-	// Chat7: Need somethin'? I'm low on metal at the moment, sorry'ta disappoint.
-	// Chat8: What? Somethin' on my face?
-	// Chat9: Suggest you get a move on. Unless ya want to peppered with shadowflame magic.
+	Chat7: 需要什么吗？我现在金属材料不多了，抱歉让你失望了。
+	Chat8: 怎么了？我脸上有东西吗？
+	Chat9: 我劝你赶紧动身吧。除非你想被暗影焰魔法轰成筛子。
 	// Chat10: Need somethin'? Or are ya just lookin' ta chat? I'm not picky, anyway.
 	// Chat11: Y'know, that staff was for someone else to stare through. 'Be a bit different if they did, but hey, never hurt to have a friend watchin' ya? I'd 'appily do it myself, but I'd ask around first. I gather those blasted Cinder Church folk know their way 'round a Cinder Witness...
-	// A0: Demonhollow. Surely even ye in Epidotra have heard of it? Home of the Demons, sworn revenge on Epidotra, that blasted Church, alla' that? Ah, perish the thought. I try not to think about it, these days.
-	// A1: Ha! You make it sound like a choice, puttin' it like that. Truth is, I'd have returned in a flicker if it were up to me. But it wasn't, so no point in dwelling! Something something, actually a philosopher but became a blacksmith.
-	// A2: Well, I'm smithin', aren't I? Limited pointa' view, if you ask me. But no, this all was just to make myself useful, 'posed to the alternative. Nowadays, a piece'a hot metal's just about the one thing keepin' me moving and sane. 'Sa shame, I guess...
-	// B0: What, haven't seen a Hollowfire 'fore? 'spose not. I'm, er, was from the Demonhollow. We demons are well different from the beastly sorts on this island. Reckon there's a common ancestor? Er, anyway...  Hollowfire, that's what I am...
-	// B1: "'Spose I still am, yeah. Er, bears repeating we're not all like the sorts 'round here. More civilized. Uh, theoretically. Ahem. They're not bad company once you get to know 'em. Ah-heh-hem."
-	// B2: Ha. Pa ha. Right, figures you'd ask'at right quick. I didn't come 'ere by CHOICE, if that's what yer askin'. Asked too many questions, got on our War-Priest's bad side. Satisfied with the broad strokes? Wasn' meant'ta be a blacksmith either, but here I am.
+	A0: 魔窟，你们埃皮多特拉的人肯定也听说过吧？恶魔的故乡，他们发誓要向埃庇多特，那个该死的教会，复仇，对吗？啊，真是不敢想。这些日子里，我尽量不去想这些。
+	A1: 哈！你这么一说，倒显得像是有的选似的。实话跟你讲，要是我说了算，我一眨眼就回去了。可惜事实并非如此，所以纠结这个也没用！那个……怎么说呢，本来是个哲学家，结果成了铁匠。
+	A2: 嗨，我这不是正打着铁呢吗？要说我不是铁匠，那叫见识浅薄。可说到底吧，我弄这些个活儿，不过是想让自己有点用处，总好过闲着等死。现如今啊，就那一块烧红的铁疙瘩，差不多是唯一能让我动弹起来、脑子不发浑的东西了。想想也怪可悲的……
+	B0: 怎么，没见过浮焰恶魔？想来也是。我，呃，来自魔窟。我们恶魔跟这座岛上那些野兽模样的家伙可大不一样。你说会不会有个共同祖先什么的？呃，算了……浮焰恶魔，我就是这么个东西。
+	B1: 大概算是吧，嗯。呃，得再说一遍，我们可不是这岛上的恶魔那种德性。文明多了——呃，理论上说。咳咳。跟他们混熟了，其实也不是什么坏人。咳呵呵——咳咳。
+	B2: 哈哈，我就知道你会接着问这个。如果你要问我是不是自愿来这儿的，那答案是否定的。我问了太多问题，惹了我们的祭司。大概的来龙去脉听够了？我也没打算当铁匠，可到头来还是干上了。
 	// Smith: Get permission from Noza first, and I'll do it for ya! Once I have a moment...
 	// ZweihanderRepairDialogue: My forge burns too hot for this kinda metal. Sorry.
 	// OphosRepairDialogue: Ah yes, Ophos. I've heard stories back in our realm of the guy. Humans say he was kidnapped by our kind to smith for us, while demons say he joined willingly. None'a my business, he's long gone. 'Ere's your weapon.

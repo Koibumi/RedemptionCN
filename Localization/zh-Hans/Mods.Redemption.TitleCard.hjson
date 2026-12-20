@@ -1,112 +1,112 @@
 FowlEmperor: {
-	// Name: Fowl Emperor
-	// Modifier: A Pompous Rooster
+	Name: 鸡皇
+	Modifier: 自大雄鸡
 }
 
 Erhan: {
-	// Name: Erhan
-	// Modifier: Anglonic High Priest
+	Name: 埃尔罕
+	Modifier: 安格隆主教
 }
 
 Thorn: {
-	// Name: Thorn
-	// Modifier: Bane of the Forest
+	Name: 荆棘
+	Modifier: 森林之祸
 }
 
 SoI: {
-	// Name: Seed of Infection
-	// Modifier: An Infectious Growth
+	Name: 感染之种
+	Modifier: 播疫肿瘤
 }
 
 Keeper: {
-	// Name: The Keeper
-	// Modifier: Octavia von Gailon
+	Name: 守夜人
+	Modifier: 奥克塔微娅·冯·盖隆
 }
 
 KeeperSpirit: {
-	// Name: The Keeper's Echo
-	// Modifier: A Lingering Essence
+	Name: 守夜人的残响
+	Modifier: 弥留的灵魂源质
 }
 
 SkullDigger: {
-	// Name: Skull Digger
-	// Modifier: The Keeper's First Creation
+	Name: 掘颅者
+	Modifier: 守夜人第一个造物
 }
 
 Calavia: {
-	// Name: Calavia
-	// Modifier: Warrior of the Iron Realm
+	Name: 卡拉维亚
+	Modifier: 钢铁联邦战士
 }
 
 Golem: {
-	// Name: Eaglecrest Golem
-	// Modifier: Guardian of Eaglecrest Meadows
+	Name: 鹰冠魔像
+	Modifier: 鹰冠草甸守卫
 }
 
 KS3: {
-	// Name: King Slayer III
-	// Modifier: Prototype Multium
+	Name: 弑君者III
+	Modifier: 万用原型机
 }
 
 Behemoth: {
-	// Name: Irradiated Behemoth
-	// Modifier: An Unfortunate Scientist
+	Name: 辐射巨兽
+	Modifier: 不幸科学家
 }
 
 Blisterface: {
-	// Name: Blisterface
-	// Modifier: An Unfortunate Goldfish
+	Name: 脓疱疮脸
+	Modifier: 不幸金鱼
 }
 
 Janitor: {
-	// Name: The Janitor
-	// Modifier: A Janitor
+	Name: 清洁工
+	Modifier: 一位守门人
 }
 
 Volt: {
-	// Name: Protector Volt
-	// Modifier: Omega Division Commander
+	Name: 守卫者伏特
+	Modifier: 欧米伽军团师长
 }
 
 MACE: {
-	// Name: MACE Project
-	// Modifier: Incomplete War Machine
+	Name: MACE工程
+	Modifier: 未完工的战争机械
 }
 
 Cleaver: {
-	// Name: Omega Cleaver
-	// Modifier: 1st Omega Prototype
+	Name: 欧米伽斩切刃
+	Modifier: 第一欧米伽原型机
 }
 
 Gigapora: {
-	// Name: Omega Gigapora
-	// Modifier: 2nd Omega Prototype
+	Name: 欧米伽千兆钻机
+	Modifier: 第二欧米伽原型机
 }
 
 OO: {
-	// Name: Omega Obliterator
-	// Modifier: 3rd Omega Prototype
+	Name: 欧米伽歼灭者
+	Modifier: 第三欧米伽原型机
 }
 
 PZ: {
-	// Name: Kari Johansson
-	// Modifier: Patient Zero
+	Name: 卡里·约翰逊
+	Modifier: 零号病患
 }
 
 Ukko: {
-	// Name: Ukko
-	// Modifier: Ancient God of Weather
+	Name: 乌戈
+	Modifier: 远古气象之神
 }
 
 Akka: {
-	// Name: Akka
-	// Modifier: Ancient Goddess of Nature
+	Name: 阿卡
+	Modifier: 远古自然女神
 }
 
 Neb: {
-	// Name: Nebuleus
-	// Modifier: Angel of the Cosmos
-	// Ultimate: Ultimate Form
+	Name: 涅布琉斯
+	Modifier: 星宇天使
+	Ultimate: 终极形态
 }
 
 Automaton: {
@@ -126,7 +126,7 @@ Warden: {
 
 WardenEcho: {
 	// Name: The Warden's Echo
-	// Modifier: A Lingering Essence
+	Modifier: 弥留的灵魂源质
 }
 
 // Fool.Name: The Fool
@@ -137,8 +137,8 @@ Fool2: {
 }
 
 Stage3Scientist: {
-	// Name: Stage 3 Infected Scientist
-	// Modifier: Crystal Horror
+	Name: 3级感染的科学家
+	Modifier: 结晶骇物
 }
 
 VoidVentriloquist: {
@@ -147,7 +147,7 @@ VoidVentriloquist: {
 }
 
 Noza: {
-	// Name: Noza
+	Name: 诺扎
 	// Modifier: Tamer of Evil
 }
 
@@ -158,7 +158,7 @@ Eymen: {
 
 EymenEcho: {
 	// Name: Eymen's Echo
-	// Modifier: A Lingering Essence
+	Modifier: 弥留的灵魂源质
 }
 
 OS: {

@@ -1,23 +1,23 @@
-// Cycle: Cycle Options
-// CycleD: Cycle Dialogue
-// Quest: Quest
+Cycle: 循环选项
+CycleD: 循环对话
+Quest: 任务
 // CancelQuest: Cancel Quest
-// New: New Dialogue Available
-// EnterGateway: Enter Gateway
-// Who: Who are you?
-// Talk: Talk
-// Crux: Request Crux
-// AboutYou: About you?
-// Back: Back
-// HomeRequirements: Home Requirements
+New: 有新对话
+EnterGateway: 进入门中
+Who: 你是谁？
+Talk: 交谈
+Crux: 请求注入魂符
+AboutYou: 与你有关的事情？
+Back: 返回
+HomeRequirements: 房屋要求
 // RevivialPotion: Use Rallying Potion
-// RequestCruxDescription: Revealed by Spirit Walking.
-// Offer: Offer {0}
-// Read: Read {0}
-// Fight: Fight
+RequestCruxDescription: 由灵魂行走揭示
+Offer: 提供{0}
+Read: 阅读{0}
+Fight: 战斗
 // Rematch: Rematch
-// Continue: Continue
-// What: What?
+Continue: 继续
+What: 啥？
 // AcceptTask: Accept Task
 // Exchange: Exchange
 // Hire: Hire
@@ -32,7 +32,7 @@
 	New templars will arrive in the morning.
 	''' */
 // BeginDefense: Begin Defense
-// Farewell: Farewell
+Farewell: 再会
 // OfferHome: Offer Home
 // OfferHomeDesc: Allows this person to move into one of your houses.
 // AcceptGift: Accept Gift
@@ -41,92 +41,92 @@
 // RaidWarning: Raid Warning
 
 Advice: {
-	// CatergoryEncounters: Encounters
-	// CatergoryLocations: Locations
-	// CatergoryElements: Elements
-	// CatergoryTips: Random Tips
-	// UGPortal: Underground Portal
-	// ForestNymph: Forest Nymph
-	// UkkoEye: Eye's Riddle
-	// EaglecrestGolem: Strange Boulder
-	// Androids: Roaming Androids
-	// StarSerpent: Star Serpents
+	CatergoryEncounters: 遭遇
+	CatergoryLocations: 地点
+	CatergoryElements: 元素
+	CatergoryTips: 随机提示
+	UGPortal: 地下传送门
+	ForestNymph: 森林仙女
+	UkkoEye: 眼睛之谜
+	EaglecrestGolem: 奇怪的巨石
+	Androids: 游荡的机器人
+	StarSerpent: 星蟒
 	// Eymen: Templar Camp
 	// Noza: The Underworld
 	// FoolLeft: Fool's Disappearance
-	// Elements: Elemental Basics
-	// Insects: Cool Insects
-	// Invisibility: Invisibility
-	// GuardPoints: Guard Points
-	// DirtyWound: Dirty Wounds
-	// Fool: Beneath the Portal
-	// Chalice: Chalice Fragments
-	// Spirits: Harming Spirits
-	// Undead: Harming Undead
-	// Slimes: Harming Slimes
-	// Erhan: Demonic Scroll
+	Elements: 元素的基础知识
+	Insects: 很酷的虫子
+	Invisibility: 隐形
+	GuardPoints: 格挡值
+	DirtyWound: 化脓伤口
+	Fool: 传送门底下
+	Chalice: 圣杯碎片
+	Spirits: 危险的灵魂
+	Undead: 危险的亡灵
+	Slimes: 危险的史莱姆
+	Erhan: 恶魔卷轴
 	// DemonFort: Demonic Fort
 }
 
 Daerel: {
-	// Stay1: Feel free to stay here
-	// Stay2: Who are you?
-	// Advice: Advice
+	Stay1: 可以随便留在这
+	Stay2: 你是谁？
+	Advice: 建议
 	// TheFool: About the Fool
 
 	Bow: {
-		// Name: Restring Bow (10 silver)
-		// Description: Grants increased bow damage and arrow speed for 6 minutes
+		Name: 重新装配弓弦（10银）
+		Description: 提高弓箭伤害与箭矢速度，持续6分钟
 	}
 
 	Poison: {
-		// Name: Poison Weapon (25 silver)
-		// Description: Coats Melee and Whip attacks with poison for 10 minutes
+		Name: 给武器淬毒（25银）
+		Description: 近战攻击和鞭子攻击会使敌人中毒，持续10分钟
 	}
 }
 
 Zephos: {
-	// Stay1: Feel free to stay here
-	// Stay2: Who are you?
-	// Advice: Advice
+	Stay1: 可以随便留在这
+	Stay2: 你是谁？
+	Advice: 建议
 
 	Sharpen: {
-		// Name: Sharpen (5 silver)
-		// Description: Grants melee weapons armor penetration for 10 minutes
+		Name: 锋利（5银）
+		Description: 近战武器获得护甲穿透，持续10分钟
 	}
 
 	Sharpen2: {
-		// Name: Sharpen II (25 silver)
-		// Description: Grants melee weapons heavy armor penetration for 10 minutes
+		Name: 锋利II（25银）
+		Description: 近战武器获得高额护甲穿透，持续10分钟
 	}
 
 	Sharpen3: {
-		// Name: Sharpen III (1 gold)
-		// Description: Grants melee weapons extreme armor penetration for 10 minutes
+		Name: 锋利III（1金）
+		Description: 近战武器获得极高的护甲穿透，持续10分钟
 	}
 
 	ShineArmor: {
-		// Name: Shine Armor (15 silver)
-		// Description: Increases defense by 4 for 10 minutes
+		Name: 闪亮护甲（15银）
+		Description: 增加4点防御值，持续10分钟
 	}
 
 	ShineArmor2: {
-		// Name: Shine Armor II (80 silver)
-		// Description: Increases defense by 8 for 10 minutes
+		Name: 闪亮护甲II（80银）
+		Description: 增加8点防御值，持续10分钟
 	}
 
 	ShineArmor3: {
-		// Name: Shine Armor III (3 gold)
-		// Description: Increases defense by 16 for 10 minutes
+		Name: 闪亮护甲III（3金）
+		Description: 增加16点防御值，持续10分钟
 	}
 }
 
 SpiritWalkerMan: {
 	// A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
-	// B0: Spirit Walking?
-	// C0: Dead Ringer?
-	// C1: Uses for Dead Ringer?
-	// Tophat: Request Old Tophat's Crux
+	B0: 灵魂行走？
+	C0: 死亡之铃？
+	C1: 死亡之铃的用法？
+	Tophat: 请求注入旧礼帽魂符
 	// 1: 灵魂行走？
 	// 2: 死亡之铃？
 	// 3: 迷失与游荡的灵魂？
@@ -135,13 +135,13 @@ SpiritWalkerMan: {
 
 SpiritNiricLady: {
 	// A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
-	// A1: New kingdom?
-	// B0: Your corpse?
-	// A2: Nirin?
-	// A3: Disaster?
-	// C0: Ruined Kingdom
+	A1: 新王国？
+	B0: 你的尸体？
+	A2: 尼林？
+	A3: 灾难？
+	C0: 失落王国
 	// C1: Dylith & Gareth
-	// Offer: Offer 6 Diamonds
+	Offer: 献上6颗钻石
 	// 7A: Use Empty Bauble
 	// 7B: Other Ideas?
 	// 7C: Accept Task
@@ -153,15 +153,15 @@ SpiritNiricLady: {
 
 SpiritGathicMan: {
 	// A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
-	// A1: Olden Ruins?
-	// A2: God of Decay?
-	// A3: False Gods?
-	// B0: Dead Ringer?
-	// C0: Skull Digger?
-	// C1: How did he die?
+	A1: 古老废墟？
+	A2: 腐烂之神？
+	A3: 伪神？
+	B0: 死亡之铃？
+	C0: 掘颅者？
+	C1: 他是怎么死的？
 	// C2: Skull Digger's mission
 	// C3: Skull Digger is gone
-	// Offer: Offer Grave Steel Battleaxe
+	Offer: 献上殒钢战斧
 	// 1: 古老废墟？
 	// 2: 腐烂之神？
 	// 3: 伪神？
@@ -172,24 +172,24 @@ SpiritGathicMan: {
 
 SpiritDruid: {
 	// A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
-	// A1: Where are you from?
-	// A2: Thamor?
-	// A3: How did you get here?
-	// Offer: Offer Nature's Gift
+	A1: 你从哪来的？
+	A2: 萨穆尔？
+	A3: 你是怎么来到这里的？
+	Offer: 献上大自然的恩赐
 	// 1: 萨穆尔？
 	// 2: 你是怎么来到这里的？
 }
 
 SpiritCommonGuard: {
 	// A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
-	// B0: Anglon?
-	// A1: Ricusa?
-	// A2: Demons?
+	B0: 安格隆？
+	A1: 里克萨？
+	A2: 恶魔？
 	// C0: Ragnos' brother?
 	// D0: Bor'othan?
 	// D1: He has returned
 	// D2: Templars' Discovery
-	// Offer: Offer Noble's Halberd
+	Offer: 献上贵族长戟
 	// 1: 安格隆？
 	// 2: 里克萨？
 	// 3: 恶魔？
@@ -197,13 +197,13 @@ SpiritCommonGuard: {
 
 SpiritAssassin: {
 	// A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
-	// What: What?
-	// B0: Gathuram?
-	// A1: Gothrione?
-	// A2: Demon?
+	What: 啥？
+	B0: 加苏拉姆？
+	A1: 哥德里昂？
+	A2: 恶魔？
 	// C0: Bor'othan?
 	// C1: He has returned
-	// Offer: Offer 3 Nightshade
+	Offer: 献上3株黯夜花
 	// 1: 啥？
 	// 2: 加苏拉姆？
 	// 3: 哥德里昂？
@@ -212,12 +212,12 @@ SpiritAssassin: {
 
 Fallen: {
 	Repair: {
-		// Name: Repair Fragments
-		/* Description:
+		Name: 修复旧物
+		Description:
 			'''
-			Repairs a specific combination of fragments,
-			the resulting weapons will never have a negative prefix.
-			''' */
+			修复特定的旧物组合，
+			由此产生的武器前缀不会是负面的
+			'''
 	}
 
 	CopyCruxCard: {
@@ -229,17 +229,17 @@ Fallen: {
 			''' */
 	}
 
-	// Eye: Eye's Origins?
+	Eye: “眼”的起源？
 }
 
 TBot: {
-	// FloppyDisc.Description: Adam will decode any Floppy Disk you have in hand.
+	FloppyDisc.Description: 亚当可以解读你手里的软盘。
 	// StrangeVoice: Strange Voice?
 }
 
 SkullDigger: {
-	// Give: Give Wedding Ring
-	// A0: What's up?
+	Give: 赠送结婚戒指
+	A0: 最近怎么样？
 	// A0B: Octavia's Location
 	// A1: Yes, you may find her
 	// B0: No, it's too dangerous
@@ -247,66 +247,66 @@ SkullDigger: {
 }
 
 ForestNymph: {
-	// 1: Offer Herb Bag
-	// 2: Offer Anglonic Mystic Blossom
-	// 3: Home?
-	// 4: Offer building a home
-	// 5: How is your home?
-	// Talk: Talk
-	// Trade: Trade
-	// Blessing: Nature's Blessing
-	// Follow: Follow
-	// SFollow: Stop Following
-	// DHair: Decorate Hair
-	// SHair: Style Hair
+	1: 提供草药袋
+	2: 提供安格隆神秘花
+	3: 家？
+	4: 给她建一个家
+	5: 你觉得你的家怎么样？
+	Talk: 对话
+	Trade: 交易
+	Blessing: 大自然的祝福
+	Follow: 跟随
+	SFollow: 停止跟随
+	DHair: 装饰头发
+	SHair: 头发风格
 }
 
 Calavia: {
-	// 1: Assistance?
-	// 2: You want to go back?
-	// 2Alt: Why did you enter?
-	// 3: You want to go back?
-	// 4: Just as clueless as you
-	// 4Alt: Nothing at all
-	// 5: What will you do?
-	// 6: Anything I can help with?
-	// 6Alt: Good luck with that
-	// 7: What do you need?
-	// 7Alt: I refuse
-	// 8: I will offer help
-	// 9: Farewell
-	// 9Alt: Don't leave yet
-	// Ready: Feeling ready?
-	// Require: Requirements
-	// Alloy: Offer 6 Pure-Iron Alloy
-	// AntiqueHelmet: Offer Antique Iron Realm Helmet
-	// Helmet: Offer Iron Realm Helmet
-	// Furnace: Gathic Cryo-Furnace?
-	// Forge: Forge
-	// 10: Captive spirit?
-	// 11: Explain
-	// Crux: Request Kyretha's Crux
+	1: 你需要什么帮助？
+	2: 你想回去？
+	2Alt: 你为什么要进入传送门？
+	3: 你打算回去吗？
+	4: 我和你一样没有头绪
+	4Alt: 我什么都没有
+	5: 你要做什么？
+	6: 有什么需要我帮忙的吗？
+	6Alt: 祝你好运
+	7: 你需要什么？
+	7Alt: 我拒绝
+	8: 我会帮助你
+	9: 再会
+	9Alt: 先别走
+	Ready: 准备好了？
+	Require: 必需品
+	Alloy: 提供6块净钢合金
+	AntiqueHelmet: 提供远古钢铁联邦头盔
+	Helmet: 提供钢铁联邦头盔
+	Furnace: 加苏寒炉？
+	Forge: 锻造
+	10: 被囚禁的灵魂？
+	11: 解释
+	Crux: 请求注入凯莉莎魂符
 
 	Leave: {
-		// Name: You're ready to go
-		/* Description:
+		Name: 你准备好离开了？
+		Description:
 			'''
-			Tell Calavia she's ready to go through the portal to make it home.
-			Once clicked, she won't return.
-			''' */
+			告诉卡拉维亚，她已经准备好通过传送门回家了。
+			点了她就回不来了。
+			'''
 	}
 }
 
 KS3: {
-	// A0: Why are you here?
-	// A1: Crashed Spaceship?
-	// Offer: Offer Uranium
-	// 1: Are you a human?
-	// 2: Hall of Heroes?
-	// 3: Abandoned Lab?
-	// 4: Epidotra?
+	A0: 你为什么在这里？
+	A1: 坠毁飞船？
+	Offer: 给予铀
+	1: 你是人类吗？
+	2: 英雄殿堂？
+	3: 废弃实验室？
+	4: 埃庇多特？
 	// 5: Adam's Homeworld?
-	// 6: Data Logs
+	6: 数据日志？
 	// 0: 你为什么在这里？
 	// 7: 埃庇多特？
 	// 8: 其他世界？
@@ -314,33 +314,33 @@ KS3: {
 }
 
 Volt: {
-	// 1: Who are you?
-	// 2: What do you do here?
-	// 3: Who are your co-workers?
-	// 4: Other T-Bots
-	// 5: The Alpha?
-	// 6: Adam
-	// 7: Deadly group
-	// 8: The Human?
-	// 9: Scavengers?
-	// 10: Girus?
-	// 11: Why follow Girus?
-	// 12: '''"The unlucky ones"?'''
-	// 13: Who created you?
-	// 14: How did Girus free you?
-	// 15: This place
-	// 16: Why so many Infected?
-	// 17: The Janitor
-	// 18: MACE Project
-	// 19: Bottom of the lab?
-	// 20: Challenge!
+	1: 你是谁？
+	2: 你在这里干什么？
+	3: 你的同事是谁？
+	4: 其他的T机器人？
+	5: 阿尔法
+	6: 亚当
+	7: 致命组织
+	8: 那个人？
+	9: 拾荒者？
+	10: 吉鲁斯？
+	11: 为什么追随吉鲁斯？
+	12: “那些不幸的家伙”？
+	13: 谁创造了你？
+	14: 吉鲁斯是怎么把你解放的？
+	15: 这个地方
+	16: 为什么这么多感染者？
+	17: 清洁工
+	18: MACE工程
+	19: 实验室的底部？
+	20: 再战！
 }
 
 Janitor: {
-	// A0: What's up?
-	// A1: Other T-Bots?
-	// B0: Protector Volt?
-	// C0: MACE Project?
+	A0: 最近怎么样？
+	A1: 其他T-机器人？
+	B0: 守卫者伏特？
+	C0: MACE工程？
 	// D0: "{$Mods.Redemption.DialogueBox.Volt.19}"
 	// E0: "{$Mods.Redemption.DialogueBox.Volt.10}"
 	// 1: 最近怎么样？
@@ -350,7 +350,7 @@ Janitor: {
 }
 
 Nebuleus: {
-	// A0: Why are you here?
+	A0: 你为什么在这里？
 	// A1: Recognize the statues?
 	// B0: Knight statue?
 	// B1: Robot statue?
@@ -365,7 +365,7 @@ Nebuleus: {
 	// E3: He has returned
 	// E4: Templars' Discovery
 	// E5: Noza confirmed it
-	// E6: What will you do?
+	E6: 你要做什么？
 }
 
 SpiritJoe: {
@@ -397,7 +397,7 @@ Alrok: {
 	// D0: The King?
 	// D1: Imprisonment?
 	// D2: Was it on purpose?
-	// Challenge: Challenge!
+	Challenge: 再战！
 }
 
 DemonSpirit: {
@@ -411,7 +411,7 @@ DemonSpirit: {
 	// C2: Accept Task
 	// C3: Chest in the Bastion
 	// Present: Present Godslayer
-	// WhatIsIt: What is it?
+	WhatIsIt: 这是什么？
 	// SkivixsProtest: Skivix's Protest
 	// Skivix: Skivix?
 }
@@ -433,7 +433,7 @@ SpiritAutomaton: {
 	// A0: Ryoga?
 	// A1: Kingdom's Ruin?
 	// A2: The Mines?
-	// B0: Your corpse?
+	B0: 你的尸体？
 	// B1: Automatons?
 	// C0: Where to go?
 	// C1: Keep's Entrance?
@@ -445,7 +445,7 @@ SpiritAutomaton: {
 
 MurotanSpirit: {
 	// QuestFinished: Your blade rests with Ulryth
-	// A0: Who are you?
+	A0: 你是谁？
 	// A1: Why did you remain?
 	// B0: This Kingdom?
 	// B1: What happened?
@@ -470,7 +470,7 @@ Ragnos: {
 	// A: '''"Looking for someone?"'''
 	// B: "{0}'s Friend?"
 	// C: Haven't seen him
-	// D: Farewell
+	D: 再会
 	// A0: "{$Mods.Redemption.DialogueBox.AboutYou}"
 	// A1: Stillgarde?
 	// A2: Mr Knight?
@@ -498,7 +498,7 @@ SpiritZealot: {
 }
 
 Buck: {
-	// A0: Who are you?
+	A0: 你是谁？
 	// A1: These Ruins?
 	// A2: '''"Demonic Activity?"'''
 	// B0: When will they arrive?
@@ -508,7 +508,7 @@ Buck: {
 }
 
 Skivix: {
-	// 1: Who are you?
+	1: 你是谁？
 	// 1A0: What are you brewing?
 	// 1B0: I'll leave
 	// 1C0: Make me leave
@@ -522,11 +522,11 @@ Skivix: {
 	// 2A1: The Demon Spirit?
 	// 2B1: Seemed like a bad guy
 	// 2C1: Alright
-	// 2A2: Accept
-	// 2B2: Decline
+	2A2: 接受
+	2B2: 拒绝
 	// 3: The sign outside?
 	// 4: Can I help?
-	// 5: What's up?
+	5: 最近怎么样？
 	// 5A0: How terrible!
 	// 5B0: That sucks
 	// 5C0: Okay then
@@ -549,7 +549,7 @@ TemplarSmith: {
 }
 
 TemplarPriest: {
-	// WhyHere: Why are you here?
+	WhyHere: 你为什么在这里？
 	// WhyYou: Why you?
 	// Problem: What's the problem?
 	// Grace: Grace?
@@ -564,7 +564,7 @@ TemplarChef: {
 	// A1: What's their goal?
 	// A1B: What was their goal?
 	// B0: Yourself
-	// B1: Why are you here?
+	B1: 你为什么在这里？
 	// C0: Why are you staying?
 	// Cook: Offer Help
 	// Cook2: Orders Ready
@@ -691,18 +691,18 @@ Dylith: {
 	// VaultInfo: Something to show me?
 	// Gareth0: Speak to Gareth?
 	// Gareth1: Message to Gareth?
-	// Nirin: Nirin?
+	Nirin: 尼林？
 }
 
 // DemonYapper.SeekRepentance: I seek repentance
 
 HollowfireSmith: {
-	// A0: Where are you from?
-	// A1: You stayed behind?
-	// A2: So you aren't a blacksmith?
-	// B0: What are you?
-	// B1: You're a demon?
-	// B2: What are you doing here?
+	A0: 你从哪来的？
+	A1: 你留下来了？
+	A2: 所以，你不是铁匠？
+	B0: 你是什么？
+	B1: 你是个恶魔？
+	B2: 你在这里做什么？
 
 	ForgeDeco: {
 		// Default: Forge Furniture
@@ -720,17 +720,17 @@ HollowfireSmith: {
 DemonShopkeeper: {
 	// A0: Knitting
 	// A1: Plushies
-	// B0: Why are you here?
+	B0: 你为什么在这里？
 	// B1: Viv?
 	// B2: Z?
 	// C0: Proselytizer
-	// C1: Noza
+	C1: 诺扎
 	// C2: The Bouncers
 	// C3: Who is your soulmate.
 }
 
 SmokerDemon: {
-	// A0: Who are you?
+	A0: 你是谁？
 	// A1: "{$Mods.Redemption.DialogueBox.Quest}"
 	// A2: Yes?
 	// A3: Who is your sou-

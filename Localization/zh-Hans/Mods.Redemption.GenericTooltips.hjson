@@ -1,25 +1,25 @@
 Bonuses: {
-	// ChaliceLine: "[i:Redemption/ChaliceIcon]The chalice has something to say about this item"
-	// AxeBonus: 3x critical strike damage, increased chance to decapitate humanoid enemies
-	// SlashBonus: Small chance to decapitate most humanoid enemies, killing them instantly
-	// HammerBonus: Deals quadruple damage to Guard Points and ignores their knockback resistance
-	// SpearBonus: Penetrates through Guard Points
-	// ClashBonus: Can clash with hostile slash attacks if well-timed, granting a 'Striking Moment'
-	// ExplodeBonus: Deals double damage to Guard Points and penetrates through defense
-	// ArcaneBonus: Can hit enemies from the spirit realm
-	// BloodBonus: Blood Loss accumulates on continuous hits, causing a burst of damage
-	// CelestialBonus: Hitting foes can create stars around them, restoring life and mana once the foe is slain
-	// EarthBonus: Deals extra damage and has a chance to stun grounded enemies
-	// FireBonus: Chance to burn flammable enemies more intensely
-	// HolyBonus: Increased damage to undead and demons, chance to set demons ablaze in holy flame
-	// IceBonus: Chance to freeze slimes or soaked enemies and slow down infected enemies
-	// NatureBonus: Chance to drop a defence-increasing Nature Boon upon hitting enemies inflicted with a non-fire debuff
-	// PoisonBonus: Increased damage to poisoned enemies
-	// PsychicBonus: Ignores enemy Guard Points
-	// ShadowBonus: Slain enemies have a chance to drop a pickup which increases Shadow damage briefly
-	// ThunderBonus: Electrifies and deals extra damage if the target is in water or soaked
-	// WaterBonus: Increased damage to demons and can electrify robotic targets
-	// WindBonus: Deals extra knockback to airborne targets
+	ChaliceLine: "[i:Redemption/ChaliceIcon]关于这个物品，圣杯有些话想和你说"
+	AxeBonus: 3倍暴击伤害，增加将人形敌人斩首的概率
+	SlashBonus: 小概率将人形敌人斩首，直接杀死他们
+	HammerBonus: 对格挡值造成四倍伤害并且无视它们带来的击退抗性
+	SpearBonus: 穿透敌人的格挡值
+	ClashBonus: 在恰当时机可与敌人的劈砍攻击进行拼刀，触发"惊人一刻"
+	ExplodeBonus: 对格挡值造成双倍伤害，穿透防御
+	ArcaneBonus: 可以攻击处于灵域的敌人
+	BloodBonus: 增加对有机体的伤害，降低对机器人的伤害
+	CelestialBonus: 攻击敌人在周围产生星星，杀死敌人时从中恢复生命值与魔力
+	EarthBonus: 对地面上的敌人造成额外伤害并概率眩晕
+	FireBonus: 有概率对敌人施加更加强力的‘着火了’减益
+	HolyBonus: 增加对亡灵与恶魔敌人的伤害
+	IceBonus: 概率冻结史莱姆和潮湿的敌人，降低敌人的速度
+	NatureBonus: 攻击带有非火系减益的敌人时，概率掉落能增加防御的自然恩惠
+	PoisonBonus: 增加对中毒的敌人的伤害
+	PsychicBonus: 无视敌人的格挡值
+	ShadowBonus: 杀死敌人概率掉落短暂增加暗影伤害的暗影燃料
+	ThunderBonus: 攻击在水中或潮湿的敌人时，使其触电并造成更多伤害
+	WaterBonus: 增加对恶魔的伤害，让机器人触电
+	WindBonus: 对空中的敌人造成更高的击退
 	// AccBonus: Total {0} elemental stats:
 	/* DmgIncrease:
 		'''
@@ -34,7 +34,7 @@ Bonuses: {
 }
 
 // DaggerSpiritScale: "{0}% spirit extraction scale"
-// RodOfHarmonyLine: Causes the chaos state while a Redemption boss is active
+RodOfHarmonyLine: 当救赎boss存活时造成混乱状态
 /* AuraSentry:
 	'''
 	Summons a support sentry
@@ -43,47 +43,47 @@ Bonuses: {
 
 ArmorSetBonus: {
 	VanillaArmor: {
-		// Resistance: "{0}% increased {1} elemental resistance"
-		// Damage: "{0}% increased {1} elemental damage"
-		/* SolarCelestial:
+		Resistance: 增加{0}%{1}元素抗性
+		Damage: 增加{0}%{1}元素伤害
+		SolarCelestial:
 			'''
-
-			Stars from the {0} bonus burn more intensely, instead exploding in tiny bursts shortly after appearing
-			The bursts deal {1} damage based on the user's defense
-			''' */
+			
+			将{0}元素生成的星星消失时的小爆炸替换为剧烈的燃烧
+			燃烧造成{1}元素伤害，伤害大小取决于玩家的防御值
+			'''
 	}
 
-	/* LivingWood:
+	LivingWood:
 		'''
-		Increased summon damage by 1
-		15% increased {0} elemental damage and resistance
-		''' */
+		+1召唤伤害
+		增加15%{0}元素伤害与抗性
+		'''
 	// PetrifiedWood: Reduces effects of Radioactive Fallout and Wasteland water
-	/* CommonGuardHelm1:
+	CommonGuardHelm1:
 		'''
-		12% increased melee speed
-		Press {0} to plant a flag at your location that buffs nearby friendly characters
-		''' */
-	/* CommonGuardHelm2:
+		增加12%近战速度
+		按住{0}在你所在的位置放置一面为附近友方角色提供增益效果的旗帜。
 		'''
-		Reduces damage taken by 6%
-		Press {0} to plant a flag at your location that buffs nearby friendly characters
-		''' */
+	CommonGuardHelm2:
+		'''
+		增加6%伤害减免
+		按住{0}在你所在的位置放置一面为附近友方角色提供增益效果的旗帜。
+		'''
 	// SoulSoldier: +4 increased ritual damage upon your Spirit Level increasing
-	/* PureIron.Bonus:
+	PureIron.Bonus:
 		'''
-		20% increased {0} elemental resistance
-		10% increased {1} elemental damage
-		33% chance for weapons to inflict Pure Chill
-		100% chance for all Pure-Iron weapons to inflict Pure Chill
-		''' */
-	/* DragonLead.Bonus:
+		增加20%{0}元素抗性
+		增加10%{1}元素伤害
+		武器有33%的概率施加净寒减益
+		所有净钢武器100%造成净寒减益
 		'''
-		20% increased {0} elemental resistance
-		10% increased {1} elemental damage
-		33% chance for weapons to inflict Dragonblaze
-		100% chance for all Dragon-Lead weapons to inflict Dragonblaze
-		''' */
+	DragonLead.Bonus:
+		'''
+		增加20%{0}元素抗性
+		增加10%{1}元素伤害
+		武器有33%概率施加龙炎减益
+		所有龙铅武器100%造成龙炎减益
+		'''
 	/* SkySquires.Bonus:
 		'''
 		All ranged weapons gain the {0} element
@@ -97,14 +97,14 @@ ArmorSetBonus: {
 
 			''' */
 		// Casque: Summons a drone that leech spirit out of nearby enemies
-		// Cowl: Summons a drone that gives a continuous feed of mana for 10 seconds
-		// Helm: Summons 2 mini spaceships that orbit you, firing lasers whenever you attack using a melee weapon
+		Cowl: 召唤一架无人机，持续10秒为你补充魔力
+		Helm: 召唤2架迷你宇宙飞船环绕着你，使用近战武器攻击时发射激光
 		/* Hood:
 			'''
 			Summons 2 missile drones and a magnet drone
 			Increases your max number of minions by 1
 			''' */
-		// Visor: Fires a missile barrage from the SoS, targetting the enemy nearest to the cursor position
+		Visor: 从弑君者飞船发射一波导弹轰炸，瞄准距离你光标最近的敌人
 		// Keybind: 在控件中为[特殊能力]绑定按键
 		// Press: 按住
 	}
@@ -135,13 +135,13 @@ ArmorSetBonus: {
 		// Bonus2: “在玩家周围释放有毒气体，造成沸腾酸液减益”
 	}
 
-	/* Xenium:
+	Xenium:
 		'''
-		Increased Energy regeneration if an Energy Pack is in your inventory
-		Press {0} to enter [c/BCF160:Cannon Mode]:
-		While in Cannon Mode, all weapons are disabled and attacking fires aimable grenades
-		The grenade gives all enemies caught in the blast damage vulnerability, and deal {2} {1} damage
-		''' */
+		物品栏内存在能量罐时增加能量回复速度
+		按{0}键激活[c/BCF160:肩炮模式]:
+		在肩炮模式下，无法使用任何武器，攻击时发射可以辅助瞄准的炮弹
+		炮弹会给所有命中的敌人施加易伤效果，造成{2}{1}伤害
+		'''
 	/* GraveKeeper:
 		'''
 		Consecutive ritualistic strikes against a single enemy will generate more spirits
@@ -225,13 +225,13 @@ ArmorSetBonus: {
 		Hold UP and left-click to empower the blade with Sacred magic for a giant swing
 		Lasts 20 seconds, but will be cleared upon using the Sacred slash
 		''' */
-	/* ElderWood:
+	ElderWood:
 		'''
-		Immunity to Poison
-		10% reduced mana cost, 60% for {0} or {1} weapons
-		8% increased {0} and {1} elemental damage
-		12% increased {0} and {1} elemental resistance
-		''' */
+		免疫中毒
+		降低10%魔力消耗，对{0}或{1}元素武器降低60%魔力消耗
+		增加8%{0}与{1}元素伤害
+		增加12%{0}与{1}元素抗性
+		'''
 	/* FlockKeeper:
 		'''
 		Summons an ever-growing flock of spirit sheep
