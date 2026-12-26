@@ -517,7 +517,6 @@ TrappedSoulBauble: {
 		10% increased {0} elemental damage and resistance
 		+20 max mana
 		''' */
-	// ArcaneS: Mods.Redemption.Items.TrappedSoulBauble.ArcaneS
 }
 
 AlignmentChanger: {
@@ -619,7 +618,7 @@ XenomitePlate: {
 }
 
 HikariteBreastplate: {
-	// DisplayName: Hikarite Mantleplate
+	DisplayName: 璨钢披风
 	/* Tooltip:
 		'''
 		20% increased melee damage
@@ -666,7 +665,7 @@ ShadeBody: {
 }
 
 ShadeHead: {
-	// DisplayName: Shadeskull
+	DisplayName: 堕影影颅
 	Tooltip:
 		'''
 		增加10%仪式伤害
@@ -675,7 +674,7 @@ ShadeHead: {
 }
 
 ShadeLeggings: {
-	// DisplayName: Shade Pants
+	DisplayName: 堕影裤
 	Tooltip:
 		'''
 		增加8%仪式伤害
@@ -911,7 +910,7 @@ EaglecrestHead: {
 }
 
 EpidotrianSkull: {
-	// DisplayName: Epidotran Skull
+	DisplayName: 埃庇多特骷髅头
 	// Tooltip: ""
 }
 
@@ -1432,52 +1431,52 @@ Datalog: {
 }
 
 Datalog10: {
-	// DisplayName: Data Log #182,501
+	DisplayName: 数据日志#182501
 	// Tooltip: ""
 }
 
 Datalog11: {
-	// DisplayName: Data Log #182,573
+	DisplayName: 数据日志#182573
 	// Tooltip: ""
 }
 
 Datalog12: {
-	// DisplayName: Data Log #184,753
+	DisplayName: 数据日志#184753
 	// Tooltip: ""
 }
 
 Datalog13: {
-	// DisplayName: Data Log #184,989
+	DisplayName: 数据日志#184989
 	// Tooltip: ""
 }
 
 Datalog14: {
-	// DisplayName: Data Log #466,105
+	DisplayName: 数据日志#466105
 	// Tooltip: ""
 }
 
 Datalog15: {
-	// DisplayName: Data Log #466,476
+	DisplayName: 数据日志#466476
 	// Tooltip: ""
 }
 
 Datalog16: {
-	// DisplayName: Data Log #500,198
+	DisplayName: 数据日志#500198
 	// Tooltip: ""
 }
 
 Datalog17: {
-	// DisplayName: Data Log #545,675
+	DisplayName: 数据日志#545675
 	// Tooltip: ""
 }
 
 Datalog18: {
-	// DisplayName: Data Log #999,735
+	DisplayName: 数据日志#999735
 	// Tooltip: ""
 }
 
 Datalog19: {
-	// DisplayName: Data Log #1,000,000
+	DisplayName: 数据日志#1000000
 	// Tooltip: ""
 }
 
@@ -1487,47 +1486,47 @@ Datalog2: {
 }
 
 Datalog20: {
-	// DisplayName: Data Log #1,012,875
+	DisplayName: 数据日志#1012875
 	// Tooltip: ""
 }
 
 Datalog21: {
-	// DisplayName: Data Log #3,650,000
+	DisplayName: 数据日志#3650000
 	// Tooltip: ""
 }
 
 Datalog22: {
-	// DisplayName: Data Log #5,385,430
+	DisplayName: 数据日志#5385430
 	// Tooltip: ""
 }
 
 Datalog23: {
-	// DisplayName: Data Log #25,338,300
+	DisplayName: 数据日志#25338300
 	// Tooltip: ""
 }
 
 Datalog24: {
-	// DisplayName: Data Log #36,500,001
+	DisplayName: 数据日志#36500001
 	// Tooltip: ""
 }
 
 Datalog25: {
-	// DisplayName: Data Log #164,550,614
+	DisplayName: 数据日志#164550614
 	// Tooltip: ""
 }
 
 Datalog26: {
-	// DisplayName: Data Log #364,635,000
+	DisplayName: 数据日志#364635000
 	// Tooltip: ""
 }
 
 Datalog27: {
-	// DisplayName: Data Log #365,000,000
+	DisplayName: 数据日志#365000000
 	// Tooltip: ""
 }
 
 Datalog28: {
-	// DisplayName: Data Log #389,035,250
+	DisplayName: 数据日志#389035250
 	// Tooltip: ""
 }
 
@@ -1557,12 +1556,12 @@ Datalog7: {
 }
 
 Datalog8: {
-	// DisplayName: Data Log #180,499
+	DisplayName: 数据日志#180499
 	// Tooltip: ""
 }
 
 Datalog9: {
-	// DisplayName: Data Log #182,500
+	DisplayName: 数据日志#182500
 	// Tooltip: ""
 }
 
@@ -2032,7 +2031,7 @@ DevilsTongueBanner: {
 }
 
 EpidotrianSkeletonBanner: {
-	// DisplayName: Epidotran Skeleton Banner
+	DisplayName: 埃庇多特骷髅旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.EpidotrianSkeleton.DisplayName}"
 }
 
@@ -3009,7 +3008,7 @@ ShadestonePiano: {
 }
 
 ShadestonePillar1: {
-	// DisplayName: Big Shadestone Pillar
+	DisplayName: 大号堕影石柱
 	/* Tooltip:
 		'''
 		4x20
@@ -3018,7 +3017,7 @@ ShadestonePillar1: {
 }
 
 ShadestonePillar2: {
-	// DisplayName: Big Shadestone Pillar
+	DisplayName: 小号堕影石柱
 	/* Tooltip:
 		'''
 		4x10
@@ -3144,7 +3143,7 @@ ErhanBox: {
 }
 
 ForestBossBox: {
-	// DisplayName: Music Box (Epidotran Opponent)
+	DisplayName: 音乐盒（来自埃庇多特的对手）
 	Tooltip: Peritune - Dramatic4
 }
 
@@ -4134,7 +4133,7 @@ CrystalSerum: {
 		'''
 		将异辉感染恢复到上一等级
 		治愈绿色皮疹
-		
+
 		“你为什么这样做啊？标签上明明写了‘切勿口服’。”
 		'''
 }
@@ -4246,7 +4245,7 @@ RadiationPill: {
 }
 
 RevivalPotion: {
-	// DisplayName: Rallying Potion
+	DisplayName: 复苏药水
 	/* Tooltip:
 		'''
 		Use on a knocked out town npc to wake them up
@@ -4301,7 +4300,7 @@ VendettaPotion: {
 }
 
 VigourousPotion: {
-	// DisplayName: Vigorous Potion
+	DisplayName: 活力药水
 	Tooltip: 短时间内大幅增加生命回复
 }
 
@@ -4320,7 +4319,7 @@ PZBag: {
 }
 
 RitSpirit: {
-	// DisplayName: Rite Spirit
+	DisplayName: 仪式灵魂
 	// Tooltip: ""
 }
 
@@ -4402,7 +4401,7 @@ DemonScroll: {
 }
 
 EaglecrestSpelltome: {
-	// DisplayName: Eaglecrest Spellscroll
+	DisplayName: 鹰冠魔咒
 	Tooltip:
 		'''
 		发出一道光，指向最近的沉眠石像
@@ -4650,7 +4649,7 @@ Rockslide: {
 	Lore:
 		'''
 		“国王特内布里斯所拥有的远古遗物。据说这本巨著记载了掌握心灵秘术的核心要义。
-		
+
 		国王特内布里斯在首都阿尔加思统治着厄尔隆，这是一座被
 		芸芸众生与贫瘠死寂之地拱卫的城市。据说这位国王对古远往事的了解无穷无尽。”
 		'''
@@ -4672,7 +4671,7 @@ SunshardGreatstaff: {
 }
 
 SunshardGreatstaff_Heavy: {
-	// DisplayName: Sunshard Greatstaff (Heavy Attunement)
+	DisplayName: 太阳裂片巨杖（重型共鸣）
 	/* Tooltip:
 		'''
 		Casts a burst of redemptive sparks
@@ -4682,7 +4681,7 @@ SunshardGreatstaff_Heavy: {
 }
 
 SunshardGreatstaff_Light: {
-	// DisplayName: Sunshard Greatstaff (Light Attunement)
+	DisplayName: 太阳裂片巨杖（轻型共鸣）
 	/* Tooltip:
 		'''
 		Casts a burst of redemptive sparks
@@ -4851,7 +4850,7 @@ Spellsong: {
 }
 
 Spellsong_Spirit: {
-	// DisplayName: Spellsong, Core of the West (Spirit Attunement)
+	DisplayName: 西陲之核，咒歌（灵魂共鸣）
 	/* Tooltip:
 		'''
 		Slashes emit {0} waves
@@ -4939,7 +4938,7 @@ CorruptedDoubleRifle: {
 }
 
 DAN: {
-	// DisplayName: D.A.N
+	DisplayName: D.A.N
 	/* Tooltip:
 		'''
 		Fires two blasts of bullets per use
@@ -5244,7 +5243,7 @@ SunInThePalm: {
 		'''
 		“应用了歼灭者热射线同款的突破性散热技术
 		不过它没有装在你的胸口，而是装在了掌心！就是这么简单！！
-		
+
 		警告：吉鲁斯不对强行使用/危险使用该产品的行为负责
 		使用时尽量远离自己”
 		'''
@@ -5487,7 +5486,7 @@ CantripStaff: {
 }
 
 CantripStaff_Blank: {
-	// DisplayName: Cantrip Staff (Blank Attunement)
+	DisplayName: 巫咒法杖（空白共鸣）
 	/* Tooltip:
 		'''
 		Casts a ball of magic
@@ -5497,7 +5496,7 @@ CantripStaff_Blank: {
 }
 
 CantripStaff_Cold: {
-	// DisplayName: Cantrip Staff (Cold Attunement)
+	DisplayName: 巫咒法杖（寒冷共鸣）
 	/* Tooltip:
 		'''
 		Casts a ball of magic
@@ -5507,7 +5506,7 @@ CantripStaff_Cold: {
 }
 
 CantripStaff_Life: {
-	// DisplayName: Cantrip Staff (Life Attunement)
+	DisplayName: 巫咒法杖（生命共鸣）
 	/* Tooltip:
 		'''
 		Casts a ball of magic
@@ -5602,7 +5601,7 @@ SoulScepter: {
 }
 
 SoulScepter_Mournful: {
-	// DisplayName: Soul Scepter (Mournful Attunement)
+	DisplayName: 灵魂节杖（悲痛共鸣）
 	/* Tooltip:
 		'''
 		'Her soul was not my target...'
@@ -5758,7 +5757,7 @@ NoblesHalberd: {
 }
 
 PureIronSword: {
-	// DisplayName: Iron Realm Broadsword
+	DisplayName: 钢铁联邦阔剑
 	Tooltip:
 		'''
 		挥舞时可格挡{0}弹幕
@@ -6400,7 +6399,7 @@ PrototypeSilverInactive: {
 }
 
 NewbMoundItem: {
-	// DisplayName: Fool's Mound
+	DisplayName: 傻瓜的土堆
 	// Tooltip: ""
 }
 
@@ -6421,11 +6420,6 @@ ShadePotsItem: {
 
 SkeletonRemains1_Special: {
 	DisplayName: 遗骸 (附有灵魂)
-	// Tooltip: ""
-}
-
-SkeletonRemains1: {
-	// DisplayName: 遗骸1
 	// Tooltip: ""
 }
 
@@ -6475,7 +6469,7 @@ IrradiatedMudWall: {
 }
 
 IrradiatedMud: {
-	// DisplayName: Irradiated Mud
+	DisplayName: 辐射泥
 	// Tooltip: ""
 }
 
@@ -6520,12 +6514,12 @@ EnterPlayground: {
 }
 
 NaturePickup: {
-	// DisplayName: Nature Boon
+	DisplayName: 自然恩惠
 	// Tooltip: ""
 }
 
 RowanTreeSummon_Berries: {
-	// DisplayName: Rowan Berries
+	DisplayName: 花楸树浆果
 	// Tooltip: ""
 }
 
@@ -6817,7 +6811,7 @@ OvergrownLabPlating2: {
 }
 
 CelestineDreamsong: {
-	// DisplayName: Celestine Dreamsong
+	DisplayName: 天青梦曲
 	/* Tooltip:
 		'''
 		Increases vision within the Soulless Caverns
@@ -6828,7 +6822,7 @@ CelestineDreamsong: {
 }
 
 MaskOfGrief: {
-	// DisplayName: Mask of Grief
+	DisplayName: 消沉假面
 	/* Tooltip:
 		'''
 		Decreases enemy aggro while in Soulless Caverns
@@ -6849,82 +6843,82 @@ SielukaivoShadowbinder: {
 }
 
 WallDatalog: {
-	// DisplayName: Data Log #466,110
+	DisplayName: 数据日志#466110
 	// Tooltip: ""
 }
 
 WallDatalog10: {
-	// DisplayName: Data Log #9,145,620
+	DisplayName: 数据日志#9145620
 	// Tooltip: ""
 }
 
 WallDatalog11: {
-	// DisplayName: Data Log #9,145,621
+	DisplayName: 数据日志#9145621
 	// Tooltip: ""
 }
 
 WallDatalog12: {
-	// DisplayName: Data Log #9,145,622
+	DisplayName: 数据日志#9145622
 	// Tooltip: ""
 }
 
 WallDatalog13: {
-	// DisplayName: Data Log #9,145,629
+	DisplayName: 数据日志#9145629
 	// Tooltip: ""
 }
 
 WallDatalog14: {
-	// DisplayName: Data Log #9,145,630
+	DisplayName: 数据日志#9145630
 	// Tooltip: ""
 }
 
 WallDatalog15: {
-	// DisplayName: Data Log #170,001,202
+	DisplayName: 数据日志#170001202
 	// Tooltip: ""
 }
 
 WallDatalog16: {
-	// DisplayName: Data Log #365,000,663
+	DisplayName: 数据日志#365000663
 	// Tooltip: ""
 }
 
 WallDatalog2: {
-	// DisplayName: Data Log #466,111
+	DisplayName: 数据日志#466111
 	// Tooltip: ""
 }
 
 WallDatalog3: {
-	// DisplayName: Data Log #933
+	DisplayName: 数据日志#933
 	// Tooltip: ""
 }
 
 WallDatalog4: {
-	// DisplayName: Data Log #184,999
+	DisplayName: 数据日志#184999
 	// Tooltip: ""
 }
 
 WallDatalog5: {
-	// DisplayName: Data Log #18,500
+	DisplayName: 数据日志#18500
 	// Tooltip: ""
 }
 
 WallDatalog6: {
-	// DisplayName: Data Log #2,042,280
+	DisplayName: 数据日志#2042280
 	// Tooltip: ""
 }
 
 WallDatalog7: {
-	// DisplayName: Data Log #2,042,281
+	DisplayName: 数据日志#2042281
 	// Tooltip: ""
 }
 
 WallDatalog8: {
-	// DisplayName: Data Log #5,385,431
+	DisplayName: 数据日志#5385431
 	// Tooltip: ""
 }
 
 WallDatalog9: {
-	// DisplayName: Data Log #8,022,208
+	DisplayName: 数据日志#8022208
 	// Tooltip: ""
 }
 
@@ -6934,42 +6928,42 @@ AbyssBloskus: {
 }
 
 AbyssStinger: {
-	// DisplayName: Abyss Stinger
+	DisplayName: 深渊蛰水母
 	// Tooltip: ""
 }
 
 AncientAlloy: {
-	// DisplayName: Ancient Alloy
+	DisplayName: 远古合金
 	// Tooltip: ""
 }
 
 Boulderslate: {
-	// DisplayName: Boulderslate
+	DisplayName: 石板鱼
 	// Tooltip: ""
 }
 
 ChakrogAngler: {
-	// DisplayName: Chakrog Angler
+	DisplayName: 查克罗格鮟鱇
 	// Tooltip: ""
 }
 
 EvergoldBar: {
-	// DisplayName: Evergold Bar
+	DisplayName: 亘金锭
 	// Tooltip: "'Eternal gold'"
 }
 
 EvergoldNautilus: {
-	// DisplayName: Evergold Nautilus
+	DisplayName: 亘金鹦鹉螺
 	// Tooltip: ""
 }
 
 EvergoldOre: {
-	// DisplayName: Evergold Nugget
+	DisplayName: 亘金块
 	// Tooltip: "'Eternal gold'"
 }
 
 GhostCrab: {
-	// DisplayName: Ghost Crab
+	DisplayName: 幽灵蟹
 	// Tooltip: ""
 }
 
@@ -6979,298 +6973,298 @@ LurkingKetred: {
 }
 
 ScorchingCoal: {
-	// DisplayName: Scorching Coal
+	DisplayName: 灼热煤炭
 	// Tooltip: Fuel for the Ancient Smeltery
 	// CountLine: Needed for smeltery: {0}
 }
 
 SlateShell: {
-	// DisplayName: Slate Shell
+	DisplayName: 石板螺
 	// Tooltip: Can be extractinated
 }
 
 StormShrimp: {
-	// DisplayName: Storm Shrimp
+	DisplayName: 风暴虾
 	// Tooltip: ""
 }
 
 SilverwoodChest: {
-	// DisplayName: Silverwood Chest
+	DisplayName: 银木箱
 	// Tooltip: ""
 }
 
 KingdomTorch: {
-	// DisplayName: Kingdom Torch
+	DisplayName: 王国火把
 	// Tooltip: ""
 }
 
 SilverwoodCampfire: {
-	// DisplayName: Silverwood Campfire
+	DisplayName: 银木篝火
 	// Tooltip: Life regen is increased when near a campfire
 }
 
 AngelStatueItem_SC: {
-	// DisplayName: Angel of the Depths Statue (Masked)
+	DisplayName: 深渊天使雕像（面具）
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 ShadeCampfire: {
-	// DisplayName: Shade Campfire
+	DisplayName: 堕影篝火
 	// Tooltip: Life regen is increased when near a campfire
 }
 
 ShadesteelLever: {
-	// DisplayName: Shadesteel Lift Lever
+	DisplayName: 堕影钢升降杆
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 AleHorn: {
-	// DisplayName: Silverwood Ale Horn
+	DisplayName: 银木酒角
 	// Tooltip: Makes you tipsy
 }
 
 AnvilLog: {
-	// DisplayName: Ancient Anvil
+	DisplayName: 远古铁砧
 	// Tooltip: Functions as a normal anvil
 }
 
 SilverwoodBarrel: {
-	// DisplayName: Silverwood Barrel
+	DisplayName: 银木桶
 	// Tooltip: ""
 }
 
 BrokenSilverwoodBarrel: {
-	// DisplayName: Broken Silverwood Barrel
+	DisplayName: 破银木桶
 	// Tooltip: ""
 }
 
 SilverwoodBathtub: {
-	// DisplayName: Silverwood Bathtub
+	DisplayName: 银木浴缸
 	// Tooltip: ""
 }
 
 SilverwoodBed: {
-	// DisplayName: Silverwood Bed
+	DisplayName: 银木床
 	// Tooltip: ""
 }
 
 SilverwoodBookcase: {
-	// DisplayName: Silverwood Bookcase
+	DisplayName: 银木书架
 	// Tooltip: ""
 }
 
 SilverwoodCandelabra: {
-	// DisplayName: Silverwood Candelabra
+	DisplayName: 银木烛台
 	// Tooltip: ""
 }
 
 SilverwoodCandle: {
-	// DisplayName: Silverwood Candle
+	DisplayName: 银木蜡烛
 	// Tooltip: ""
 }
 
 SilverwoodChair: {
-	// DisplayName: Silverwood Chair
+	DisplayName: 银木椅子
 	// Tooltip: ""
 }
 
 SilverwoodChandelier: {
-	// DisplayName: Silverwood Chandelier
+	DisplayName: 银木吊灯
 	// Tooltip: ""
 }
 
 SilverwoodClock: {
-	// DisplayName: Silverwood Clock
+	DisplayName: 银木钟
 	// Tooltip: ""
 }
 
 SilverwoodCrate: {
-	// DisplayName: Silverwood Crate
+	DisplayName: 银木匣
 	// Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
 SilverwoodCrateCoal: {
-	// DisplayName: Silverwood Coal Crate
+	DisplayName: 银木煤炭匣
 	// Tooltip: Filled with coal
 }
 
 SilverwoodCrateEvergold: {
-	// DisplayName: Silverwood Evergold Crate
+	DisplayName: 银木亘金匣
 	// Tooltip: Filled with evergold
 }
 
 SilverwoodCrateTNT: {
-	// DisplayName: Silverwood TNT Crate
+	DisplayName: 银木TNT匣
 	// Tooltip: Filled with dynamite
 }
 
 SilverwoodDoor: {
-	// DisplayName: Silverwood Door
+	DisplayName: 银木门
 	// Tooltip: ""
 }
 
 SilverwoodDresser: {
-	// DisplayName: Silverwood Dresser
+	DisplayName: 银木梳妆台
 	// Tooltip: ""
 }
 
 SilverwoodLamp: {
-	// DisplayName: Silverwood Lamp
+	DisplayName: 银木灯
 	// Tooltip: ""
 }
 
 SilverwoodLantern: {
-	// DisplayName: Silverwood Lantern
+	DisplayName: 银木灯笼
 	// Tooltip: ""
 }
 
 SilverwoodLongtable_End: {
-	// DisplayName: Silverwood Longtable (End)
+	DisplayName: 银木长桌（末端）
 	// Tooltip: ""
 }
 
 SilverwoodLongtable_Mid: {
-	// DisplayName: Silverwood Longtable (Middle)
+	DisplayName: 银木长桌（中部）
 	// Tooltip: ""
 }
 
 SilverwoodLongtable_Mid2: {
-	// DisplayName: Silverwood Longtable (Middle with Chair)
+	DisplayName: 银木长桌（中部，带椅子）
 	// Tooltip: ""
 }
 
 SilverwoodPew: {
-	// DisplayName: Silverwood Pew
+	DisplayName: 银木长椅
 	// Tooltip: ""
 }
 
 SilverwoodPiano: {
-	// DisplayName: Silverwood Piano
+	DisplayName: 银木钢琴
 	// Tooltip: ""
 }
 
 SilverwoodPlatform: {
-	// DisplayName: Silverwood Platform
+	DisplayName: 银木平台
 	// Tooltip: ""
 }
 
 SilverwoodSign: {
-	// DisplayName: Silverwood Danger Sign
+	DisplayName: 银木危险标牌
 	// Tooltip: ""
 }
 
 SilverwoodSink: {
-	// DisplayName: Silverwood Sink
+	DisplayName: 银木水槽
 	// Tooltip: ""
 }
 
 SilverwoodSofa: {
-	// DisplayName: Silverwood Sofa
+	DisplayName: 银木沙发
 	// Tooltip: ""
 }
 
 SilverwoodTable: {
-	// DisplayName: Silverwood Table
+	DisplayName: 银木桌子
 	// Tooltip: ""
 }
 
 SilverwoodToilet: {
-	// DisplayName: Silverwood Toilet
+	DisplayName: 银木马桶
 	// Tooltip: ""
 }
 
 SilverwoodWorkBench: {
-	// DisplayName: Silverwood Work Bench
+	DisplayName: 银木工作台
 	// Tooltip: ""
 }
 
 Silverwood: {
-	// DisplayName: Silverwood
+	DisplayName: 银木
 	// Tooltip: ""
 }
 
 CyberTeleporter: {
-	// DisplayName: Cyber Teleporter
+	DisplayName: 赛博传送器
 	// Tooltip: Transports you to Deep Space
 }
 
 KSBattlestation: {
-	// DisplayName: Observatory Station
+	DisplayName: 观测站
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 PaleBrittlecap: {
-	// DisplayName: Pale Brittlecap
+	DisplayName: 苍白脆盖菇
 	// Tooltip: ""
 }
 
 PaleBrittlecap2: {
-	// DisplayName: Pale Brittlecap (Big)
+	DisplayName: 苍白脆盖菇（大）
 	// Tooltip: ""
 }
 
 ToxicAngel: {
-	// DisplayName: Toxic Angel
+	DisplayName: 毒天使
 	// Tooltip: ""
 }
 
 ToxicAngel2: {
-	// DisplayName: Purified Toxic Angel
+	DisplayName: 被净化的毒天使
 	// Tooltip: "'Tastes like jelly'"
 }
 
 AncientAlloyBrick: {
-	// DisplayName: Ancient Alloy Brick
+	DisplayName: 远古合金砖
 	// Tooltip: ""
 }
 
 AncientAlloyPipe: {
-	// DisplayName: Ancient Alloy Pipe
+	DisplayName: 远古合金管
 	// Tooltip: ""
 }
 
 AncientChain: {
-	// DisplayName: Ancient Chain
+	DisplayName: 远古链条
 	// Tooltip: ""
 }
 
 AncientChainSolid: {
-	// DisplayName: Ancient Chain (Solid)
+	DisplayName: 远古链条（坚固）
 	// Tooltip: ""
 }
 
 EvergoldBrick: {
-	// DisplayName: Evergold Brick
+	DisplayName: 亘金砖
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 EvergoldChain: {
-	// DisplayName: Evergold Chain
+	DisplayName: 亘金链条
 	// Tooltip: ""
 }
 
 EvergoldChainSolid: {
-	// DisplayName: Evergold Chain (Solid)
+	DisplayName: 亘金链条（坚固）
 	// Tooltip: ""
 }
 
 ShinkiteBrickOrnateWall: {
-	// DisplayName: Ornate Shinkite Brick Wall
+	DisplayName: 华丽绯红钢砖墙
 	// Tooltip: ""
 }
 
 SilverwoodBeam: {
-	// DisplayName: Silverwood Beam
+	DisplayName: 银木梁
 	// Tooltip: ""
 }
 
 SpaceSubSpawner: {
-	// DisplayName: Placeholder Deep Space Sender of DOOM!!!
+	DisplayName: 占位：毁灭版深空投放装置！！
 	// Tooltip: It reads - [c/b8eff5:'SPAAAAAAAAAAAAAAAAAAAAAAAAAACE']
 }
 
 VesselPickaxeAxe: {
-	// DisplayName: Vessel Pickaxe Axe
+	DisplayName: 容器镐斧
 	/* Tooltip:
 		'''
 		Hitting an enemy will make them bleed heavily for a long period of time
@@ -7279,17 +7273,17 @@ VesselPickaxeAxe: {
 }
 
 VesselSmasher: {
-	// DisplayName: Vessel Smasher
+	DisplayName: 容器粉碎者
 	// Tooltip: Smashing an enemy will make it take 10% more damage for 5 seconds
 }
 
 ManiacsLantern: {
-	// DisplayName: Maniac's Lantern
+	DisplayName: 狂人提灯
 	// Tooltip: When held, creates an invisible force that repels soulless enemies away from you
 }
 
 AbyssalSmoothie: {
-	// DisplayName: Abyssal Smoothie
+	DisplayName: 深渊思慕雪
 	/* Tooltip:
 		'''
 		Massive improvements to all stats
@@ -7299,7 +7293,7 @@ AbyssalSmoothie: {
 }
 
 AncientMushroomSoup: {
-	// DisplayName: Ancient Mushroom Soup
+	DisplayName: 远古蘑菇汤
 	/* Tooltip:
 		'''
 		Massive improvements to all stats
@@ -7308,7 +7302,7 @@ AncientMushroomSoup: {
 }
 
 ChakrogAnglerPotion: {
-	// DisplayName: Angler Potion
+	DisplayName: 鮟鱇药水
 	/* Tooltip:
 		'''
 		You emit bright light while submerged
@@ -7318,7 +7312,7 @@ ChakrogAnglerPotion: {
 }
 
 ClockworkOrange: {
-	// DisplayName: Clockwork Orange
+	DisplayName: 发条橙
 	/* Tooltip:
 		'''
 		{$CommonItemTooltip.MajorStats}
@@ -7327,7 +7321,7 @@ ClockworkOrange: {
 }
 
 CookedBoulderslate: {
-	// DisplayName: Cooked Boulderslate
+	DisplayName: 熟石板鱼
 	/* Tooltip:
 		'''
 		{$CommonItemTooltip.MajorStats}
@@ -7336,7 +7330,7 @@ CookedBoulderslate: {
 }
 
 DeepDwellDish: {
-	// DisplayName: Deep Dwell Dish
+	DisplayName: 一碟深栖鱼
 	/* Tooltip:
 		'''
 		{$CommonItemTooltip.MediumStats}
@@ -7345,7 +7339,7 @@ DeepDwellDish: {
 }
 
 DreambinderElixir: {
-	// DisplayName: Dreambinder Elixir
+	DisplayName: 缚梦灵药
 	/* Tooltip:
 		'''
 		Increases length of invincibility after taking damage
@@ -7355,12 +7349,12 @@ DreambinderElixir: {
 }
 
 DreambinderElixirPlaceable: {
-	// DisplayName: Dreambinder Elixir (Placeable)
+	DisplayName: 缚梦灵药（可放置）
 	// Tooltip: ""
 }
 
 EvergoldSoup: {
-	// DisplayName: Evergold Soup
+	DisplayName: 亘金汤
 	/* Tooltip:
 		'''
 		Massive improvements to all stats
@@ -7369,7 +7363,7 @@ EvergoldSoup: {
 }
 
 InsulatiumPotion: {
-	// DisplayName: Insulatium Potion
+	DisplayName: 绝缘药水
 	/* Tooltip:
 		'''
 		Provides immunity to the Electrified debuff
@@ -7378,22 +7372,22 @@ InsulatiumPotion: {
 }
 
 LurkingKetredPotion: {
-	// DisplayName: Shadevision Potion
+	DisplayName: 堕影视界药水
 	// Tooltip: Clears the haze of the Soulless Caverns
 }
 
 PrisonGateKey: {
-	// DisplayName: Prison Gate Key
+	DisplayName: 监狱大门钥匙
 	// Tooltip: Unlocks gates in the Soulless Prison
 }
 
 PrisonGateKey2: {
-	// DisplayName: Reinforced Prison Gate Key
+	DisplayName: 加固监狱大门钥匙
 	// Tooltip: Unlocks reinforced gates in the Soulless Prison
 }
 
 SoulScroll: {
-	// DisplayName: Soul Scroll
+	DisplayName: 灵魂卷轴
 	/* Tooltip:
 		'''
 		Converts all soulless enemies on screen into a normal lost soul
@@ -7403,7 +7397,7 @@ SoulScroll: {
 }
 
 StatuetteOfFaith: {
-	// DisplayName: Statuette of Faith
+	DisplayName: 小神像
 	/* Tooltip:
 		'''
 		Temporarily creates a large Celestine Dreamsong aura around the location of use
@@ -7413,12 +7407,12 @@ StatuetteOfFaith: {
 }
 
 WardensKey: {
-	// DisplayName: Warden's Key
+	DisplayName: 典狱长的钥匙
 	// Tooltip: Used to open a gate in the temple
 }
 
 SongOfTheAbyss: {
-	// DisplayName: Song of the Abyss
+	DisplayName: 深渊之歌
 	/* Tooltip:
 		'''
 		Plays a sorrowful tune
@@ -7427,7 +7421,7 @@ SongOfTheAbyss: {
 }
 
 VesselShadestaff: {
-	// DisplayName: Vessel Shadestaff
+	DisplayName: 容器影杖
 	/* Tooltip:
 		'''
 		Hold left-click to summon Shadesouls that float around the user
@@ -7436,7 +7430,7 @@ VesselShadestaff: {
 }
 
 CageFlail: {
-	// DisplayName: Cage Crusher
+	DisplayName: 囚笼碎击者
 	/* Tooltip:
 		'''
 		Hitting an enemy once per use will cause echos to appear and fight for you
@@ -7446,7 +7440,7 @@ CageFlail: {
 }
 
 DaggerOfOathkeeper: {
-	// DisplayName: Dagger of the Oathkeeper
+	DisplayName: 捍誓者匕首
 	/* Tooltip:
 		'''
 		Inflicts soulless
@@ -7456,12 +7450,12 @@ DaggerOfOathkeeper: {
 }
 
 DarkStar: {
-	// DisplayName: Dark Star
+	DisplayName: 暗星
 	// Tooltip: ""
 }
 
 LightOfTheAbyss: {
-	// DisplayName: Light of the Abyss
+	DisplayName: 深渊之光
 	/* Tooltip:
 		'''
 		Striking foes ignites them with a powerful stacking fire debuff indicated by candlelight above the user's head
@@ -7471,7 +7465,7 @@ LightOfTheAbyss: {
 }
 
 VesselShadescythe: {
-	// DisplayName: Vessel Shadescythe
+	DisplayName: 容器影镰
 	/* Tooltip:
 		'''
 		Inflicts soulless
@@ -7482,7 +7476,7 @@ VesselShadescythe: {
 }
 
 VesselDagger: {
-	// DisplayName: Vessel Dagger
+	DisplayName: 容器飞刀
 	/* Tooltip:
 		'''
 		Daggers burst into candle light after a small distance
@@ -7491,7 +7485,7 @@ VesselDagger: {
 }
 
 SlumberEel: {
-	// DisplayName: Slumber Eel
+	DisplayName: 瞌睡鳗
 	/* Tooltip:
 		'''
 		25 summon tag damage
@@ -7507,7 +7501,7 @@ SoADevelopment: {
 }
 
 ShadePortcullis2: {
-	// DisplayName: Reinforced Shade Portcullis
+	DisplayName: 加固堕影闸门
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
@@ -7517,57 +7511,57 @@ ShadestoneMirrorSpecial: {
 }
 
 StalkerGate: {
-	// DisplayName: Handyman Gate
+	DisplayName: 手刈人闸门
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 SilverwoodMinecartCoal: {
-	// DisplayName: Silverwood Minecart (Scorched Coal)
+	DisplayName: 银木矿车（灼热煤炭）
 	// Tooltip: ""
 }
 
 SilverwoodMinecartEvergold: {
-	// DisplayName: Silverwood Minecart (Evergold Ore)
+	DisplayName: 银木矿车（亘金矿）
 	// Tooltip: ""
 }
 
 SilverwoodMinecartItem: {
-	// DisplayName: Silverwood Minecart
+	DisplayName: 银木矿车
 	// Tooltip: ""
 }
 
 VesselChamber: {
-	// DisplayName: Vessel Chamber
+	DisplayName: 容器腔
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 SoullessRemains: {
-	// DisplayName: Soulless Remains
+	DisplayName: 失魂遗骸
 	// Tooltip: Gives Prison Gate Key
 }
 
 SoullessRemains2: {
-	// DisplayName: Soulless Remains (Reinforced Gate Key)
+	DisplayName: 失魂遗骸（加固大门钥匙）
 	// Tooltip: Gives Reinforced Prison Gate Key
 }
 
 KeepHook: {
-	// DisplayName: Keep Hook
+	DisplayName: 主堡钩
 	// Tooltip: Works in the Ruined Keep
 }
 
 JoesBoots: {
-	// DisplayName: Joe's Bardic Pants
+	DisplayName: 乔的吟游诗人裤子
 	// Tooltip: ""
 }
 
 JoesHat: {
-	// DisplayName: Joe's Feathered Fedora
+	DisplayName: 乔的羽毛软帽
 	// Tooltip: ""
 }
 
 JoesShirt: {
-	// DisplayName: Joe's Bardic Shirt
+	DisplayName: 乔的吟游诗人衬衫
 	// Tooltip: ""
 }
 
@@ -7577,202 +7571,202 @@ WardenMask: {
 }
 
 CeilingBrazier: {
-	// DisplayName: Ceiling Brazier
+	DisplayName: 吊顶火盆
 	// Tooltip: ""
 }
 
 GroundBrazier: {
-	// DisplayName: Ground Brazier
+	DisplayName: 落地火盆
 	// Tooltip: ""
 }
 
 SmallKeepBanner: {
-	// DisplayName: Small Keep Banner
+	DisplayName: 小型主堡旗
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 WallBrazier: {
-	// DisplayName: Wall Brazier
+	DisplayName: 壁挂火盆
 	// Tooltip: ""
 }
 
 AncientSlate: {
-	// DisplayName: Ancient Slate
+	DisplayName: 远古板岩
 	// Tooltip: ""
 }
 
 AncientSlateBeam: {
-	// DisplayName: Ancient Slate Beam
+	DisplayName: 远古板岩梁
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 AncientSlateBeamWall: {
-	// DisplayName: Ancient Slate Beam Wall
+	DisplayName: 远古板岩梁墙
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 AncientSlateBrick: {
-	// DisplayName: Ancient Slate Brick
+	DisplayName: 远古板岩砖
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 AncientSlateBrickWall: {
-	// DisplayName: Ancient Slate Brick Wall
+	DisplayName: 远古板岩砖墙
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 AncientSlatePillar: {
-	// DisplayName: Ancient Slate Pillar
+	DisplayName: 远古板岩柱
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 AncientSlatePillarWall: {
-	// DisplayName: Ancient Slate Pillar Wall
+	DisplayName: 远古板岩柱墙
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 AncientSlateWall: {
-	// DisplayName: Ancient Slate Wall
+	DisplayName: 远古板岩墙
 	// Tooltip: ""
 }
 
 AncientSpike: {
-	// DisplayName: Ancient Spike
+	DisplayName: 远古尖刺
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 GildedSlateBrick: {
-	// DisplayName: Gilded Ancient Slate Brick
+	DisplayName: 镀金远古板岩砖
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 KeepAncientSlab: {
-	// DisplayName: Ancient Keep Slab
+	DisplayName: 远古主堡石板
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 KeepAncientSlabWall: {
-	// DisplayName: Ancient Keep Slab Wall
+	DisplayName: 远古主堡石板墙
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 LivingSilverwoodWall: {
-	// DisplayName: Living Silverwood Wall
+	DisplayName: 生命银木墙
 	// Tooltip: ""
 }
 
 MagmaSlate: {
-	// DisplayName: Ancient Magma Slate
+	DisplayName: 远古岩浆板岩
 	// Tooltip: ""
 }
 
 OvergrownAncientSlateBeam: {
-	// DisplayName: Overgrown Ancient Slate Beam
+	DisplayName: 杂草丛生的远古板岩梁
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 OvergrownAncientSlateBrick: {
-	// DisplayName: Overgrown Ancient Slate Brick
+	DisplayName: 杂草丛生的远古板岩砖
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 SilverwoodFloorboard: {
-	// DisplayName: Silverwood Floorboard
+	DisplayName: 银木地板
 	// Tooltip: ""
 }
 
 SilverwoodLeafWall: {
-	// DisplayName: Living Silverwood Leaf Wall
+	DisplayName: 生命银木树叶墙
 	// Tooltip: ""
 }
 
 KeepGateKeys: {
-	// DisplayName: Keep Key
+	DisplayName: 主堡钥匙
 	// Tooltip: Used to open a gate to the Keep
 }
 
 LivingSilverwoodLeafWand: {
-	// DisplayName: Silverwood Leaf Wand
+	DisplayName: 银木树叶魔棒
 	// Tooltip: Places silverwood leaves
 }
 
 LivingSilverwoodWand: {
-	// DisplayName: Living Silverwood Wand
+	DisplayName: 生命银木魔棒
 	// Tooltip: Places living silverwood
 }
 
 LivingSilverwoodWand2: {
-	// DisplayName: Living Twisted Silverwood Wand
+	DisplayName: 扭曲生命银木魔棒
 	// Tooltip: Places living twisted silverwood
 }
 
 CoalPileItem: {
-	// DisplayName: Scorching Coal Pile
+	DisplayName: 炽热煤炭堆
 	// Tooltip: ""
 }
 
 GiantEvergoldChainItem: {
-	// DisplayName: Giant Evergold Chain
+	DisplayName: 巨型亘金链条
 	// Tooltip: ""
 }
 
 LucernaItem: {
-	// DisplayName: Lucerna
+	DisplayName: 露塞尔娜灯
 	// Tooltip: ""
 }
 
 AncientLushDirt: {
-	// DisplayName: Rich Ancient Dirt
+	DisplayName: 肥沃远古土块
 	// Tooltip: ""
 }
 
 AncientMural: {
-	// DisplayName: Ancient Mural
+	DisplayName: 远古壁画
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 AncientPortalFrame: {
-	// DisplayName: Ancient Gateway Frame
+	DisplayName: 远古传送门框
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 AncientSarcophagus: {
-	// DisplayName: Ancient Slate Sarcophagus
+	DisplayName: 远古板岩石棺
 	// Tooltip: ""
 }
 
 AngelStatueItem_RK: {
-	// DisplayName: Angel of the Depths Statue
+	DisplayName: 深渊天使雕像
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 BannerDelta: {
-	// DisplayName: Keep Banner (Delta)
+	DisplayName: 主堡旗（德尔塔）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerFool: {
-	// DisplayName: Keep Banner (Dylith)
+	DisplayName: 主堡旗（迪利斯）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerForge: {
-	// DisplayName: Keep Banner (Forge)
+	DisplayName: 主堡旗（锻造）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerSword: {
-	// DisplayName: Keep Banner (Sword)
+	DisplayName: 主堡旗（剑）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerTattered: {
-	// DisplayName: Tattered Keep Banner
+	DisplayName: 残破的主堡旗
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 AncientAlloyFence: {
-	// DisplayName: Ancient Alloy Fence
+	DisplayName: 远古合金栅栏
 	// Tooltip: ""
 }
 
@@ -7782,27 +7776,27 @@ WardenTrophy: {
 }
 
 AncientAlloyGateItem: {
-	// DisplayName: Ancient Alloy Gate
+	DisplayName: 远古合金大门
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 AncientAxeTrap: {
-	// DisplayName: Ancient Axe Trap
+	DisplayName: 远古斧头陷阱
 	// Tooltip: Can be hammered to change length
 }
 
 AncientBallTrap: {
-	// DisplayName: Ancient Spike Ball Trap
+	DisplayName: 远古尖球陷阱
 	// Tooltip: ""
 }
 
 AncientDartTrap: {
-	// DisplayName: Ancient Dart Trap
+	DisplayName: 远古飞镖陷阱
 	// Tooltip: ""
 }
 
 AncientSpearTrap: {
-	// DisplayName: Ancient Spear Trap
+	DisplayName: 远古长矛陷阱
 	// Tooltip: ""
 }
 
@@ -7847,27 +7841,27 @@ AncientStatue_Knight: {
 }
 
 EvergoldCogTrap: {
-	// DisplayName: Evergold Cog Trap
+	DisplayName: 亘金齿轮陷阱
 	// Tooltip: Will activate when a player is nearby or by wire
 }
 
 KeepThrone: {
-	// DisplayName: Ancient Keep Throne
+	DisplayName: 远古主堡王座
 	// Tooltip: ""
 }
 
 KeepThrone2: {
-	// DisplayName: Ancient Keep Throne
+	DisplayName: 远古主堡王座
 	// Tooltip: ""
 }
 
 AncientSmeltery: {
-	// DisplayName: Ancient Smeltery
+	DisplayName: 远古冶炼炉
 	// Tooltip: Used for smelting evergold nuggets
 }
 
 ArenaRubble: {
-	// DisplayName: Arena Rubble
+	DisplayName: 竞技场碎石
 	/* Tooltip:
 		'''
 		Visible when Ancient Automaton is active
@@ -7876,102 +7870,102 @@ ArenaRubble: {
 }
 
 BuzzsawBigStationary: {
-	// DisplayName: Big Ancient Buzzsaw
+	DisplayName: 大型远古圆锯
 	// Tooltip: ""
 }
 
 BuzzsawSmallStationary: {
-	// DisplayName: Small Ancient Buzzsaw
+	DisplayName: 小型远古圆锯
 	// Tooltip: ""
 }
 
 DeadAutomaton: {
-	// DisplayName: Broken Automaton
+	DisplayName: 破损的自动机
 	// Tooltip: ""
 }
 
 DeadAutomaton_Big: {
-	// DisplayName: Deactivated Giant Automaton
+	DisplayName: 停用的巨型自动机
 	// Tooltip: ""
 }
 
 DeadAutomaton_Body: {
-	// DisplayName: Broken Automaton Body
+	DisplayName: 破损的自动机身体
 	// Tooltip: ""
 }
 
 DeadAutomaton_Drill: {
-	// DisplayName: Broken Automaton Drill
+	DisplayName: 破损的自动机钻头
 	// Tooltip: ""
 }
 
 EvergoldCogBig: {
-	// DisplayName: Big Evergold Cog
+	DisplayName: 大型亘金齿轮
 	// Tooltip: ""
 }
 
 EvergoldCogGiant: {
-	// DisplayName: Giant Evergold Cog
+	DisplayName: 巨型亘金齿轮
 	// Tooltip: ""
 }
 
 EvergoldCogMedium: {
-	// DisplayName: Medium Evergold Cog
+	DisplayName: 中型亘金齿轮
 	// Tooltip: ""
 }
 
 EvergoldCogSmall: {
-	// DisplayName: Small Evergold Cog
+	DisplayName: 小型亘金齿轮
 	// Tooltip: ""
 }
 
 GiantKeepGate: {
-	// DisplayName: Keep Gate
+	DisplayName: 主堡大门
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 HangingAutomaton: {
-	// DisplayName: Hanging Automaton Body
+	DisplayName: 悬挂的自动机身体
 	// Tooltip: ""
 }
 
 HangingAutomaton2: {
-	// DisplayName: Hanging Automaton Drill
+	DisplayName: 悬挂的自动机钻头
 	// Tooltip: ""
 }
 
 KeepGrappleTablet: {
-	// DisplayName: Stone Tablet (Grapple)
+	DisplayName: 石牌（钩爪）
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 KeepSwordTablet: {
-	// DisplayName: Stone Tablet (Sword)
+	DisplayName: 石牌（剑）
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 KeepVault: {
-	// DisplayName: Keep Vault Door
+	DisplayName: 主堡保险库门
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 StoneTablet: {
-	// DisplayName: Stone Tablet
+	DisplayName: 石牌
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 TempleGate: {
-	// DisplayName: Ruined Temple Gate
+	DisplayName: 损坏的神庙大门
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 TempleGate2: {
-	// DisplayName: Ruined Temple Gate (Alt)
+	DisplayName: 损坏的神庙大门（变体）
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 JoeSkele: {
-	// DisplayName: Skeleton Joe
+	DisplayName: 骷髅乔
 	/* Tooltip:
 		'''
 		Gives Joe's Banjo and vanity
@@ -8000,12 +7994,12 @@ TestWallItem2: {
 }
 
 ShadestoneCandleGate: {
-	// DisplayName: Shadestone Candle Gate
+	DisplayName: 堕影石蜡烛大门
 	// Tooltip: ""
 }
 
 CavalryLance: {
-	// DisplayName: Cavalry Lance
+	DisplayName: 骑兵长矛
 	/* Tooltip:
 		'''
 		Build momentum to increase attack power
@@ -8035,32 +8029,32 @@ HangingNightshade: {
 }
 
 LaughingMaskBanner: {
-	// DisplayName: Laughing Mask Banner
+	DisplayName: 笑面旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.LaughingMaskBig.DisplayName}"
 }
 
 SoullessAssassinBanner: {
-	// DisplayName: Soulless Assassin Banner
+	DisplayName: 失魂刺客旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.SoullessAssassin.DisplayName}"
 }
 
 SoullessDuelistBanner: {
-	// DisplayName: Soulless Duelist Banner
+	DisplayName: 失魂决斗者旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.SoullessDuelist.DisplayName}"
 }
 
 SoullessMarionetteBanner: {
-	// DisplayName: Soulless Marionette Banner
+	DisplayName: 失魂提线木偶旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.SoullessMarionette_Doll.DisplayName}"
 }
 
 SoullessWandererBanner: {
-	// DisplayName: Soulless Wanderer Banner
+	DisplayName: 失魂游荡者旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.SoullessWanderer.DisplayName}"
 }
 
 Groundcherry: {
-	// DisplayName: Groundcherry
+	DisplayName: 灯笼果
 	/* Tooltip:
 		'''
 		{$CommonItemTooltip.MajorStats}
@@ -8069,7 +8063,7 @@ Groundcherry: {
 }
 
 TreeOfLife: {
-	// DisplayName: Tree of Life
+	DisplayName: 生命之树
 	// Tooltip: ""
 }
 
@@ -8129,54 +8123,54 @@ SpringtrapLegs: {
 }
 
 EerieSash: {
-	// DisplayName: Eerie Sash
+	DisplayName: 诡异腰带
 	// Tooltip: The number of uses decreases based on your current Spirit Level
 	// SpecialTooltip: Every [c/D2BCFF:{0}] sacrificial knife hit releases a small number of spirits
 }
 
 SpiritMonocle: {
-	// DisplayName: Spirit Monocle
+	DisplayName: 灵魂单片镜
 	// Tooltip: Increases ritual critical strike chance based on your current Spirit Level
 	// SpecialTooltip: "[c/D2BCFF:{0}%] increased ritual critical strike chance"
 }
 
 SoulSoldierChestplate: {
-	// DisplayName: Soul Soldier Chestplate
+	DisplayName: 灵魂战士胸甲
 	// Tooltip: 4% increased spirit extraction scale
 }
 
 SoulSoldierGreaves: {
-	// DisplayName: Soul Soldier Greaves
+	DisplayName: 灵魂战士护胫
 	// Tooltip: ""
 }
 
 SoulSoldierHelmet: {
-	// DisplayName: Soul Soldier Helmet
+	DisplayName: 灵魂战士头盔
 	// Tooltip: 4% increased spirit extraction scale
 }
 
 BlackholeHamaxe: {
-	// DisplayName: Blackhole Hamaxe
+	DisplayName: 黑洞锤斧
 	// Tooltip: ""
 }
 
 BlackholePickaxe: {
-	// DisplayName: Blackhole Pickaxe
+	DisplayName: 黑洞镐
 	// Tooltip: ""
 }
 
 UnholyBladeFragment: {
-	// DisplayName: Unholy Blade Fragment
+	DisplayName: 不洁剑刃碎片
 	// Tooltip: "'A piece of a demonic weapon...'"
 }
 
 UnholyHiltFragment: {
-	// DisplayName: Unholy Hilt Fragment
+	DisplayName: 不洁剑柄碎片
 	// Tooltip: "'A piece of a demonic weapon...'"
 }
 
 Godslayer: {
-	// DisplayName: Godslayer, Oath of Worship
+	DisplayName: 崇奉誓约之剑，弑神
 	/* Tooltip:
 		'''
 		Striking enemies will knock you into the air, left-clicking in this state will do a thrust towards the cursor
@@ -8194,7 +8188,7 @@ Godslayer: {
 }
 
 HeavenlyTouch: {
-	// DisplayName: Heavenly Touch
+	DisplayName: 天堂之触
 	/* Tooltip:
 		'''
 		Holding left-click will focus heavenly beams onto the cursor point
@@ -8214,7 +8208,7 @@ PulseBlade: {
 }
 
 ClockworkDrillSpear: {
-	// DisplayName: Cogwork Drill Spear
+	DisplayName: 发条钻矛
 	/* Tooltip:
 		'''
 		Hold the drill's head inside tiles or enemies to build pressure
@@ -8224,92 +8218,92 @@ ClockworkDrillSpear: {
 }
 
 BloodCrystal_Large: {
-	// DisplayName: Blood Crystal (Large)
+	DisplayName: 血晶（大型）
 	// Tooltip: ""
 }
 
 BloodCrystal_LargeC: {
-	// DisplayName: Blood Crystal (Large, Ceiling)
+	DisplayName: 血晶（大型，天花板）
 	// Tooltip: ""
 }
 
 BloodCrystal_Medium: {
-	// DisplayName: Blood Crystal (Medium)
+	DisplayName: 血晶（中型）
 	// Tooltip: ""
 }
 
 BloodCrystal_MediumC: {
-	// DisplayName: Blood Crystal (Medium, Ceiling)
+	DisplayName: 血晶（中型，天花板）
 	// Tooltip: ""
 }
 
 BloodCrystal_Small: {
-	// DisplayName: Blood Crystal (Small)
+	DisplayName: 血晶（小型）
 	// Tooltip: ""
 }
 
 BloodCrystal_Small2: {
-	// DisplayName: Blood Crystal (Small Alt)
+	DisplayName: 血晶（小型，变体）
 	// Tooltip: ""
 }
 
 BloodCrystal_Small2C: {
-	// DisplayName: Blood Crystal (Small Alt, Ceiling)
+	DisplayName: 血晶（小型，变体，天花板）
 	// Tooltip: ""
 }
 
 BloodCrystal_SmallC: {
-	// DisplayName: Blood Crystal (Small, Ceiling)
+	DisplayName: 血晶（小型，天花板）
 	// Tooltip: ""
 }
 
 BloodCrystal_Solid: {
-	// DisplayName: Blood Crystal (Solid)
+	DisplayName: 血晶（坚固）
 	// Tooltip: ""
 }
 
 BloodCrystal_Solid2: {
-	// DisplayName: Blood Crystal (Solid 2)
+	DisplayName: 血晶（坚固2）
 	// Tooltip: ""
 }
 
 KingsRemains: {
-	// DisplayName: King Gareth's Remains
+	DisplayName: 国王加雷斯的遗体
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 MurotanCorpse: {
-	// DisplayName: Murotan Corpse
+	DisplayName: 穆罗坦的尸体
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 AutomatonDrill: {
-	// DisplayName: Automaton Drill
+	DisplayName: 自动机钻头
 	// Tooltip: Can mine Ancient Slate and Shadestone
 }
 
 BlackholeDrill: {
-	// DisplayName: Blackhole Drill
+	DisplayName: 黑洞钻
 	// Tooltip: ""
 }
 
 EvergoldPotsItem1: {
-	// DisplayName: Gilded Slate Pot
+	DisplayName: 镀金板岩罐
 	// Tooltip: 1x2
 }
 
 EvergoldPotsItem2: {
-	// DisplayName: Gilded Slate Pot
+	DisplayName: 镀金板岩罐
 	// Tooltip: 2x2
 }
 
 EvergoldUrn: {
-	// DisplayName: Gilded Slate Urn
+	DisplayName: 镀金板岩瓮
 	// Tooltip: ""
 }
 
 EpidotraMap: {
-	// DisplayName: Epidotra Map
+	DisplayName: 埃庇多特地图
 	/* Tooltip:
 		'''
 		Right-click to see the world map
@@ -8319,17 +8313,17 @@ EpidotraMap: {
 }
 
 AngelStatueItem_Broken: {
-	// DisplayName: Angel of the Depths Statue (Broken)
+	DisplayName: 深渊天使雕像（破损）
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 MurotanHelmet: {
-	// DisplayName: Murotan's Horned Helm
+	DisplayName: 穆罗坦的角盔
 	// Tooltip: ""
 }
 
 Lightstrike: {
-	// DisplayName: Lightstrike
+	DisplayName: 光辉突刺
 	/* Tooltip:
 		'''
 		Inflicts Broken Armor, piercing through Guard Points
@@ -8340,7 +8334,7 @@ Lightstrike: {
 }
 
 ClockworkShotgun: {
-	// DisplayName: Clockwork Shotgun
+	DisplayName: 发条霰弹枪
 	/* Tooltip:
 		'''
 		Hold left-click to fire a grapple that latches to enemies, dragging the user along
@@ -8360,7 +8354,7 @@ Twinklestar: {
 }
 
 BladeOfDawn: {
-	// DisplayName: Blade of Dawn
+	DisplayName: 晨曦之锋
 	/* Tooltip:
 		'''
 		The first swing conjures lingering Dawning Needles
@@ -8375,12 +8369,12 @@ BladeOfDawn: {
 }
 
 StoneTabletMines: {
-	// DisplayName: Stone Tablet
+	DisplayName: 石牌
 	// Tooltip: Left-click to read the contents
 }
 
 BloodskullRemains: {
-	// DisplayName: Blood Skeleton Remains
+	DisplayName: 血骷髅遗体
 	// Tooltip: ""
 }
 
@@ -8390,12 +8384,12 @@ XeniumGrenadeCannon: {
 }
 
 EvergoldBullet: {
-	// DisplayName: Evergold Bullet
+	DisplayName: 亘金弹
 	// Tooltip: Sticks into enemies and shatters when hit by another Evergold Bullet
 }
 
 EvergoldPistol: {
-	// DisplayName: Jasmine
+	DisplayName: 茉莉
 	/* Tooltip:
 		'''
 		Converts bullets into Evergold Bullets
@@ -8409,7 +8403,7 @@ WardenShackle: {
 }
 
 StaffOfShadows: {
-	// DisplayName: Staff of Shadows
+	DisplayName: 阴影法杖
 	/* Tooltip:
 		'''
 		Summons a small shadow form that feeds off of enemies, gradually gaining a shadowy body
@@ -8433,7 +8427,7 @@ PetrifiedWoodBow: {
 }
 
 HikariteAlloy: {
-	// DisplayName: Hikarite Alloy
+	DisplayName: 璨钢合金
 	// Tooltip: ""
 	/* Lore:
 		'''
@@ -8444,17 +8438,17 @@ HikariteAlloy: {
 }
 
 Shinkite: {
-	// DisplayName: Shinkite
+	DisplayName: 绯红钢
 	// Tooltip: ""
 }
 
 UnrefinedShinkite: {
-	// DisplayName: Unrefined Shinkite
+	DisplayName: 未精炼的绯红钢
 	// Tooltip: ""
 }
 
 UndownerAbility: {
-	// DisplayName: Ability Undowner
+	DisplayName: 能力关闭装置
 	/* Tooltip:
 		'''
 		Disables all Abilities from Redemption
@@ -8463,22 +8457,22 @@ UndownerAbility: {
 }
 
 KingChickenMask: {
-	// DisplayName: King Chicken Mask
+	DisplayName: 鸡王面具
 	// Tooltip: ... Uh...
 }
 
 CreationDrill: {
-	// DisplayName: Creation Drill
+	DisplayName: 创世钻
 	// Tooltip: ""
 }
 
 CreationHamaxe: {
-	// DisplayName: Creation Hamaxe
+	DisplayName: 创世锤斧
 	// Tooltip: ""
 }
 
 CreationPickaxe: {
-	// DisplayName: Creation Pickaxe
+	DisplayName: 创世镐斧
 	// Tooltip: ""
 }
 
@@ -8488,7 +8482,7 @@ AncientAutomatonRelic: {
 }
 
 EmeraldOpus: {
-	// DisplayName: Emerald Opus
+	DisplayName: 翡翠巨著
 	/* Tooltip:
 		'''
 		Left-click fires a quick barrage of emerald shards
@@ -8498,7 +8492,7 @@ EmeraldOpus: {
 }
 
 KingsEmeraldGreatblade: {
-	// DisplayName: King's Emerald Greatblade
+	DisplayName: 国王的翡翠巨剑
 	/* Tooltip:
 		'''
 		Hold left-click after a slash to perform a thrust, granting immunity on hit
@@ -8515,12 +8509,12 @@ KingsEmeraldGreatblade: {
 }
 
 EvergoldDagger: {
-	// DisplayName: Evergold Dagger
+	DisplayName: 亘金匕首
 	// Tooltip: Stabbed enemies drop more coins upon death
 }
 
 StrungGemstones: {
-	// DisplayName: Strung Gemstones
+	DisplayName: 连心宝石
 	/* Tooltip:
 		'''
 		Shatters into deadly Gemstone minions on hit, lasting 30 seconds
@@ -8530,17 +8524,17 @@ StrungGemstones: {
 }
 
 WaraxeFragment1: {
-	// DisplayName: Broken Waraxe Handle
+	DisplayName: 破碎的斧柄
 	// Tooltip: "'A piece of a heavy weapon...'"
 }
 
 WaraxeFragment2: {
-	// DisplayName: Broken Waraxe Head
+	DisplayName: 破碎的斧刃
 	// Tooltip: "'A piece of a heavy weapon...'"
 }
 
 WaraxeOfGabra: {
-	// DisplayName: Waraxe of Gabra
+	DisplayName: 加布拉战斧
 	/* Tooltip:
 		'''
 		Hitting enemies causes bones to fly out of them
@@ -8556,12 +8550,12 @@ WaraxeOfGabra: {
 }
 
 FoolBarrier: {
-	// DisplayName: Emerald Barrier
+	DisplayName: 翡翠屏障
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 BloodSkull: {
-	// DisplayName: Blood Skull
+	DisplayName: 血骷髅头
 	// Tooltip: ""
 }
 
@@ -8581,12 +8575,12 @@ Blinky: {
 }
 
 AdamantiteChisel: {
-	// DisplayName: Adamantite Chisel
+	DisplayName: 精金凿子
 	// Tooltip: After your Spirit Level increases, the following swing inflicts Cracked
 }
 
 AntlerAthame: {
-	// DisplayName: Antler Athame
+	DisplayName: 鹿角仪式刀
 	/* Tooltip:
 		'''
 		Slashes from this weapon linger in place for a short duration
@@ -8595,27 +8589,27 @@ AntlerAthame: {
 }
 
 AccretionBlade: {
-	// DisplayName: Accretion Blade
+	DisplayName: 吸积之刃
 	// Tooltip: Strikes inflict Dilation
 }
 
 CobaltKama: {
-	// DisplayName: Cobalt Kama
+	DisplayName: 钴蓝卡玛镰
 	// Tooltip: Slashes rapidly, producing less spirits per strike
 }
 
 LihzahrdSpade: {
-	// DisplayName: Lihzahrd Spade
+	DisplayName: 丛林蜥蜴铲
 	// Tooltip: ""
 }
 
 Mistilteinn: {
-	// DisplayName: Mistilteinn
+	DisplayName: 米斯特汀
 	// Tooltip: After your Spirit Level increases, the following hit conjures six holy daggers around the target
 }
 
 MythrilAthame: {
-	// DisplayName: Mythril Athame
+	DisplayName: 秘银仪式刀
 	/* Tooltip:
 		'''
 		Right-clicking drains 2 Spirit Levels to increase ritual damage by 40% for 10 seconds
@@ -8624,22 +8618,22 @@ MythrilAthame: {
 }
 
 OrichalcumSpork: {
-	// DisplayName: Orichalcum Spork
+	DisplayName: 山铜叉勺
 	// Tooltip: After your Spirit Level increases, the following swing creates a burst of petals
 }
 
 OverclockOperandi: {
-	// DisplayName: Overclock Operandi
+	DisplayName: 超频运行
 	// Tooltip: Hold right-click to significantly drain the user's health in exchange for Spirit Gauge
 }
 
 PalladiumMisericorde: {
-	// DisplayName: Palladium Misericorde
+	DisplayName: 钯金慈悲刃
 	// Tooltip: Hitting targets with the blade's tip will guarantee a critical strike and yield more spirits
 }
 
 PirateHook: {
-	// DisplayName: Pirate Hook
+	DisplayName: 海盗手钩
 	/* Tooltip:
 		'''
 		Right-click to fire the hook out, allowing the user to grapple onto both tiles and enemies
@@ -8648,7 +8642,7 @@ PirateHook: {
 }
 
 SageSlasher: {
-	// DisplayName: Sage Slasher
+	DisplayName: 斩圣刀
 	/* Tooltip:
 		'''
 		Does a 3-swing combo, with the final swing dealing double damage
@@ -8657,12 +8651,12 @@ SageSlasher: {
 }
 
 SpectralAthame: {
-	// DisplayName: Spectral Athame
+	DisplayName: 幽灵仪式刀
 	// Tooltip: Right-click to fire a powerful spectre, at the cost of 1 Spirit Level
 }
 
 TitaniumScalpel: {
-	// DisplayName: Titanium Scalpel
+	DisplayName: 钛金手术刀
 	/* Tooltip:
 		'''
 		Right-clicking drains 3 Spirit Levels to inflict a short buff onto the user
@@ -8672,12 +8666,12 @@ TitaniumScalpel: {
 }
 
 XenomiteSecespita: {
-	// DisplayName: Xenomite Secespita
+	DisplayName: 异辉刑祭匕
 	// Tooltip: Stabs leave a lingering xenomite crystal
 }
 
 EvilEye: {
-	// DisplayName: Evil Eye
+	DisplayName: 邪恶之眼
 	/* Tooltip:
 		'''
 		On use, an evil eye orbits around the user, dissipating upon completing a full rotation
@@ -8690,7 +8684,7 @@ EvilEye: {
 }
 
 SoulUrn: {
-	// DisplayName: Soul Urn
+	DisplayName: 灵魂瓮
 	/* Tooltip:
 		'''
 		Fires a soul bomb
@@ -8701,7 +8695,7 @@ SoulUrn: {
 }
 
 WickerMan: {
-	// DisplayName: Wicker Man
+	DisplayName: 柳条人
 	/* Tooltip:
 		'''
 		Fires flaming souls from behind the user that rebound towards the cursor
@@ -8713,7 +8707,7 @@ WickerMan: {
 }
 
 LightningQuartzBreastplate: {
-	// DisplayName: Fulgurite Sotisopa
+	DisplayName: 雷击石战甲
 	/* Tooltip:
 		'''
 		15% increased ranged damage
@@ -8722,7 +8716,7 @@ LightningQuartzBreastplate: {
 }
 
 LightningQuartzLeggings: {
-	// DisplayName: Fulgurite Leggings
+	DisplayName: 雷击石护腿
 	/* Tooltip:
 		'''
 		15% increased ranged critical strike chance
@@ -8731,7 +8725,7 @@ LightningQuartzLeggings: {
 }
 
 LightningQuartzVisor: {
-	// DisplayName: Fulgurite Visor
+	DisplayName: 雷击石面甲
 	/* Tooltip:
 		'''
 		20% increased ranged damage
@@ -8740,7 +8734,7 @@ LightningQuartzVisor: {
 }
 
 EmpyreanUrn: {
-	// DisplayName: Empyrean Urn
+	DisplayName: 九重天瓮
 	/* Tooltip:
 		'''
 		Hold left-click to make the urn suck up nearby items and damage enemies
@@ -8754,7 +8748,7 @@ EmpyreanUrn: {
 }
 
 RenderCard: {
-	// DisplayName: Render Card
+	DisplayName: 撕裂者符卡
 	/* Tooltip:
 		'''
 		Throws a holy card that decelerates short time after
@@ -8768,7 +8762,7 @@ RenderCard: {
 }
 
 DevilsPact: {
-	// DisplayName: Devil's Pact
+	DisplayName: 恶魔契约
 	/* Tooltip:
 		'''
 		Fires a demon saw 45 degrees downwards that stops in place upon hitting an enemy or terrain
@@ -8781,7 +8775,7 @@ DevilsPact: {
 }
 
 WaterSconce: {
-	// DisplayName: Water Sconce
+	DisplayName: 水烛台
 	/* Tooltip:
 		'''
 		While held, a small water orb will follow the user
@@ -8799,7 +8793,7 @@ SquirrelStatue: {
 }
 
 ButterflyKnife: {
-	// DisplayName: Butterfly Knife
+	DisplayName: 蝴蝶刀
 	/* Tooltip:
 		'''
 		Successful strikes plant butterfly scales onto the enemy
@@ -8809,12 +8803,12 @@ ButterflyKnife: {
 }
 
 UnicornShank: {
-	// DisplayName: Unicorn Shank
+	DisplayName: 独角兽柄
 	// Tooltip: Increased range, damage, and spirit extraction based on the user's velocity
 }
 
 BrainDigger: {
-	// DisplayName: Brain Digger
+	DisplayName: 掘脑之刃
 	/* Tooltip:
 		'''
 		Right-click to prepare a lunge, costing half a Spirit Level
@@ -8825,7 +8819,7 @@ BrainDigger: {
 }
 
 GrimKris: {
-	// DisplayName: Grim Kris
+	DisplayName: 残酷短匕
 	/* Tooltip:
 		'''
 		Right-click to fire a devastating shadesoul, at the cost of 1 Spirit Level
@@ -8834,17 +8828,17 @@ GrimKris: {
 }
 
 SonicScrewdriver: {
-	// DisplayName: Sonic Screwdriver
+	DisplayName: 音速螺丝刀
 	// Tooltip: ""
 }
 
 XeniumScalpel: {
-	// DisplayName: Xenium Laser Scalpel
+	DisplayName: 异金激光手术刀
 	// Tooltip: ""
 }
 
 GlassPrism: {
-	// DisplayName: Glass Prism
+	DisplayName: 玻璃棱镜
 	/* Tooltip:
 		'''
 		Shoots homing prismatic bolts
@@ -8857,7 +8851,7 @@ GlassPrism: {
 }
 
 TrickOTreater: {
-	// DisplayName: Trick o' Treater
+	DisplayName: 捣蛋讨糖罐
 	/* Tooltip:
 		'''
 		Randomly spreads boiled sweets that bounce off blocks
@@ -8870,7 +8864,7 @@ TrickOTreater: {
 }
 
 MoonflareLantern: {
-	// DisplayName: Moonflare Lantern
+	DisplayName: 月辉灯笼
 	/* Tooltip:
 		'''
 		Summons a lantern that can absorb spirit
@@ -8880,7 +8874,7 @@ MoonflareLantern: {
 }
 
 WanderingSoulHood: {
-	// DisplayName: Wandering Soul Hood
+	DisplayName: 游魂兜帽
 	/* Tooltip:
 		'''
 		10% increased ritual damage
@@ -8889,7 +8883,7 @@ WanderingSoulHood: {
 }
 
 WanderingSoulLeggings: {
-	// DisplayName: Wandering Soul Leggings
+	DisplayName: 游魂护腿
 	/* Tooltip:
 		'''
 		8% increased ritual critical strike chance
@@ -8898,7 +8892,7 @@ WanderingSoulLeggings: {
 }
 
 WanderingSoulTabard: {
-	// DisplayName: Wandering Soul Tabard
+	DisplayName: 游魂罩袍
 	/* Tooltip:
 		'''
 		8% increased ritual damage
@@ -8907,7 +8901,7 @@ WanderingSoulTabard: {
 }
 
 WispChestplate: {
-	// DisplayName: Wisp Chestplate
+	DisplayName: 幽光胸甲
 	/* Tooltip:
 		'''
 		5% increased ritual damage
@@ -8916,7 +8910,7 @@ WispChestplate: {
 }
 
 WispHead: {
-	// DisplayName: Wisp Head
+	DisplayName: 幽光头甲
 	/* Tooltip:
 		'''
 		10% increased ritual damage
@@ -8925,7 +8919,7 @@ WispHead: {
 }
 
 WispLeggings: {
-	// DisplayName: Wisp Leggings
+	DisplayName: 幽光护腿
 	/* Tooltip:
 		'''
 		5% increased ritual damage
@@ -8936,7 +8930,7 @@ WispLeggings: {
 }
 
 BlackholeBreastplate: {
-	// DisplayName: Blackhole Duster
+	DisplayName: 黑洞风衣
 	/* Tooltip:
 		'''
 		28% increased ritual damage
@@ -8945,12 +8939,12 @@ BlackholeBreastplate: {
 }
 
 BlackholeHead: {
-	// DisplayName: Blackhole Helmet
+	DisplayName: 黑洞头盔
 	// Tooltip: 26% increased ritual critical strike chance
 }
 
 BlackholeLeggings: {
-	// DisplayName: Blackhole Leggings
+	DisplayName: 黑洞护腿
 	/* Tooltip:
 		'''
 		15% increased spirit extraction scale
@@ -8959,7 +8953,7 @@ BlackholeLeggings: {
 }
 
 DevilishHorns: {
-	// DisplayName: Devilish Horns
+	DisplayName: 魔鬼角盔
 	/* Tooltip:
 		'''
 		7% increased ritual damage
@@ -8968,27 +8962,27 @@ DevilishHorns: {
 }
 
 DevilishRobes: {
-	// DisplayName: Devilish Robes
+	DisplayName: 魔鬼长袍
 	Tooltip: 增加10%仪式伤害
 }
 
 DevilishTreads: {
-	// DisplayName: Devilish Treads
+	DisplayName: 魔鬼裤
 	// Tooltip: 4% increased spirit extraction scale
 }
 
 GraveKeeperGarment: {
-	// DisplayName: Grave Keeper Garment
+	DisplayName: 守墓人外套
 	// Tooltip: +2 increased ritual damage
 }
 
 GraveKeeperLeggings: {
-	// DisplayName: Grave Keeper Leggings
+	DisplayName: 守墓人护腿
 	// Tooltip: 6% increased ritual critical strike chance
 }
 
 GraveKeeperVeil: {
-	// DisplayName: Grave Keeper Veil
+	DisplayName: 守墓人面纱
 	// Tooltip: 8% increased ritual critical strike chance
 }
 
@@ -8998,7 +8992,7 @@ SkirmishPotion: {
 }
 
 ShadowflameMantle: {
-	// DisplayName: Shadowflame Mantle
+	DisplayName: 暗影焰披风
 	/* Tooltip:
 		'''
 		{$Mods.Redemption.Items.EerieSash.Tooltip}
@@ -9007,7 +9001,7 @@ ShadowflameMantle: {
 }
 
 ShadowflameTalisman: {
-	// DisplayName: Shadowflame Talisman
+	DisplayName: 暗影焰护符
 	/* Tooltip:
 		'''
 		Summons a miniature Shadowflame Apparition to orbit around the user, dealing damage on contact
@@ -9018,7 +9012,7 @@ ShadowflameTalisman: {
 }
 
 ThermalBattery: {
-	// DisplayName: Thermal Battery
+	DisplayName: 热能电池
 	/* Tooltip:
 		'''
 		Grants the ability to graze hostile projectiles
@@ -9028,7 +9022,7 @@ ThermalBattery: {
 }
 
 WarFireLantern: {
-	// DisplayName: War Fire Lantern
+	DisplayName: 战火灯笼
 	/* Tooltip:
 		'''
 		Summons a lantern that can absorb spirit
@@ -9040,7 +9034,7 @@ WarFireLantern: {
 }
 
 BloodBag: {
-	// DisplayName: Blood Bag
+	DisplayName: 血袋
 	/* Tooltip:
 		'''
 		Causes every 5th hit taken to fill your Spirit Gauge fully
@@ -9049,7 +9043,7 @@ BloodBag: {
 }
 
 Kapala: {
-	// DisplayName: Kapala
+	DisplayName: 迦钵罗碗
 	/* Tooltip:
 		'''
 		The Kapala will appear over the user's head
@@ -9060,17 +9054,17 @@ Kapala: {
 }
 
 AscensionPotion: {
-	// DisplayName: Ascension Potion
+	DisplayName: 飞升药水
 	// Tooltip: Increases your minimum Spirit Level by 1
 }
 
 SoulStealerPotion: {
-	// DisplayName: Soul Stealer Potion
+	DisplayName: 窃魂者药水
 	// Tooltip: Increases the range of collecting spirits for ritualists
 }
 
 GravitationalLens: {
-	// DisplayName: Gravitational Lens
+	DisplayName: 引力透镜
 	/* Tooltip:
 		'''
 		Detonates into a short-lived singularity that pulls in non-boss enemies and items
@@ -9084,7 +9078,7 @@ GravitationalLens: {
 }
 
 BoundlessAstrolabe: {
-	// DisplayName: Boundless Astrolabe
+	DisplayName: 无际星盘
 	/* Tooltip:
 		'''
 		Hold left-click to control an unstable star that explodes after 3 seconds or when enemy disturbs its medium
@@ -9098,12 +9092,12 @@ BoundlessAstrolabe: {
 }
 
 WeightOfRegrets: {
-	// DisplayName: Weight of Regrets
+	DisplayName: 遗恨千钧
 	// Tooltip: Slamming the ground or enemy will cause {0} echos to appear and fight for you
 }
 
 CriesOfGrief: {
-	// DisplayName: Cries of Grief
+	DisplayName: 哀恸哭嚎
 	/* Tooltip:
 		'''
 		Hold left-click to fire stream of aggressive shadesouls from the urn
@@ -9128,7 +9122,7 @@ WaterfowlEgg: {
 }
 
 EchoOfDismay: {
-	// DisplayName: Echo of Dismay
+	DisplayName: 颓丧回响
 	/* Tooltip:
 		'''
 		Stakes can pierce up to 10 enemies, sticking onto the 11th
@@ -9138,7 +9132,7 @@ EchoOfDismay: {
 }
 
 HikariteDagger: {
-	// DisplayName: Sanctifier's Dagger
+	DisplayName: 圣化者之匕
 	// Tooltip: ""
 }
 
@@ -9148,17 +9142,17 @@ TravelersKnife: {
 }
 
 DemonSkullRemains: {
-	// DisplayName: Demon Skull Remains
+	DisplayName: 恶魔骷髅头遗体
 	// Tooltip: ""
 }
 
 GodslayerChest: {
-	// DisplayName: Godslayer Chest
+	DisplayName: 弑神箱
 	// Tooltip: ""
 }
 
 GodslayerKey: {
-	// DisplayName: Godslayer Key
+	DisplayName: 弑神钥匙
 	// Tooltip: Unlocks a chest in the Blazing Bastion
 }
 
@@ -9193,22 +9187,22 @@ CruxCardRaveyard: {
 }
 
 WardenBag: {
-	// DisplayName: Treasure Bag (The Warden)
+	DisplayName: 宝藏袋（典狱长）
 	// Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
 TacticalKnife: {
-	// DisplayName: Tactical Knife
+	DisplayName: 战术匕首
 	// Tooltip: Hitting on the tip of the slash will yield more spirits
 }
 
 WardenAltar: {
-	// DisplayName: Warden's Altar
+	DisplayName: 典狱长的祭坛
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 CosmicLocket: {
-	// DisplayName: Cosmic Locket
+	DisplayName: 星宇挂坠
 	/* Tooltip:
 		'''
 		Wear at a special shrine during nightfall to summon its owner
@@ -9223,27 +9217,27 @@ CosmicLocket: {
 }
 
 DreamRose: {
-	// DisplayName: Dream Rose
+	DisplayName: 梦玫瑰
 	// Tooltip: ""
 }
 
 CleaverMask: {
-	// DisplayName: Cleaver Mask
+	DisplayName: 斩切刃面具
 	// Tooltip: ""
 }
 
 PetrifiedWoodBody: {
-	// DisplayName: Petrified Wood Breastplate
+	DisplayName: 石化木胸甲
 	// Tooltip: ""
 }
 
 PetrifiedWoodHead: {
-	// DisplayName: Petrified Wood Helmet
+	DisplayName: 石化木头盔
 	// Tooltip: ""
 }
 
 PetrifiedWoodLegs: {
-	// DisplayName: Petrified Wood Greaves
+	DisplayName: 石化木护胫
 	// Tooltip: ""
 }
 
@@ -9257,12 +9251,12 @@ PureIronBow: {
 }
 
 ShadestoneBigBrickWall: {
-	// DisplayName: Big Shadestone Brick Wall
+	DisplayName: 大型堕影石砖墙
 	// Tooltip: ""
 }
 
 GoldenOfferingADD: {
-	// DisplayName: Golden Offering
+	DisplayName: 金门贡品
 	/* Tooltip:
 		'''
 		Bring to a gateway in the far reaches of the sky
@@ -9271,7 +9265,7 @@ GoldenOfferingADD: {
 }
 
 GoldenOfferingPZ: {
-	// DisplayName: Golden Offering
+	DisplayName: 金门贡品
 	/* Tooltip:
 		'''
 		Bring to a gateway in the far reaches of the sky
@@ -9280,7 +9274,7 @@ GoldenOfferingPZ: {
 }
 
 GoldenOfferingWarden: {
-	// DisplayName: Golden Offering
+	DisplayName: 金门贡品
 	/* Tooltip:
 		'''
 		Bring to a gateway in the far reaches of the sky
@@ -9309,7 +9303,7 @@ TerraBombaTail: {
 }
 
 WardenRelic: {
-	// DisplayName: Warden Relic
+	DisplayName: 典狱长圣物
 	// Tooltip: ""
 }
 
@@ -9394,7 +9388,7 @@ TerraBombaSnow: {
 }
 
 EarthenHeart: {
-	// DisplayName: Earthen Heart
+	DisplayName: 大地之心
 	/* Tooltip:
 		'''
 		Permanently increases maximum life by 50
@@ -9404,12 +9398,12 @@ EarthenHeart: {
 }
 
 BlackBouquet: {
-	// DisplayName: Black Bouquet
+	DisplayName: 黑色花束
 	// Tooltip: Summons a wittle Warden
 }
 
 TormentorsMaul: {
-	// DisplayName: Tormentor's Maul
+	DisplayName: 折磨者重锤
 	/* Tooltip:
 		'''
 		Tosses the hammer in a slow but powerful arc, bouncing off of enemies
@@ -9419,117 +9413,117 @@ TormentorsMaul: {
 }
 
 OmegaSlayerRelic: {
-	// DisplayName: Omega Slayer Relic
+	DisplayName: 欧米茄弑君者圣物
 	// Tooltip: ""
 }
 
 BlackholeBathtub: {
-	// DisplayName: Blackhole Bathtub
+	DisplayName: 黑洞浴缸
 	// Tooltip: ""
 }
 
 BlackholeBed: {
-	// DisplayName: Blackhole Bed
+	DisplayName: 黑洞床
 	// Tooltip: ""
 }
 
 BlackholeBookcase: {
-	// DisplayName: Blackhole Bookcase
+	DisplayName: 黑洞书架
 	// Tooltip: ""
 }
 
 BlackholeCandelabra: {
-	// DisplayName: Blackhole Candelabra
+	DisplayName: 黑洞烛台
 	// Tooltip: ""
 }
 
 BlackholeCandle: {
-	// DisplayName: Blackhole Candle
+	DisplayName: 黑洞蜡烛
 	// Tooltip: ""
 }
 
 BlackholeChair: {
-	// DisplayName: Blackhole Chair
+	DisplayName: 黑洞椅子
 	// Tooltip: ""
 }
 
 BlackholeChandelier: {
-	// DisplayName: Blackhole Chandelier
+	DisplayName: 黑洞吊灯
 	// Tooltip: ""
 }
 
 BlackholeClock: {
-	// DisplayName: Blackhole Clock
+	DisplayName: 黑洞钟
 	// Tooltip: ""
 }
 
 BlackholeDoor: {
-	// DisplayName: Blackhole Door
+	DisplayName: 黑洞门
 	// Tooltip: ""
 }
 
 BlackholeDresser: {
-	// DisplayName: Blackhole Dresser
+	DisplayName: 黑洞梳妆台
 	// Tooltip: ""
 }
 
 BlackholeLamp: {
-	// DisplayName: Blackhole Lamp
+	DisplayName: 黑洞灯
 	// Tooltip: ""
 }
 
 BlackholeLantern: {
-	// DisplayName: Blackhole Lantern
+	DisplayName: 黑洞灯笼
 	// Tooltip: ""
 }
 
 BlackholePiano: {
-	// DisplayName: Blackhole Piano
+	DisplayName: 黑洞钢琴
 	// Tooltip: ""
 }
 
 BlackholePlatform: {
-	// DisplayName: Blackhole Platform
+	DisplayName: 黑洞平台
 	// Tooltip: ""
 }
 
 BlackholeSink: {
-	// DisplayName: Blackhole Sink
+	DisplayName: 黑洞水槽
 	// Tooltip: ""
 }
 
 BlackholeSofa: {
-	// DisplayName: Blackhole Sofa
+	DisplayName: 黑洞沙发
 	// Tooltip: ""
 }
 
 BlackholeTable: {
-	// DisplayName: Blackhole Table
+	DisplayName: 黑洞桌子
 	// Tooltip: ""
 }
 
 BlackholeToilet: {
-	// DisplayName: Blackhole Toilet
+	DisplayName: 黑洞马桶
 	// Tooltip: ""
 }
 
 BlackholeWorkBench: {
-	// DisplayName: Blackhole Work Bench
+	DisplayName: 黑洞工作台
 	// Tooltip: ""
 }
 
 BlackholeBrick: {
-	// DisplayName: Blackhole Brick
+	DisplayName: 黑洞砖
 	// Tooltip: ""
 }
 
 BlackholeBrickWall: {
-	// DisplayName: Blackhole Brick Wall
+	DisplayName: 黑洞砖墙
 	// Tooltip: ""
 }
 
 BlackholeFragmentBlock: {
-	// DisplayName: Blackhole Fragment Block
+	DisplayName: 黑洞碎片块
 	// Tooltip: ""
 }
 
@@ -9544,7 +9538,7 @@ CavernBiomeChest: {
 }
 
 BlackholeChest: {
-	// DisplayName: Blackhole Chest
+	DisplayName: 黑洞箱
 	// Tooltip: ""
 }
 
@@ -9573,7 +9567,7 @@ HydraCorrosionPotion: {
 }
 
 EmeraldDance: {
-	// DisplayName: Emerald Dance
+	DisplayName: 翡翠之舞
 	/* Tooltip:
 		'''
 		Deflects most projectiles
@@ -9589,7 +9583,7 @@ EmeraldDance: {
 }
 
 HeavyAutomatonRemains: {
-	// DisplayName: Heavy Automaton Remains
+	DisplayName: 重型自动机遗骸
 	// Tooltip: ""
 }
 
@@ -9614,37 +9608,37 @@ AncientHallBrickSafe: {
 }
 
 AncientSlateBeamSafe: {
-	// DisplayName: Ancient Slate Beam
+	DisplayName: 远古板岩梁
 	// Tooltip: ""
 }
 
 AncientSlateBeamWallSafe: {
-	// DisplayName: Ancient Slate Beam Wall
+	DisplayName: 远古板岩梁墙
 	// Tooltip: ""
 }
 
 AncientSlateBrickSafe: {
-	// DisplayName: Ancient Slate Brick
+	DisplayName: 远古板岩砖
 	// Tooltip: ""
 }
 
 AncientSlateBrickWallSafe: {
-	// DisplayName: Ancient Slate Brick Wall
+	DisplayName: 远古板岩砖墙
 	// Tooltip: ""
 }
 
 AncientSlatePillarSafe: {
-	// DisplayName: Ancient Slate Pillar
+	DisplayName: 远古板岩柱
 	// Tooltip: ""
 }
 
 AncientSlatePillarWallSafe: {
-	// DisplayName: Ancient Slate Pillar Wall
+	DisplayName: 远古板岩柱墙
 	// Tooltip: ""
 }
 
 AncientSpikeSafe: {
-	// DisplayName: Ancient Spike
+	DisplayName: 远古尖刺
 	// Tooltip: ""
 }
 
@@ -9659,12 +9653,12 @@ CyberscrapWall: {
 }
 
 EvergoldBrickSafe: {
-	// DisplayName: Evergold Brick
+	DisplayName: 亘金砖
 	// Tooltip: ""
 }
 
 GildedSlateBrickSafe: {
-	// DisplayName: Gilded Slate Brick
+	DisplayName: 镀金板岩砖
 	// Tooltip: ""
 }
 
@@ -9674,12 +9668,12 @@ HardenedSludgeSafe: {
 }
 
 KeepAncientSlabSafe: {
-	// DisplayName: Ancient Keep Slab
+	DisplayName: 远古主堡石板
 	// Tooltip: ""
 }
 
 KeepAncientSlabWallSafe: {
-	// DisplayName: Ancient Keep Slab Wall
+	DisplayName: 远古主堡石板墙
 	// Tooltip: ""
 }
 
@@ -9724,7 +9718,7 @@ RedLaserSafe: {
 }
 
 CuckooStaff: {
-	// DisplayName: Cuckoo Staff
+	DisplayName: 布谷鸟法杖
 	/* Tooltip:
 		'''
 		Summons a stationary clock that causes a shockwave every xx:00
@@ -9773,7 +9767,7 @@ SkullDiggerTrophy: {
 }
 
 ShadeCandle: {
-	// DisplayName: Shade Candle
+	DisplayName: 堕影蜡烛
 	// Tooltip: Holding this may cause shadesouls to appear from slain enemies
 }
 
@@ -9783,7 +9777,7 @@ RaveyardBox: {
 }
 
 BlackholeWings: {
-	// DisplayName: Blackhole Wings
+	DisplayName: 黑洞翅膀
 	/* Tooltip:
 		'''
 		{$CommonItemTooltip.FlightAndSlowfall}
@@ -9793,7 +9787,7 @@ BlackholeWings: {
 }
 
 CreationWings: {
-	// DisplayName: Creation Wings
+	DisplayName: 创世翅膀
 	/* Tooltip:
 		'''
 		{$CommonItemTooltip.FlightAndSlowfall}
@@ -9803,27 +9797,27 @@ CreationWings: {
 }
 
 CreatorBody: {
-	// DisplayName: Creation Druid's Leaf Plating
+	DisplayName: 创世德鲁伊的叶甲
 	// Tooltip: ""
 }
 
 CreatorHead: {
-	// DisplayName: Creation Druid's Hood
+	DisplayName: 创世德鲁伊的兜帽
 	// Tooltip: ""
 }
 
 CreatorLegs: {
-	// DisplayName: Creation Druid's Leaf Leggings
+	DisplayName: 创世德鲁伊的护腿
 	// Tooltip: ""
 }
 
 DeepSpaceBox: {
-	// DisplayName: Music Box (Deep Space)
+	DisplayName: 音乐盒（深空）
 	// Tooltip: MaestroVGM - Dusk's Edge
 }
 
 Criticade: {
-	// DisplayName: Criticade
+	DisplayName: 暴击特饮
 	/* Tooltip:
 		'''
 		Guarantees ritual critical strikes upon filling the Spirit Gauge to maximum capacity (Level 7)
@@ -9834,7 +9828,7 @@ Criticade: {
 }
 
 InvisibilityCloak: {
-	// DisplayName: Invisibility Cloak
+	DisplayName: 隐形斗篷
 	/* Tooltip:
 		'''
 		Grants invisibility and lowers the spawn rate of enemies
@@ -9853,7 +9847,7 @@ AlrokTrophy: {
 }
 
 WickedGrimoire: {
-	// DisplayName: Wicked Grimoire
+	DisplayName: 邪恶魔典
 	/* Tooltip:
 		'''
 		Flaming hands sweep at the cursor, with a wider arc the further away the cursor is
@@ -9862,12 +9856,12 @@ WickedGrimoire: {
 }
 
 RKBox: {
-	// DisplayName: Music Box (Ruined Kingdom)
+	DisplayName: 音乐盒（失落王国）
 	// Tooltip: musicman - The Ruined Kingdom
 }
 
 RKKeepBox: {
-	// DisplayName: Music Box (The Keep)
+	DisplayName: 音乐盒（主堡）
 	// Tooltip: musicman - Tears of Ryoga
 }
 
@@ -9882,122 +9876,122 @@ RKMinibossBox: {
 }
 
 ElderWoodCrossbow: {
-	// DisplayName: Forgotten Crossbow
+	DisplayName: 遗落十字弩
 	// Tooltip: Fires bolts that split into shards on impact
 }
 
 OnyxwoodBarrel: {
-	// DisplayName: Onyxwood Barrel
+	DisplayName: 玛瑙木桶
 	// Tooltip: ""
 }
 
 BrokenOnyxwoodBarrel: {
-	// DisplayName: Broken Onyxwood Barrel
+	DisplayName: 破玛瑙木桶
 	// Tooltip: ""
 }
 
 OnyxwoodBathtub: {
-	// DisplayName: Onyxwood Bathtub
+	DisplayName: 玛瑙木浴缸
 	// Tooltip: ""
 }
 
 OnyxwoodBed: {
-	// DisplayName: Onyxwood Bed
+	DisplayName: 玛瑙木床
 	// Tooltip: ""
 }
 
 OnyxwoodBookcase: {
-	// DisplayName: Onyxwood Bookcase
+	DisplayName: 玛瑙木书架
 	// Tooltip: ""
 }
 
 OnyxwoodCandelabra: {
-	// DisplayName: Onyxwood Candelabra
+	DisplayName: 玛瑙木烛台
 	// Tooltip: ""
 }
 
 OnyxwoodCandle: {
-	// DisplayName: Onyxwood Candle
+	DisplayName: 玛瑙木蜡烛
 	// Tooltip: ""
 }
 
 OnyxwoodChair: {
-	// DisplayName: Onyxwood Chair
+	DisplayName: 玛瑙木椅子
 	// Tooltip: ""
 }
 
 OnyxwoodChandelier: {
-	// DisplayName: Onyxwood Chandelier
+	DisplayName: 玛瑙木吊灯
 	// Tooltip: ""
 }
 
 OnyxwoodClock: {
-	// DisplayName: Onyxwood Clock
+	DisplayName: 玛瑙木钟
 	// Tooltip: ""
 }
 
 OnyxwoodDoor: {
-	// DisplayName: Onyxwood Door
+	DisplayName: 玛瑙木门
 	// Tooltip: ""
 }
 
 OnyxwoodDresser: {
-	// DisplayName: Onyxwood Dresser
+	DisplayName: 玛瑙木梳妆台
 	// Tooltip: ""
 }
 
 OnyxwoodLamp: {
-	// DisplayName: Onyxwood Lamp
+	DisplayName: 玛瑙木灯
 	// Tooltip: ""
 }
 
 OnyxwoodLantern: {
-	// DisplayName: Onyxwood Lantern
+	DisplayName: 玛瑙木灯笼
 	// Tooltip: ""
 }
 
 OnyxwoodPew: {
-	// DisplayName: Onyxwood Pew
+	DisplayName: 玛瑙木长椅
 	// Tooltip: ""
 }
 
 OnyxwoodPiano: {
-	// DisplayName: Onyxwood Piano
+	DisplayName: 玛瑙木钢琴
 	// Tooltip: ""
 }
 
 OnyxwoodPlatform: {
-	// DisplayName: Onyxwood Platform
+	DisplayName: 玛瑙木平台
 	// Tooltip: ""
 }
 
 OnyxwoodSink: {
-	// DisplayName: Onyxwood Sink
+	DisplayName: 玛瑙木水槽
 	// Tooltip: ""
 }
 
 OnyxwoodSofa: {
-	// DisplayName: Onyxwood Sofa
+	DisplayName: 玛瑙木沙发
 	// Tooltip: ""
 }
 
 OnyxwoodTable: {
-	// DisplayName: Onyxwood Table
+	DisplayName: 玛瑙木桌子
 	// Tooltip: ""
 }
 
 OnyxwoodToilet: {
-	// DisplayName: Onyxwood Toilet
+	DisplayName: 玛瑙木马桶
 	// Tooltip: ""
 }
 
 OnyxwoodWorkBench: {
-	// DisplayName: Onyxwood Work Bench
+	DisplayName: 玛瑙木工作台
 	// Tooltip: ""
 }
 
 Onyxwood: {
-	// DisplayName: Onyxwood
+	DisplayName: 玛瑙木
 	// Tooltip: ""
 }
 
@@ -10017,12 +10011,12 @@ AetherianPlatemail: {
 }
 
 WardenBox: {
-	// DisplayName: Music Box (The Warden)
+	DisplayName: 音乐盒（典狱长）
 	// Tooltip: TYESKI - Crushing Emptiness
 }
 
 WardenBox2: {
-	// DisplayName: Music Box (The Warden Phase 2)
+	DisplayName: 音乐盒（典狱长二阶段）
 	// Tooltip: TYESKI - UNMASKED
 }
 
@@ -10032,12 +10026,12 @@ SpaceBeacon: {
 }
 
 ShadeLute: {
-	// DisplayName: Warden's Lute
+	DisplayName: 典狱长的鲁特琴
 	Tooltip: 可演奏的乐器
 }
 
 SludgeSpoon: {
-	// DisplayName: Sludge Spoon
+	DisplayName: 污泥勺
 	/* Tooltip:
 		'''
 		Tosses a bunch of ooze blobs that don't take up minion slots
@@ -10046,7 +10040,7 @@ SludgeSpoon: {
 }
 
 FerrymansLantern: {
-	// DisplayName: Ferryman's Lantern
+	DisplayName: 摆渡人提灯
 	/* Tooltip:
 		'''
 		Left-click to swing the lantern, granting an above average amount of Spirits
@@ -10060,7 +10054,7 @@ OozeBlobItem: {
 }
 
 DruidEssence: {
-	// DisplayName: Druid Essence
+	DisplayName: 德鲁伊精华
 	/* Tooltip:
 		'''
 		Increased pickup range of Nature Boons from the {0} elemental bonus
@@ -10069,7 +10063,7 @@ DruidEssence: {
 }
 
 BloodAmalgamBanner: {
-	// DisplayName: Blood Amalgam Banner
+	DisplayName: 鲜血融合体旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.BloodAmalgam.DisplayName}"
 }
 
@@ -10079,12 +10073,12 @@ BloodBludgeonBanner: {
 }
 
 BloodSkeletonBanner: {
-	// DisplayName: Blood Skeleton Banner
+	DisplayName: 血骷髅旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.BloodSkeleton.DisplayName}"
 }
 
 MarionetteMetacarpus: {
-	// DisplayName: Marionette Metacarpus
+	DisplayName: 提线木偶掌骨
 	/* Tooltip:
 		'''
 		Summons a marionette cross that hovers above another active minion
@@ -10098,7 +10092,7 @@ SpiritRealmBox: {
 }
 
 EmeraldCutter: {
-	// DisplayName: Emerald Cutter
+	DisplayName: 翡翠切割刃
 	/* Tooltip:
 		'''
 		Striking foes does not grant spirit
@@ -10108,17 +10102,17 @@ EmeraldCutter: {
 }
 
 OcStatue: {
-	// DisplayName: Lost Lover's Shrine
+	DisplayName: 失落恋人之祠
 	// Tooltip: ""
 }
 
 ShadowLeaf: {
-	// DisplayName: Shadow Leaf
+	DisplayName: 暗影树叶
 	// Tooltip: ""
 }
 
 WeddingRingHidden: {
-	// DisplayName: Wedding Ring Hidden
+	DisplayName: 隐藏的结婚戒指
 	// Tooltip: ""
 }
 
@@ -10137,27 +10131,27 @@ GalacticBand: {
 }
 
 ShadowGrassSeeds: {
-	// DisplayName: Shadow Grass Seeds
+	DisplayName: 暗影草种子
 	// Tooltip: ""
 }
 
 TheatreCurtains: {
-	// DisplayName: Theatre Curtains
+	DisplayName: 剧院幕布
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 TheatreTopCurtains: {
-	// DisplayName: Theatre Top Curtains
+	DisplayName: 剧院顶部幕布
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 LivingOnyxwood: {
-	// DisplayName: Living Onyxwood
+	DisplayName: 生命玛瑙木
 	// Tooltip: ""
 }
 
 OnyxwoodWall: {
-	// DisplayName: Onyxwood Wall
+	DisplayName: 玛瑙木墙
 	// Tooltip: ""
 }
 
@@ -10177,7 +10171,7 @@ MercenarysLeggings: {
 }
 
 HauntedChains: {
-	// DisplayName: Haunted Chains
+	DisplayName: 闹鬼链条
 	// Tooltip: Summons Alrok's floating head
 }
 
@@ -10191,17 +10185,17 @@ CloudCallersTalisman: {
 }
 
 AncientAutomatonTrophy: {
-	// DisplayName: Ancient Automaton Trophy
+	DisplayName: 远古自动机纪念章
 	// Tooltip: ""
 }
 
 ShadesteelLever2: {
-	// DisplayName: Shadesteel Lever
+	DisplayName: 堕影钢控制杆
 	// Tooltip: ""
 }
 
 OmegaTechBlaster: {
-	// DisplayName: Omega Tech Blaster
+	DisplayName: 欧米茄科技爆破枪
 	/* Tooltip:
 		'''
 		Builds heat through consecutive hits, loses heat by missing shots
@@ -10236,17 +10230,17 @@ Transitioner3x3: {
 }
 
 OmegaMagnetDrone: {
-	// DisplayName: Omega Magnet Drone
+	DisplayName: 欧米茄磁能无人机
 	// Tooltip: Whipping the drone converts the impact into a sustained laser beam
 }
 
 KeepStardashTablet: {
-	// DisplayName: Keep Tablet (Stardash)
+	DisplayName: 主堡石板（Stardash）
 	// Tooltip: ""
 }
 
 DarkLightChakram: {
-	// DisplayName: Dark-Light Chakram
+	DisplayName: 暗光环刃
 	/* Tooltip:
 		'''
 		Tosses orbiting chakrams that leave behind damaging afterimages
@@ -10255,7 +10249,7 @@ DarkLightChakram: {
 }
 
 ToyCog: {
-	// DisplayName: Toy Cog
+	DisplayName: 玩具齿轮
 	/* Tooltip:
 		'''
 		Summons a toy Automaton
@@ -10264,12 +10258,12 @@ ToyCog: {
 }
 
 GarethsJournal: {
-	// DisplayName: Gareth's Journal
+	DisplayName: 加雷斯的日记
 	// Tooltip: ""
 }
 
 DarkShinkiteBrick: {
-	// DisplayName: Dark Shinkite Brick
+	DisplayName: 暗绯红钢砖
 	// Tooltip: ""
 }
 
@@ -10279,7 +10273,7 @@ Wardbreaker: {
 }
 
 MortalCoil: {
-	// DisplayName: Mortal Coil
+	DisplayName: 电网的喧嚣
 	/* Tooltip:
 		'''
 		Hold left-click to generate an unstable electric current that drains Spirit Gauge
@@ -10294,12 +10288,12 @@ MortalCoil: {
 }
 
 DreamroseTophat: {
-	// DisplayName: Dreamrose Tophat
+	DisplayName: 梦玫瑰礼帽
 	// Tooltip: ""
 }
 
 DreamroseTricorn: {
-	// DisplayName: Dreamrose Tricorn
+	DisplayName: 梦玫瑰三角帽
 	// Tooltip: ""
 }
 
@@ -10319,7 +10313,7 @@ FowlEmperorBox: {
 }
 
 JohnSlayerItem: {
-	// DisplayName: John Slayer
+	DisplayName: 弑约翰者
 	// Tooltip: ""
 }
 
@@ -10334,37 +10328,37 @@ PetrifiedWoodToilet: {
 }
 
 JohnGrailItem: {
-	// DisplayName: The John Grail
+	DisplayName: 约翰圣杯蜗牛
 	// Tooltip: ""
 }
 
 LunarStatue_Blackhole: {
-	// DisplayName: Blackhole Statue
+	DisplayName: 黑洞雕像
 	// Tooltip: ""
 }
 
 LunarStatue_Nebula: {
-	// DisplayName: Nebula Statue
+	DisplayName: 星云雕像
 	// Tooltip: ""
 }
 
 LunarStatue_Solar: {
-	// DisplayName: Solar Statue
+	DisplayName: 日耀雕像
 	// Tooltip: ""
 }
 
 LunarStatue_Stardust: {
-	// DisplayName: Stardust Statue
+	DisplayName: 星尘雕像
 	// Tooltip: ""
 }
 
 LunarStatue_Vortex: {
-	// DisplayName: Vortex Statue
+	DisplayName: 星旋雕像
 	// Tooltip: ""
 }
 
 LightningStone: {
-	// DisplayName: Thunder Stone
+	DisplayName: 闪电石
 	Tooltip:
 		'''
 		召唤一颗超载卵石
@@ -10373,12 +10367,12 @@ LightningStone: {
 }
 
 ClockworkWhirligig: {
-	// DisplayName: Clockwork Whirligig
+	DisplayName: 发条旋锯
 	// Tooltip: Right-click to launch the buzzsaw, sticking to tiles or enemies to slice them up
 }
 
 ShadeSpirit: {
-	// DisplayName: Shade Spirit
+	DisplayName: 堕影灵魂
 	// Tooltip: ""
 }
 
@@ -10393,12 +10387,12 @@ NebuleusMask2: {
 }
 
 NebuleusVanity2: {
-	// DisplayName: Bygone Nebuleus Vanity
+	DisplayName: 旧版涅布琉斯长袍
 	// Tooltip: ""
 }
 
 SacredDagger: {
-	// DisplayName: Sacred Dagger
+	DisplayName: 神圣匕首
 	// Tooltip: After your Spirit Level increases, the following hit conjures three holy daggers around the target
 }
 
@@ -10439,7 +10433,7 @@ SpiderSerum: {
 }
 
 Snaggletooth: {
-	// DisplayName: Snaggletooth
+	DisplayName: 锯齿獠牙
 	/* Tooltip:
 		'''
 		Summon a giant tooth above of an enemy, damages multiple times
@@ -10454,7 +10448,7 @@ RoosterWinPainting: {
 }
 
 NozasWhip: {
-	// DisplayName: Tamer of Torment
+	DisplayName: 苦痛驯服者
 	/* Tooltip:
 		'''
 		{$CommonItemTooltip.Whips}
@@ -10463,7 +10457,7 @@ NozasWhip: {
 }
 
 PrisonKeyring: {
-	// DisplayName: Prison Keyring
+	DisplayName: 监狱钥匙串
 	/* Tooltip:
 		'''
 		Used to open gates in the Soulless Caverns
@@ -10472,7 +10466,7 @@ PrisonKeyring: {
 }
 
 SpectralOil: {
-	// DisplayName: Spectral Bottle
+	DisplayName: 幽灵油瓶
 	/* Tooltip:
 		'''
 		Used to fuel Spectral Lanterns in the Shadow Forest
@@ -10483,7 +10477,7 @@ SpectralOil: {
 }
 
 SilverwoodHourglass: {
-	// DisplayName: Timeshifter's Hourglass
+	DisplayName: 时间操纵者的沙漏
 	// Tooltip: Halves respawn time
 }
 
@@ -10493,12 +10487,12 @@ MoonflareCandle: {
 }
 
 SpectralLantern: {
-	// DisplayName: Spectral Lantern
+	DisplayName: 幽灵灯笼
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 EaglecrestSatchel: {
-	// DisplayName: Treasure Satchel (Eaglecrest Golem)
+	DisplayName: 宝藏包（鹰冠魔像）
 	// Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
@@ -10514,17 +10508,17 @@ LadyAutomatonRemains: {
 }
 
 BrokenSword: {
-	// DisplayName: Broken Sword
+	DisplayName: 破碎的剑
 	// Tooltip: "'Will crumble to dust in a single swing'"
 }
 
 EmptyBauble: {
-	// DisplayName: Empty Bauble
+	DisplayName: 空魂珠
 	// Tooltip: "'An abandoned soul container'"
 }
 
 MantlePotion: {
-	// DisplayName: Mantle Potion
+	DisplayName: 地幔药水
 	/* Tooltip:
 		'''
 		5% to 15% increased damage reduction based on how low your health is
@@ -10534,7 +10528,7 @@ MantlePotion: {
 }
 
 BlessingOfTheDepths: {
-	// DisplayName: Blessing of the Depths
+	DisplayName: 深渊的祝福
 	/* Tooltip:
 		'''
 		You will respawn at max life at Angel of the Depths statues
@@ -10568,12 +10562,12 @@ RikisJournal: {
 }
 
 BlightedClaw: {
-	// DisplayName: Blighted Claw
+	DisplayName: 枯萎之爪
 	// Tooltip: After your Spirit Level increases, the following swing executes a claw dance
 }
 
 KalevanPuukko: {
-	// DisplayName: Kalevan Puukko
+	DisplayName: 卡勒瓦之刃
 	// Tooltip: ""
 }
 
@@ -10593,7 +10587,7 @@ CruxCardAlrok: {
 }
 
 GrandMagnet: {
-	// DisplayName: Grand Magnet
+	DisplayName: 华丽磁铁
 	/* Tooltip:
 		'''
 		Permanently increases pickup range for all items
@@ -10627,22 +10621,22 @@ OmegaPickaxe: {
 }
 
 ShadowMatter: {
-	// DisplayName: Shadow Matter
+	DisplayName: 暗影物质
 	// Tooltip: ""
 }
 
 GhostwingItem: {
-	// DisplayName: Ghostwing Butterfly
+	DisplayName: 幽灵翼蝶
 	// Tooltip: ""
 }
 
 WispBugItem: {
-	// DisplayName: Wisp Bug
+	DisplayName: 幽光虫
 	// Tooltip: ""
 }
 
 GlassCutter: {
-	// DisplayName: Glass Cutter
+	DisplayName: 玻璃切割刃
 	// Tooltip: ""
 }
 
@@ -10652,12 +10646,12 @@ ScribeAutomatonRemains: {
 }
 
 TheatreCurtains2: {
-	// DisplayName: Theatre Curtains (Long)
+	DisplayName: 剧院幕布（长）
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 StarryNight: {
-	// DisplayName: Starry Night
+	DisplayName: 星月夜
 	/* Tooltip:
 		'''
 		Casts down meteors from the sky
@@ -10670,7 +10664,7 @@ StarryNight: {
 }
 
 MaskOfSorrows: {
-	// DisplayName: Mask of Sorrows
+	DisplayName: 哀恸面具
 	/* Tooltip:
 		'''
 		Reduces enemy aggro and vision range
@@ -10681,52 +10675,52 @@ MaskOfSorrows: {
 }
 
 ArtifactFragment1: {
-	// DisplayName: Artifact Fragment
+	DisplayName: 器物残片
 	// Tooltip: "'A broken lyre..?'"
 }
 
 ArtifactFragment2: {
-	// DisplayName: Artifact Fragment
+	DisplayName: 器物残片
 	// Tooltip: "'A caged soul..?'"
 }
 
 ArtifactFragment3: {
-	// DisplayName: Artifact Fragment
+	DisplayName: 器物残片
 	// Tooltip: "'A dagger handle..?'"
 }
 
 ArtifactFragment4: {
-	// DisplayName: Artifact Fragment
+	DisplayName: 器物残片
 	// Tooltip: "'A gold piece..?'"
 }
 
 ArtifactFragment5: {
-	// DisplayName: Artifact Fragment
+	DisplayName: 器物残片
 	// Tooltip: "'A sapphire gem..?'"
 }
 
 ArtifactFragment6: {
-	// DisplayName: Artifact Fragment
+	DisplayName: 器物残片
 	// Tooltip: "'Old music sheets..?'"
 }
 
 RestrainedRemains: {
-	// DisplayName: Restrained Remains
+	DisplayName: 封印遗骸
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 EvergoldCentipedeItem: {
-	// DisplayName: Evergold Centipede
+	DisplayName: 亘金百足虫
 	// Tooltip: ""
 }
 
 SlateBugItem: {
-	// DisplayName: Vermillipede
+	DisplayName: 朱砂马陆
 	// Tooltip: ""
 }
 
 HoloWrench: {
-	// DisplayName: Holo-Wrench
+	DisplayName: 全息扳手
 	/* Tooltip:
 		'''
 		Right-clicking drains a Spirit Level to construct a turret
@@ -10741,12 +10735,12 @@ HoloWrench: {
 }
 
 RubyWaltz: {
-	// DisplayName: Ruby Waltz
+	DisplayName: 红玉华尔兹
 	// Tooltip: ""
 }
 
 LastLight: {
-	// DisplayName: Last Light
+	DisplayName: 最后的余光
 	/* Tooltip:
 		'''
 		Life regeneration power stores spiritual charge inside the deer plushie
@@ -10780,7 +10774,7 @@ CruxCardPicket: {
 }
 
 BloodGooberBanner: {
-	// DisplayName: Blood Creeper Banner
+	DisplayName: 鲜血爬行者旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.BloodGoober.DisplayName}"
 }
 
@@ -10805,7 +10799,7 @@ ThornBox: {
 }
 
 OpenFacedDefibrillator: {
-	// DisplayName: Open-Faced Defibrillator
+	DisplayName: 开放式除颤器
 	/* Tooltip:
 		'''
 		Generates a electric field towards the cursor with a wind-up
@@ -10828,7 +10822,7 @@ ViisaanKantele: {
 }
 
 HauntedSkull: {
-	// DisplayName: Haunted Skull
+	DisplayName: 幽怨颅骨
 	/* Tooltip:
 		'''
 		Breathes a stream of intense fire, which loses strength after being held out for too long
@@ -10841,7 +10835,7 @@ HauntedSkull: {
 }
 
 SanguineShell: {
-	// DisplayName: Sanguine Shell
+	DisplayName: 血红螺壳
 	/* Tooltip:
 		'''
 		Fires a high powered, sharpened jet of blood that pierces 3 times
@@ -10869,22 +10863,22 @@ AquaWallScribbles: {
 }
 
 AngelStake_RK: {
-	// DisplayName: Angel of the Depths Stake (Masked)
+	DisplayName: 深渊天使桩（面具）
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 AngelStake_SC: {
-	// DisplayName: Angel of the Depths Stake
+	DisplayName: 深渊天使桩
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 SongbookOfHymnsPlaceable: {
-	// DisplayName: Songbook of Hymns (Placeable)
+	DisplayName: 赞美诗集（可放置）
 	// Tooltip: ""
 }
 
 SongbookOfHymns: {
-	// DisplayName: Songbook Of Hymns
+	DisplayName: 赞美诗集
 	/* Tooltip:
 		'''
 		Releases ochestral instruments based on user's Spirit Level on use
@@ -10900,7 +10894,7 @@ SongbookOfHymns: {
 }
 
 AntiJohnSnailCage: {
-	// DisplayName: Anti-John Snail Cage
+	DisplayName: 反式约翰蜗牛笼
 	// Tooltip: ""
 }
 
@@ -10915,7 +10909,7 @@ ChickenCage: {
 }
 
 FlyJar: {
-	// DisplayName: Jar of Flies
+	DisplayName: 苍蝇罐
 	// Tooltip: ""
 }
 
@@ -10965,12 +10959,12 @@ ForretItem: {
 }
 
 HookedDaggerfish: {
-	// DisplayName: Hooked Daggerfish
+	DisplayName: 钩刃匕首鱼
 	// Tooltip: ""
 }
 
 PandorasPot: {
-	// DisplayName: Pandora's Pot
+	DisplayName: 潘多拉之锅
 	/* Tooltip:
 		'''
 		Releases phantasmal minions based on user's Spirit Level on use
@@ -11011,12 +11005,12 @@ MoonflareSkeletonBanner: {
 }
 
 AnglonicLongsword: {
-	// DisplayName: Anglonic Longsword
+	DisplayName: 安格隆长剑
 	// Tooltip: ""
 }
 
 ElderKey: {
-	// DisplayName: Elder Key
+	DisplayName: 远古钥匙
 	// Tooltip: Used to open a locked chest in an ancient structure
 }
 
@@ -11031,22 +11025,22 @@ DAVEPainting: {
 }
 
 WaterRelicFragment1: {
-	// DisplayName: Holy Shaft Fragment
+	DisplayName: 神圣长柄碎片
 	// Tooltip: "'A piece of an angelic weapon...'"
 }
 
 WaterRelicFragment2: {
-	// DisplayName: Holy Pommel Fragment
+	DisplayName: 神圣柄首碎片
 	// Tooltip: "'A piece of an angelic weapon...'"
 }
 
 LockedElderWoodChest: {
-	// DisplayName: Locked Elder Wood Chest
+	DisplayName: 上锁远古木箱
 	// Tooltip: ""
 }
 
 WaterRelicWeapon: {
-	// DisplayName: Euri, Maelstrom Cutter
+	DisplayName: 漩涡切割者，游漓
 	/* Tooltip:
 		'''
 		Holding left-click will do a 4-hit combo, ending with a spin
@@ -11056,7 +11050,7 @@ WaterRelicWeapon: {
 }
 
 WaterRelicWeapon_Hydrophobic: {
-	// DisplayName: Euri, Maelstrom Cutter (Hydrophobic Attunement)
+	DisplayName: 漩涡切割者，游漓（疏水共鸣）
 	/* Tooltip:
 		'''
 		Holding left-click will do a 4-hit combo, ending with a spin
@@ -11081,67 +11075,67 @@ CruxCardUndeadMages: {
 }
 
 CyberBathtub: {
-	// DisplayName: Cyber Bathtub
+	DisplayName: 赛博浴缸
 	// Tooltip: ""
 }
 
 CyberCandle: {
-	// DisplayName: Cyber Candle
+	DisplayName: 赛博蜡烛
 	// Tooltip: ""
 }
 
 CyberCeilingLamp: {
-	// DisplayName: Cyber Ceiling Lamp
+	DisplayName: 赛博吊灯
 	// Tooltip: ""
 }
 
 CyberClock: {
-	// DisplayName: Cyber Clock
+	DisplayName: 赛博钟
 	// Tooltip: ""
 }
 
 CyberDeskLamp: {
-	// DisplayName: Cyber Desk Lamp
+	DisplayName: 赛博桌灯
 	// Tooltip: ""
 }
 
 CyberDoor: {
-	// DisplayName: Cyber Door
+	DisplayName: 赛博门
 	// Tooltip: ""
 }
 
 CyberDresser: {
-	// DisplayName: Cyber Dresser
+	DisplayName: 赛博梳妆台
 	// Tooltip: ""
 }
 
 CyberLamp: {
-	// DisplayName: Cyber Lamp
+	DisplayName: 赛博灯
 	// Tooltip: ""
 }
 
 CyberLantern: {
-	// DisplayName: Cyber Lantern
+	DisplayName: 赛博灯笼
 	// Tooltip: ""
 }
 
 CyberPiano: {
-	// DisplayName: Cyber Piano
+	DisplayName: 赛博钢琴
 	// Tooltip: ""
 }
 
 CyberSink: {
-	// DisplayName: Cyber Sink
+	DisplayName: 赛博水槽
 	// Tooltip: ""
 }
 
 CyberSofa: {
-	// DisplayName: Cyber Sofa
+	DisplayName: 赛博沙发
 	// Tooltip: ""
 }
 
 CyberWorkBench: {
-	// DisplayName: Cyber Work Bench
+	DisplayName: 赛博工作台
 	// Tooltip: ""
 }
 
@@ -11176,12 +11170,12 @@ TreeBugCage: {
 }
 
 PuppeteerGlove: {
-	// DisplayName: Puppeteer's Glove
+	DisplayName: 傀儡师的手套
 	// Tooltip: Summons a ventriloquist's hand to control you
 }
 
 VentriloquistTrophy: {
-	// DisplayName: Void Ventriloquist Trophy
+	DisplayName: 虚空腹语师纪念章
 	// Tooltip: ""
 }
 
@@ -11191,32 +11185,32 @@ LegoPistol: {
 }
 
 HardenedAsh: {
-	// DisplayName: Hardened Ash
+	DisplayName: 硬化灰烬块
 	// Tooltip: ""
 }
 
 ClockworkTuningFork: {
-	// DisplayName: Clockwork Tuning Fork
+	DisplayName: 发条音叉
 	// Tooltip: Alternates fork and screw on use
 }
 
 BalvathBanner: {
-	// DisplayName: Balvath Banner
+	DisplayName: 巴尔瓦兹旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.Balvath_DHN.DisplayName}"
 }
 
 ElderBalvathBanner: {
-	// DisplayName: Elder Balvath Banner
+	DisplayName: 长者巴尔瓦兹旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.ElderBalvath_DHN.DisplayName}"
 }
 
 TentBlock: {
-	// DisplayName: Tent Block
+	DisplayName: 帐篷块
 	// Tooltip: ""
 }
 
 AnglonicHalberd: {
-	// DisplayName: Noble's Halberd (Pristine Attunement)
+	DisplayName: 贵族长戟（焕新共鸣）
 	/* Tooltip:
 		'''
 		Right-click to thrust the halberd like a {0}
@@ -11227,17 +11221,17 @@ AnglonicHalberd: {
 }
 
 BlueTent: {
-	// DisplayName: Blue Tent
+	DisplayName: 蓝帐篷
 	// Tooltip: ""
 }
 
 CreedAltar: {
-	// DisplayName: Creed Altar
+	DisplayName: 信条祭坛
 	// Tooltip: ""
 }
 
 GreenTent: {
-	// DisplayName: Green Tent
+	DisplayName: 绿帐篷
 	// Tooltip: ""
 }
 
@@ -11247,7 +11241,7 @@ TemplarTent: {
 }
 
 WhiteTent: {
-	// DisplayName: White Tent
+	DisplayName: 白帐篷
 	// Tooltip: ""
 }
 
@@ -11257,47 +11251,47 @@ CommandTent: {
 }
 
 ClothLongtable_End: {
-	// DisplayName: Cloth Longtable (End)
+	DisplayName: 布制长桌（末端）
 	// Tooltip: ""
 }
 
 ClothLongtable_Mid: {
-	// DisplayName: Cloth Longtable (Middle)
+	DisplayName: 布制长桌（中部）
 	// Tooltip: ""
 }
 
 ClothLongtable_Mid2: {
-	// DisplayName: Cloth Longtable (Middle with Chair)
+	DisplayName: 布制长桌（中部，带椅子）
 	// Tooltip: ""
 }
 
 WoodLongtable_End: {
-	// DisplayName: Wooden Longtable (End)
+	DisplayName: 木制长桌（末端）
 	// Tooltip: ""
 }
 
 WoodLongtable_Mid: {
-	// DisplayName: Wooden Longtable (Middle)
+	DisplayName: 木制长桌（中部）
 	// Tooltip: ""
 }
 
 WoodLongtable_Mid2: {
-	// DisplayName: Wooden Longtable (Middle with Chair)
+	DisplayName: 木制长桌（中部，带椅子）
 	// Tooltip: ""
 }
 
 WoodPew: {
-	// DisplayName: Wooden Pew
+	DisplayName: 木制长椅
 	// Tooltip: ""
 }
 
 TentMarker: {
-	// DisplayName: Tent Marker
+	DisplayName: 帐篷标桩
 	// Tooltip: "'A marker for the Templars to plot their tents... whenever they arrive.'"
 }
 
 EaglecrestEffigy: {
-	// DisplayName: Eaglecrest Effigy
+	DisplayName: 鹰冠人偶
 	/* Tooltip:
 		'''
 		Summons up to 6 rockpiles that charge into enemies
@@ -11309,32 +11303,32 @@ EaglecrestEffigy: {
 }
 
 GathicStoneHead: {
-	// DisplayName: Energized Gathic Head
+	DisplayName: 注能加苏石首
 	// Tooltip: ""
 }
 
 WastelandFountain: {
-	// DisplayName: Wasteland Water Fountain
+	DisplayName: 废土喷泉
 	// Tooltip: ""
 }
 
 SoullessCavernsFountain: {
-	// DisplayName: Soulless Water Fountain
+	DisplayName: 失魂喷泉
 	// Tooltip: ""
 }
 
 GhostwingJar: {
-	// DisplayName: Ghostwing Butterfly Jar
+	DisplayName: 幽灵翼蝶罐
 	// Tooltip: ""
 }
 
 WispBugBottle: {
-	// DisplayName: Wisp Bug in a Bottle
+	DisplayName: 幽光虫瓶
 	// Tooltip: ""
 }
 
 EmeraldJavelin: {
-	// DisplayName: Emerald Javelin
+	DisplayName: 翡翠标枪
 	/* Tooltip:
 		'''
 		Hold left-click to charge the javelin, release to throw
@@ -11344,7 +11338,7 @@ EmeraldJavelin: {
 }
 
 DigestiveVat: {
-	// DisplayName: Digestive Vat
+	DisplayName: 消化槽
 	/* Tooltip:
 		'''
 		Emits toxic gas that floats upwards
@@ -11357,7 +11351,7 @@ DigestiveVat: {
 }
 
 SpectralUrn: {
-	// DisplayName: Spectral Urn
+	DisplayName: 幽灵瓮
 	/* Tooltip:
 		'''
 		Launch a spectral missile that scatters into 3 bombs
@@ -11390,7 +11384,7 @@ BookOfBonuses: {
 }
 
 BrokenHellstoneBallista: {
-	// DisplayName: Broken Hellstone Ballista
+	DisplayName: 破损的狱石弩炮
 	// Tooltip: ""
 }
 
@@ -11414,7 +11408,7 @@ FireBouquet: {
 }
 
 TemplarForge: {
-	// DisplayName: Brick Forge
+	DisplayName: 砖炉
 	Tooltip: 用于冶炼矿物
 }
 
@@ -11435,7 +11429,7 @@ DeviousStew: {
 }
 
 CruxCardPack: {
-	// DisplayName: Crux Card Pack
+	DisplayName: 魂符包
 	/* Tooltip:
 		'''
 		Permanently allows spirits to imbue Crux Cards without having any in your inventory
@@ -11444,7 +11438,7 @@ CruxCardPack: {
 }
 
 SafetyPillow: {
-	// DisplayName: Safety Pillow
+	DisplayName: 防护枕
 	/* Tooltip:
 		'''
 		Hitting enemies with physical melee attacks push you away from the target
@@ -11453,17 +11447,17 @@ SafetyPillow: {
 }
 
 BrokenBlueTent: {
-	// DisplayName: Broken Blue Tent
+	DisplayName: 破损的蓝帐篷
 	// Tooltip: ""
 }
 
 BrokenGreenTent: {
-	// DisplayName: Broken Green Tent
+	DisplayName: 破损的绿帐篷
 	// Tooltip: ""
 }
 
 BrokenWhiteTent: {
-	// DisplayName: Broken White Tent
+	DisplayName: 破损的白帐篷
 	// Tooltip: ""
 }
 
@@ -11478,7 +11472,7 @@ GloomMushroomBlock: {
 }
 
 ClockworkSpringbot: {
-	// DisplayName: Cogwork Ratchet
+	DisplayName: 齿轮棘轮
 	/* Tooltip:
 		'''
 		Summons a trio of Springbots that'll explode after a short time
@@ -11511,7 +11505,7 @@ CrackedDrillHead: {
 }
 
 SilverwoodScepter: {
-	// DisplayName: Silverwood Scepter
+	DisplayName: 银木节杖
 	/* Tooltip:
 		'''
 		Hold left-click to create a mechanically-enhanced silverwood tree at cursor point
@@ -11521,12 +11515,12 @@ SilverwoodScepter: {
 }
 
 ArchpriestsStaffTileItem: {
-	// DisplayName: Archpriest's Staff (Placeable)
+	DisplayName: 大祭司杖（可放置）
 	// Tooltip: ""
 }
 
 ArchpriestsStaff: {
-	// DisplayName: Archpriest's Staff
+	DisplayName: 大祭司杖
 	/* Tooltip:
 		'''
 		Conjures six holy feathers that stick into enemies
@@ -11537,7 +11531,7 @@ ArchpriestsStaff: {
 }
 
 HikariteHolySword: {
-	// DisplayName: Hikarite Holy Sword
+	DisplayName: 璨钢圣剑
 	// Tooltip: ""
 }
 
@@ -11567,92 +11561,92 @@ AndroidHead3: {
 }
 
 OnyxwoodHammer: {
-	// DisplayName: Onyxwood Hammer
+	DisplayName: 玛瑙木锤
 	// Tooltip: ""
 }
 
 SilverwoodHammer: {
-	// DisplayName: Silverwood Hammer
+	DisplayName: 银木锤
 	// Tooltip: ""
 }
 
 OnyxwoodSword: {
-	// DisplayName: Onyxwood Sword
+	DisplayName: 玛瑙木剑
 	// Tooltip: ""
 }
 
 SilverwoodSword: {
-	// DisplayName: Silverwood Sword
+	DisplayName: 银木剑
 	// Tooltip: ""
 }
 
 OnyxwoodBow: {
-	// DisplayName: Onyxwood Bow
+	DisplayName: 玛瑙木弓
 	// Tooltip: Fires a stream of three arrows
 }
 
 SilverwoodBow: {
-	// DisplayName: Silverwood Bow
+	DisplayName: 银木弓
 	// Tooltip: Fires a stream of three arrows
 }
 
 BigCasinoTable1: {
-	// DisplayName: Big Casino Table
+	DisplayName: 大型赌场桌子
 	// Tooltip: ""
 }
 
 BigCasinoTable2: {
-	// DisplayName: Big Casino Table
+	DisplayName: 大型赌场桌子
 	// Tooltip: ""
 }
 
 CasinoBar: {
-	// DisplayName: Casino Bar
+	DisplayName: 赌场吧台
 	// Tooltip: ""
 }
 
 CasinoChair: {
-	// DisplayName: Casino Chair
+	DisplayName: 赌场椅子
 	// Tooltip: ""
 }
 
 CasinoDrinks: {
-	// DisplayName: Casino Drink
+	DisplayName: 赌场酒
 	// Tooltip: ""
 }
 
 CasinoJukebox: {
-	// DisplayName: Casino Jukebox
+	DisplayName: 赌场点唱机
 	// Tooltip: ""
 }
 
 CasinoTable: {
-	// DisplayName: Casino Table
+	DisplayName: 赌场桌子
 	// Tooltip: ""
 }
 
 NeonCardsSign: {
-	// DisplayName: Neon Cards Sign
+	DisplayName: 霓虹标识（卡牌）
 	// Tooltip: ""
 }
 
 NeonDrinksSign: {
-	// DisplayName: Neon Drinks Sign
+	DisplayName: 霓虹标识（酒）
 	// Tooltip: ""
 }
 
 NeonSlotsSign: {
-	// DisplayName: Neon Slots Sign
+	DisplayName: 霓虹标识（老虎机）
 	// Tooltip: ""
 }
 
 SlotsMachine: {
-	// DisplayName: Slot Machine
+	DisplayName: 老虎机
 	// Tooltip: ""
 }
 
 BastionGate: {
-	// DisplayName: Bastion Gate
+	DisplayName: 要塞大门
 	// Tooltip: ""
 }
 
@@ -11682,17 +11676,17 @@ ViciousChickenBanner: {
 }
 
 BlazingThrone: {
-	// DisplayName: Blazing Throne
+	DisplayName: 炽焰王座
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 BlazingThroneSafe: {
-	// DisplayName: Blazing Throne
+	DisplayName: 炽焰王座
 	// Tooltip: ""
 }
 
 RenounceDarkness: {
-	// DisplayName: Renounce Darkness
+	DisplayName: 弃暗投明
 	/* Tooltip:
 		'''
 		Hold left-click to convert your {0} weapons into {1} weapons
@@ -11702,42 +11696,42 @@ RenounceDarkness: {
 }
 
 InnerSewerGate: {
-	// DisplayName: Magmaways Gate
+	DisplayName: 熔岩之路大门
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 NozaCageForNoza: {
-	// DisplayName: Noza Cage for Noza
+	DisplayName: 诺扎的笼子
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 GardenOfGracePainting: {
-	// DisplayName: Garden Of Grace
+	DisplayName: 格蕾丝的花园
 	Tooltip: “A. Tied”
 }
 
 CasinoBarStool: {
-	// DisplayName: Casino Bar Stool
+	DisplayName: 赌场酒吧凳
 	// Tooltip: ""
 }
 
 FlowingLavafallWall: {
-	// DisplayName: Flowing Lavafall Wall
+	DisplayName: 流动熔岩瀑布墙
 	// Tooltip: ""
 }
 
 DarkShinkiteBrickWall: {
-	// DisplayName: Dark Shinkite Brick Wall
+	DisplayName: 暗绯红钢砖墙
 	// Tooltip: ""
 }
 
 AshWoodSign: {
-	// DisplayName: Ash Wood Sign
+	DisplayName: 灰烬木标牌
 	// Tooltip: ""
 }
 
 NozaSign: {
-	// DisplayName: Heart-Signed Ash Wood Sign
+	DisplayName: 标心的灰烬木标牌
 	// Tooltip: ""
 }
 
@@ -11752,7 +11746,7 @@ ElderWoodStaff: {
 }
 
 ChiefWarriorsHelmet: {
-	// DisplayName: Chief-Warrior's Iron Realm Helmet
+	DisplayName: 首席战士的钢铁联邦头盔
 	// Tooltip: ""
 }
 
@@ -11815,12 +11809,12 @@ TemplarBattlePlans: {
 }
 
 BastionCasinoBox: {
-	// DisplayName: Music Box (Bastion Casino)
+	DisplayName: 音乐盒（要塞赌场）
 	// Tooltip: MaestroVGM - Devil's Den
 }
 
 Tanto: {
-	// DisplayName: Tanto
+	DisplayName: 短刀
 	/* Tooltip:
 		'''
 		Hold left-click to prepare a lunging slice
@@ -11829,32 +11823,32 @@ Tanto: {
 }
 
 WarImpBanner: {
-	// DisplayName: War Imp Banner
+	DisplayName: 战争小鬼旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.WarImp.DisplayName}"
 }
 
 HollowfireDemonBanner: {
-	// DisplayName: Hollowfire Demon Banner
+	DisplayName: 浮焰恶魔旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.HollowfireDemon.DisplayName}"
 }
 
 RuneChip: {
-	// DisplayName: Rune Chip
+	DisplayName: 符文筹码
 	// Tooltip: ""
 }
 
 OnyxwoodHamaxe: {
-	// DisplayName: Onyxwood Hamaxe
+	DisplayName: 玛瑙木锤斧
 	// Tooltip: ""
 }
 
 SilverwoodHamaxe: {
-	// DisplayName: Silverwood Hamaxe
+	DisplayName: 银木锤斧
 	// Tooltip: ""
 }
 
 JungleTotem: {
-	// DisplayName: Plaque of the Dead
+	DisplayName: 亡者牌匾
 	/* Tooltip:
 		'''
 		Effects from gaining Spirit Levels will also occur from losing Spirit Levels
@@ -11870,7 +11864,7 @@ JungleStatuette: {
 }
 
 GuiltyGutter: {
-	// DisplayName: Guilty Gutter
+	DisplayName: 罪孽血槽
 	// Tooltip: ""
 }
 
@@ -11885,7 +11879,7 @@ WallReplacer: {
 }
 
 SlateBigBrickWall: {
-	// DisplayName: Big Slate Brick Wall
+	DisplayName: 大型板岩砖墙
 	// Tooltip: ""
 }
 
@@ -11903,7 +11897,7 @@ SpiritBanjo: {
 }
 
 ShadowflameWickerMan: {
-	// DisplayName: Wicker Witch
+	DisplayName: 柳条女巫
 	/* Tooltip:
 		'''
 		Fires flaming souls from behind the user that rebound towards the cursor
@@ -11926,7 +11920,7 @@ Lavagna: {
 }
 
 PlagueSurgeonHood: {
-	// DisplayName: Plague Surgeon Hood
+	DisplayName: 疫医兜帽
 	/* Tooltip:
 		'''
 		6% increased ritual damage
@@ -11935,7 +11929,7 @@ PlagueSurgeonHood: {
 }
 
 PlagueSurgeonVest: {
-	// DisplayName: Plague Surgeon Vest
+	DisplayName: 疫医背心
 	/* Tooltip:
 		'''
 		6% increased ritual damage
@@ -11944,7 +11938,7 @@ PlagueSurgeonVest: {
 }
 
 PlagueSurgeonLeggings: {
-	// DisplayName: Plague Surgeon Leggings
+	DisplayName: 疫医护腿
 	/* Tooltip:
 		'''
 		6% increased ritual damage
@@ -11954,7 +11948,7 @@ PlagueSurgeonLeggings: {
 }
 
 FlockLegs: {
-	// DisplayName: Flock Keeper Leggings
+	DisplayName: 牧羊人护腿
 	/* Tooltip:
 		'''
 		Increases your max number of minions by 2
@@ -11964,7 +11958,7 @@ FlockLegs: {
 }
 
 FlockHead: {
-	// DisplayName: Flock Keeper Antlers
+	DisplayName: 牧羊人之角
 	/* Tooltip:
 		'''
 		Increases summon damage by 20%
@@ -11973,7 +11967,7 @@ FlockHead: {
 }
 
 FlockHead2: {
-	// DisplayName: Flock Keeper Tiara
+	DisplayName: 牧羊人之冠
 	/* Tooltip:
 		'''
 		Increases your max number of minions by 2
@@ -11982,7 +11976,7 @@ FlockHead2: {
 }
 
 FlockBody: {
-	// DisplayName: Flock Keeper Robe
+	DisplayName: 牧羊人斗篷
 	/* Tooltip:
 		'''
 		Increases your max number of minions by 2
@@ -11992,7 +11986,7 @@ FlockBody: {
 }
 
 BalancedBlades: {
-	// DisplayName: Balanced Blades
+	DisplayName: 均衡双刃
 	/* Tooltip:
 		'''
 		Swings a {0} and {1} blade
@@ -12001,17 +11995,17 @@ BalancedBlades: {
 }
 
 VenomousFangs: {
-	// DisplayName: Venomous Fangs
+	DisplayName: 毒牙
 	// Tooltip: Right-click to increase your Spirit Level by 1 at the cost of inflicting yourself with venom
 }
 
 KeepAnvil: {
-	// DisplayName: Ancient Keep Anvil
+	DisplayName: 远古主堡铁砧
 	// Tooltip: Used to craft items from evergold bars
 }
 
 ClockworkInfusionStaff: {
-	// DisplayName: Clockwork Infusion Staff
+	DisplayName: 发条注魔法杖
 	/* Tooltip:
 		'''
 		Builds clockwork beetles that come to life with an offering of mana
@@ -12022,12 +12016,12 @@ ClockworkInfusionStaff: {
 }
 
 AncientSmelteryUnsafe: {
-	// DisplayName: Ancient Smeltery
+	DisplayName: 远古冶炼炉
 	Tooltip: "[c/ff0000:不可破坏]"
 }
 
 InfectedBoneSaw: {
-	// DisplayName: Infected Bone Saw
+	DisplayName: 感染骨锯
 	// Tooltip: ""
 }
 
@@ -12037,7 +12031,7 @@ AlrokHelmet: {
 }
 
 AutomatonMask: {
-	// DisplayName: Automaton Mask
+	DisplayName: 自动机面具
 	// Tooltip: ""
 }
 
@@ -12047,12 +12041,12 @@ ReversedCrown: {
 }
 
 DylithBox1: {
-	// DisplayName: Music Box (The Fool)
+	DisplayName: 音乐盒（愚者）
 	// Tooltip: musicman - Forgotten Gold
 }
 
 DylithBox2: {
-	// DisplayName: Music Box (Epidotra's Protector)
+	DisplayName: 音乐盒（埃庇多特的守护者）
 	// Tooltip: musicman - Heart of Epidotra
 }
 
@@ -12066,12 +12060,12 @@ PocketClock: {
 }
 
 FoolTrophy: {
-	// DisplayName: The Fool Trophy
+	DisplayName: 愚者纪念章
 	// Tooltip: ""
 }
 
 GarethsTome: {
-	// DisplayName: Gareth's Hand
+	DisplayName: 加雷斯之手
 	/* Tooltip:
 		'''
 		{$Mods.Redemption.GenericTooltips.AuraSentry}
@@ -12093,17 +12087,17 @@ RikisTome: {
 }
 
 SpaceMechRadar: {
-	// DisplayName: Orbital Loader Radar
+	DisplayName: 轨道装载雷达
 	// Tooltip: Calls an Orbital Loader Mk.II to your location
 }
 
 EymenRelic: {
-	// DisplayName: Eymen Relic
+	DisplayName: 埃蒙圣物
 	// Tooltip: ""
 }
 
 NozaRelic: {
-	// DisplayName: Noza Relic
+	DisplayName: 诺扎圣物
 	// Tooltip: ""
 }
 
@@ -12128,12 +12122,12 @@ CragfishItem: {
 }
 
 EvergoldBugItem: {
-	// DisplayName: Goldplate Beetle
+	DisplayName: 镀金甲虫
 	// Tooltip: ""
 }
 
 FoolRelic: {
-	// DisplayName: Fool Relic
+	DisplayName: 愚者圣物
 	// Tooltip: ""
 }
 
@@ -12148,17 +12142,17 @@ PoppySeeds: {
 }
 
 EymenTrophy: {
-	// DisplayName: Eymen Trophy
+	DisplayName: 埃蒙纪念章
 	// Tooltip: ""
 }
 
 NozaTrophy: {
-	// DisplayName: Noza Trophy
+	DisplayName: 诺扎纪念章
 	// Tooltip: ""
 }
 
 CrystalMagnolia: {
-	// DisplayName: Crystal Magnolia
+	DisplayName: 水晶玉兰
 	/* Tooltip:
 		'''
 		Permanently increases maximum mana by 100
@@ -12167,22 +12161,22 @@ CrystalMagnolia: {
 }
 
 EymenBox: {
-	// DisplayName: Music Box (Eymen)
+	DisplayName: 音乐盒（埃蒙）
 	// Tooltip: MaestroVGM - Divine Retribution
 }
 
 NozaBox: {
-	// DisplayName: Music Box (Noza)
+	DisplayName: 音乐盒（诺扎）
 	// Tooltip: Yuri O - Cage Match
 }
 
 SilverwoodAcorn: {
-	// DisplayName: Silverwood Acorn
+	DisplayName: 银木橡果
 	// Tooltip: ""
 }
 
 ShadowAcorn: {
-	// DisplayName: Shadow Acorn
+	DisplayName: 暗影橡果
 	// Tooltip: ""
 }
 
@@ -12192,17 +12186,17 @@ StrathiquiPainting: {
 }
 
 BloodCrystalShards: {
-	// DisplayName: Blood Crystal Shards
+	DisplayName: 血晶碎片
 	// Tooltip: ""
 }
 
 NozaGate: {
-	// DisplayName: Noza Gate
+	DisplayName: 诺扎大门
 	// Tooltip: ""
 }
 
 ScarletSkewer: {
-	// DisplayName: Scarlet Skewer
+	DisplayName: 猩红穿刺
 	Tooltip:
 		'''
 		伸出刺矛刺入弱小的敌人体内，把他们叉住
@@ -12217,12 +12211,12 @@ SleepingStonesPainting: {
 }
 
 DemonSnailItem: {
-	// DisplayName: Lava Wader
+	DisplayName: 熔岩涉行者
 	// Tooltip: ""
 }
 
 BastionLever: {
-	// DisplayName: Bastion Lever
+	DisplayName: 要塞控制杆
 	// Tooltip: ""
 }
 
@@ -12252,17 +12246,17 @@ TemplarAmbushBox: {
 }
 
 DemonForgeTent: {
-	// DisplayName: Demon Forge Tent
+	DisplayName: 恶魔锻造帐篷
 	// Tooltip: ""
 }
 
 DemonShopTent: {
-	// DisplayName: Demon Shop Tent
+	DisplayName: 恶魔商店帐篷
 	// Tooltip: ""
 }
 
 DemonTailorTent: {
-	// DisplayName: Demon Tailor Tent
+	DisplayName: 恶魔裁缝帐篷
 	// Tooltip: ""
 }
 
@@ -12277,7 +12271,7 @@ MoltenGolemPlush: {
 }
 
 CursedStake: {
-	// DisplayName: Cursed Stake & Mallet
+	DisplayName: 诅咒尖锥与木槌
 	/* Tooltip:
 		'''
 		Tosses a short ranged stake that sticks into the enemy
@@ -12287,27 +12281,27 @@ CursedStake: {
 }
 
 AncientTrepinine: {
-	// DisplayName: Ancient Trepinine
+	DisplayName: 远古穿颅匕
 	// Tooltip: Right-clicking drains 1 Spirit Level to self-trepanate, releasing homing spirits
 }
 
 CinderChurchPamphlet: {
-	// DisplayName: Cinder Pamphlet
+	DisplayName: 余烬短信
 	// Tooltip: ""
 }
 
 CursedShinkiteBody: {
-	// DisplayName: Shinkite Curseplate
+	DisplayName: 绯红钢咒铠
 	// Tooltip: ""
 }
 
 CursedShinkiteHead: {
-	// DisplayName: Shinkite Cursedhelm
+	DisplayName: 绯红钢咒盔
 	// Tooltip: ""
 }
 
 CursedShinkiteLeggings: {
-	// DisplayName: Cursed Shinkite Greaves
+	DisplayName: 诅咒绯红钢护胫
 	// Tooltip: ""
 }
 
@@ -12326,7 +12320,7 @@ BuzzsawRail: {
 }
 
 UndownerDialogue: {
-	// DisplayName: Dialogue Undowner
+	DisplayName: 对话取消器
 	/* Tooltip:
 		'''
 		Resets all dialogue-related data
@@ -12340,7 +12334,7 @@ SkivixAnatomyPainting: {
 }
 
 PocketOpus: {
-	// DisplayName: Pocket Opus
+	DisplayName: 口袋巨著
 	/* Tooltip:
 		'''
 		Casts homing lightmass
@@ -12349,7 +12343,7 @@ PocketOpus: {
 }
 
 PocketOpusPlaceable: {
-	// DisplayName: Pocket Opus (Placeable)
+	DisplayName: 口袋巨著（可放置）
 	// Tooltip: ""
 }
 
@@ -12359,32 +12353,32 @@ DevilsAdvocateSequel: {
 }
 
 DemonYapperHood: {
-	// DisplayName: Cinder Follower Hood
+	DisplayName: 余烬追随者兜帽
 	// Tooltip: ""
 }
 
 DemonYapperRobes: {
-	// DisplayName: Cinder Follower Robes
+	DisplayName: 余烬追随者斗篷
 	// Tooltip: ""
 }
 
 ImpTailorCoat: {
-	// DisplayName: Devilish Tailor Coat
+	DisplayName: 魔鬼裁缝外套
 	// Tooltip: ""
 }
 
 ImpTailorHat: {
-	// DisplayName: Devilish Tailor Hat
+	DisplayName: 魔鬼裁缝帽
 	// Tooltip: ""
 }
 
 DemonDealerJacket: {
-	// DisplayName: Demon Dealer Jacket
+	DisplayName: 恶魔商贩夹克
 	// Tooltip: ""
 }
 
 DemonDealerSkirt: {
-	// DisplayName: Demon Dealer Skirt
+	DisplayName: 恶魔商贩裙
 	// Tooltip: ""
 }
 
@@ -12394,22 +12388,22 @@ TemplarTabard: {
 }
 
 SmoothEvergold: {
-	// DisplayName: Smooth Evergold Block
+	DisplayName: 光滑亘金砖
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 SmoothEvergoldSafe: {
-	// DisplayName: Smooth Evergold Block
+	DisplayName: 光滑亘金砖
 	// Tooltip: ""
 }
 
 ChlorophyteDagger: {
-	// DisplayName: Chlorophyte Dagger
+	DisplayName: 叶绿匕首
 	// Tooltip: ""
 }
 
 BranchOfRauni: {
-	// DisplayName: Branch of Rauni
+	DisplayName: 劳尼的树枝
 	/* Tooltip:
 		'''
 		Casts a large amount of branches and acorns to float above the user
@@ -12423,17 +12417,17 @@ BranchOfRauni: {
 }
 
 AsherStatue: {
-	// DisplayName: Asher Statue
+	DisplayName: 阿什尔雕像
 	// Tooltip: ""
 }
 
 GroundcherrySeeds: {
-	// DisplayName: Groundcherry Seeds
+	DisplayName: 灯笼果种子
 	// Tooltip: Summons a ridable Doci Longstrider
 }
 
 HikariteSpiritWeapon: {
-	// DisplayName: Heaven Splitter
+	DisplayName: 天堂穿裂枪
 	/* Tooltip:
 		'''
 		Throw a heavenly spear that can stick into enemies
@@ -12446,7 +12440,7 @@ HikariteSpiritWeapon: {
 }
 
 StitchedRags: {
-	// DisplayName: Stitched Rags
+	DisplayName: 缝补破布
 	// Tooltip: "'A common offering to passing vagrants to keep them warm on their endless pilgrimage'"
 }
 
@@ -12466,17 +12460,17 @@ ObsidianStatuette: {
 }
 
 BewitchingImpDress: {
-	// DisplayName: Bewitching Imp Dress
+	DisplayName: 巫术小鬼裙
 	// Tooltip: ""
 }
 
 BewitchingImpHat: {
-	// DisplayName: Bewitching Imp Hat
+	DisplayName: 巫术小鬼帽
 	// Tooltip: ""
 }
 
 BalvathSash: {
-	// DisplayName: Balvath Sash (Black)
+	DisplayName: 巴尔瓦兹饰带（黑）
 	// Tooltip: ""
 }
 
@@ -12486,7 +12480,7 @@ BalvathSash2: {
 }
 
 BalvathTunic: {
-	// DisplayName: Balvath Tunic (Black)
+	DisplayName: 巴尔瓦兹束腰外衣（黑）
 	// Tooltip: ""
 }
 
@@ -12496,7 +12490,7 @@ BalvathTunic2: {
 }
 
 BalvathWraps: {
-	// DisplayName: Balvath Wraps (Black)
+	DisplayName: 巴尔瓦兹裹布（黑）
 	// Tooltip: ""
 }
 
@@ -12506,22 +12500,22 @@ BalvathWraps2: {
 }
 
 SilverwoodBasket: {
-	// DisplayName: Silverwood Basket
+	DisplayName: 银木篮
 	// Tooltip: ""
 }
 
 EvergoldenFishingRod: {
-	// DisplayName: Evergolden Fishing Rod
+	DisplayName: 亘金鱼竿
 	// Tooltip: Allows fishing in lava
 }
 
 FisherAutomaton: {
-	// DisplayName: Fisher Automaton
+	DisplayName: 钓鱼自动机
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 VagrantsLantern: {
-	// DisplayName: Vagrant's Lantern
+	DisplayName: 游荡者灯笼
 	/* Tooltip:
 		'''
 		Can be held
@@ -12531,7 +12525,7 @@ VagrantsLantern: {
 }
 
 AncientAlloyBrickWall: {
-	// DisplayName: Ancient Alloy Brick Wall
+	DisplayName: 远古合金砖墙
 	// Tooltip: ""
 }
 
@@ -12541,27 +12535,27 @@ AncientHallBrickWall: {
 }
 
 SilverwoodWall: {
-	// DisplayName: Silverwood Wall
+	DisplayName: 银木墙
 	// Tooltip: ""
 }
 
 EvergoldBrickWall: {
-	// DisplayName: Evergold Brick Wall
+	DisplayName: 亘金砖墙
 	// Tooltip: ""
 }
 
 GildedSlateBrickWall: {
-	// DisplayName: Gilded Slate Brick Wall
+	DisplayName: 镀金板岩砖墙
 	// Tooltip: ""
 }
 
 Stethoscope: {
-	// DisplayName: Stethoscope
+	DisplayName: 听诊器
 	// Tooltip: Displays life regeneration per second
 }
 
 OuijaBoard: {
-	// DisplayName: Ouija Board
+	DisplayName: 通灵板
 	/* Tooltip:
 		'''
 		Raises wandering spirits from below that roam near the cursor
@@ -12575,7 +12569,7 @@ OuijaBoard: {
 }
 
 CinderWitnessBanner: {
-	// DisplayName: Cinder Witness Banner
+	DisplayName: 余烬见证者旗
 	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.CinderWitness.DisplayName}"
 }
 
@@ -12585,22 +12579,22 @@ EnergizedGathicStone: {
 }
 
 AshWoodBarrel: {
-	// DisplayName: Ash Wood Barrel
+	DisplayName: 灰烬木桶
 	// Tooltip: ""
 }
 
 BastionAnvil: {
-	// DisplayName: Bastion Anvil
+	DisplayName: 要塞铁砧
 	// Tooltip: Functions as a normal anvil
 }
 
 AshWoodBarrelWide: {
-	// DisplayName: Wide Ash Wood Barrel
+	DisplayName: 宽灰烬木桶
 	// Tooltip: ""
 }
 
 SewingMachine: {
-	// DisplayName: Sewing Machine
+	DisplayName: 缝纫机
 	// Tooltip: Used for crafting cloth
 }
 
@@ -12610,32 +12604,32 @@ CasinoChandelier: {
 }
 
 DemonVIPHat: {
-	// DisplayName: Demon VIP Hat
+	DisplayName: 恶魔VIP帽
 	// Tooltip: ""
 }
 
 UndownerGG: {
-	// DisplayName: Golden Gateway Undowner
+	DisplayName: 黄金大门关闭器
 	// Tooltip: Resets Templar/Bastion content and Golden Gateway
 }
 
 EymenGrave: {
-	// DisplayName: Eymen's Tombstone
+	DisplayName: 埃蒙的碑石
 	// Tooltip: ""
 }
 
 HeavensCore: {
-	// DisplayName: Heaven's Core
+	DisplayName: 天堂核心
 	// Tooltip: Causes the sky to glisten with Hikarite
 }
 
 HikaritePickaxe: {
-	// DisplayName: Hikarite Pickaxe Axe
+	DisplayName: 璨钢镐斧
 	// Tooltip: Can mine Hikarite
 }
 
 BloodBand: {
-	// DisplayName: Blood Band
+	DisplayName: 血束带
 	/* Tooltip:
 		'''
 		Slowly regenerates life
@@ -12646,7 +12640,7 @@ BloodBand: {
 }
 
 VampiresCross: {
-	// DisplayName: Vampire's Cross
+	DisplayName: 吸血鬼十字
 	/* Tooltip:
 		'''
 		Increases length of invincibility after taking damage
@@ -12657,7 +12651,7 @@ VampiresCross: {
 }
 
 BleedingSun: {
-	// DisplayName: Bleeding Sun
+	DisplayName: 泣血之阳
 	/* Tooltip:
 		'''
 		Hold left-click to conjure a tiny bleeding sun and charge it up, draining mana
@@ -12667,7 +12661,7 @@ BleedingSun: {
 }
 
 JudgementCross: {
-	// DisplayName: Judgement Cross
+	DisplayName: 审判十字
 	/* Tooltip:
 		'''
 		Fires 4 lasers from the heavens that converge at cursor point
@@ -12676,7 +12670,7 @@ JudgementCross: {
 }
 
 SickeningSlugStaff: {
-	// DisplayName: Sickening Slug Staff
+	DisplayName: 致病蛞蝓法杖
 	/* Tooltip:
 		'''
 		Summons Rul'gon Parasites that feast their way into organic enemies
@@ -12685,12 +12679,12 @@ SickeningSlugStaff: {
 }
 
 SlayerShipModel: {
-	// DisplayName: Model Cruiser Ship
+	DisplayName: 战舰模型
 	// Tooltip: ""
 }
 
 CinderGazerStaff: {
-	// DisplayName: Cinder Chorus Staff
+	DisplayName: 余烬合唱团法杖
 	/* Tooltip:
 		'''
 		Summons a small Cinder Witness to fight for you
@@ -12699,7 +12693,7 @@ CinderGazerStaff: {
 }
 
 CinderGazerStaff_Anrthre: {
-	// DisplayName: Cinder Chorus Staff (Heavy Attunement)
+	DisplayName: 余烬合唱团法杖（重型共鸣）
 	/* Tooltip:
 		'''
 		Summons a small Cinder Witness to fight for you
@@ -12709,7 +12703,7 @@ CinderGazerStaff_Anrthre: {
 }
 
 CinderGazerStaff_DemonSpirit: {
-	// DisplayName: Cinder Chorus Staff (Spirit Attunement)
+	DisplayName: 余烬合唱团法杖（灵魂共鸣）
 	/* Tooltip:
 		'''
 		{$CommonItemTooltip.Sentry}
@@ -12719,7 +12713,7 @@ CinderGazerStaff_DemonSpirit: {
 }
 
 CinderGazerStaff_Yapper: {
-	// DisplayName: Cinder Chorus Staff (Light Attunement)
+	DisplayName: 余烬合唱团法杖（轻型共鸣）
 	/* Tooltip:
 		'''
 		Summons a small Cinder Witness to fight for you
@@ -12728,22 +12722,22 @@ CinderGazerStaff_Yapper: {
 }
 
 DragonTooth: {
-	// DisplayName: Dragon Tooth
+	DisplayName: 龙牙
 	// Tooltip: ""
 }
 
 PureIronParryingDagger: {
-	// DisplayName: Iron Realm Gauche
+	DisplayName: 钢铁联邦格挡匕首
 	// Tooltip: Right-click to parry a physical hit
 }
 
 GiantGoldenChandelier: {
-	// DisplayName: Giant Golden Chandelier
+	DisplayName: 巨型金吊灯
 	// Tooltip: ""
 }
 
 TemplarSandwich: {
-	// DisplayName: Templar Sandwich
+	DisplayName: 圣殿骑士三明治
 	/* Tooltip:
 		'''
 		Give to the friendly NPCs that requested the order
@@ -12752,7 +12746,7 @@ TemplarSandwich: {
 }
 
 TemplarSalad: {
-	// DisplayName: Templar Salad
+	DisplayName: 圣殿骑士沙拉
 	/* Tooltip:
 		'''
 		Give to the friendly NPCs that requested the order
@@ -12761,7 +12755,7 @@ TemplarSalad: {
 }
 
 TemplarStew: {
-	// DisplayName: Templar Stew
+	DisplayName: 圣殿骑士炖菜
 	/* Tooltip:
 		'''
 		Give to the friendly NPCs that requested the order
@@ -12770,7 +12764,7 @@ TemplarStew: {
 }
 
 CrystalSkull: {
-	// DisplayName: Crystal Skull
+	DisplayName: 水晶头骨
 	/* Tooltip:
 		'''
 		Fires psychic beams at nearby enemies
@@ -12783,17 +12777,17 @@ CrystalSkull: {
 }
 
 ScarletEye: {
-	// DisplayName: Scarlet Eye
+	DisplayName: 猩红之眼
 	// Tooltip: "'Something stirs beyond the bedrock...'"
 }
 
 BloodBeckonerTileItem: {
-	// DisplayName: Blood Beckoner
+	DisplayName: 血红招灾者
 	// Tooltip: ""
 }
 
 ScarletSkull: {
-	// DisplayName: Scarlet Skull
+	DisplayName: 猩红颅骨
 	// Tooltip: ""
 }
 
@@ -12803,7 +12797,7 @@ InfectedEye: {
 }
 
 BloodBeckoner: {
-	// DisplayName: Blood Beckoner
+	DisplayName: 血红招灾者
 	/* Tooltip:
 		'''
 		Summons something giant...
@@ -12813,7 +12807,7 @@ BloodBeckoner: {
 }
 
 BloodthirstyDagger: {
-	// DisplayName: Bloodthirster
+	DisplayName: 渴血刃
 	/* Tooltip:
 		'''
 		Sacrificial knives gain life-steal
@@ -12823,17 +12817,17 @@ BloodthirstyDagger: {
 }
 
 SpiritualRemedy: {
-	// DisplayName: Spiritual Remedy
+	DisplayName: 灵魂良药
 	// Tooltip: Collecting spirit restores life
 }
 
 SoulSucker: {
-	// DisplayName: Soul-Sucker 5000
+	DisplayName: 吸魂器-5000
 	// Tooltip: Vacuums spirit and souls over a long distance
 }
 
 SolidSoulPotion: {
-	// DisplayName: Ironwill Potion
+	DisplayName: 钢铁意志药水
 	/* Tooltip:
 		'''
 		Increase defense by 12 upon your Spirit Level increasing
@@ -12842,7 +12836,7 @@ SolidSoulPotion: {
 }
 
 SpectralBond: {
-	// DisplayName: Spectral Bond
+	DisplayName: 幽魂纽带
 	// Tooltip: Increases defense and ritual critical strike chance based on your current Spirit Level
 	/* SpecialTooltip:
 		'''
@@ -12852,12 +12846,12 @@ SpectralBond: {
 }
 
 ShadeTempleBigWall: {
-	// DisplayName: Shadestone Temple Wall
+	DisplayName: 堕影石神庙墙
 	// Tooltip: ""
 }
 
 KeepChapelBigWall: {
-	// DisplayName: Keep Chapel Wall
+	DisplayName: 主堡教堂墙
 	// Tooltip: ""
 }
 
@@ -12867,7 +12861,7 @@ CloakedDuelistHood: {
 }
 
 CinderShiv: {
-	// DisplayName: Cinder Shiv
+	DisplayName: 余烬剃刀
 	/* Tooltip:
 		'''
 		Throw a shiv that arcs towards your cursor, leaving embers in its wake
@@ -12877,97 +12871,97 @@ CinderShiv: {
 }
 
 AncientGoldGrassSeeds: {
-	// DisplayName: Ancient Gold Grass Seeds
+	DisplayName: 远古金草种子
 	// Tooltip: ""
 }
 
 BannerDelta2: {
-	// DisplayName: Keep Banner (Delta, Green)
+	DisplayName: 主堡旗（德尔塔，绿）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerFool2: {
-	// DisplayName: Keep Banner (Dylith, Green)
+	DisplayName: 主堡旗（迪利斯，绿）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerForge2: {
-	// DisplayName: Keep Banner (Forge, Green)
+	DisplayName: 主堡旗（锻造，绿）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerSword2: {
-	// DisplayName: Keep Banner (Sword, Green)
+	DisplayName: 主堡旗（剑，绿）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerTattered2: {
-	// DisplayName: Tattered Keep Banner (Green)
+	DisplayName: 残破的主堡旗（绿）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 SmallKeepBanner2: {
-	// DisplayName: Small Keep Banner (Green)
+	DisplayName: 小型主堡旗（绿）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerDelta3: {
-	// DisplayName: Keep Banner (Delta, Blue)
+	DisplayName: 主堡旗（德尔塔，蓝）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerFool3: {
-	// DisplayName: Keep Banner (Dylith, Blue)
+	DisplayName: 主堡旗（迪利斯，蓝）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerForge3: {
-	// DisplayName: Keep Banner (Forge, Blue)
+	DisplayName: 主堡旗（锻造，蓝）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerSword3: {
-	// DisplayName: Keep Banner (Sword, Blue)
+	DisplayName: 主堡旗（剑，蓝）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 BannerTattered3: {
-	// DisplayName: Tattered Keep Banner (Blue)
+	DisplayName: 残破的主堡旗（蓝）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 SmallKeepBanner3: {
-	// DisplayName: Small Keep Banner (Blue)
+	DisplayName: 小型主堡旗（蓝）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 SilverwoodFence: {
-	// DisplayName: Silverwood Fence
+	DisplayName: 银木栅栏
 	// Tooltip: ""
 }
 
 TwistedSilverwoodFence: {
-	// DisplayName: Twisted Silverwood Wall
+	DisplayName: 扭曲银木栅栏
 	// Tooltip: ""
 }
 
 RegalCarpet: {
-	// DisplayName: Regal Carpet
+	DisplayName: 皇家地毯
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 RegalCarpetBlue: {
-	// DisplayName: Regal Carpet (Blue)
+	DisplayName: 皇家地毯（蓝）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 RegalCarpetGreen: {
-	// DisplayName: Regal Carpet (Green)
+	DisplayName: 皇家地毯（绿）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 Sesshoseki: {
-	// DisplayName: Sesshoseki
+	DisplayName: 杀生石
 	/* Tooltip:
 		'''
 		Ignites an arcane ember on cursor position that inflicts Fox Fire
@@ -12981,7 +12975,7 @@ Sesshoseki: {
 }
 
 SmolderingCenser: {
-	// DisplayName: Smoldering Censer
+	DisplayName: 熏烟香炉
 	/* Tooltip:
 		'''
 		Conjures divine orbs from the censer, consuming spirits as a fuel
@@ -12993,22 +12987,22 @@ SmolderingCenser: {
 }
 
 AncientStatue_Angel: {
-	// DisplayName: Ancient Angel of the Depths Statue
+	DisplayName: 远古深渊天使雕像
 	// Tooltip: ""
 }
 
 RegalBanner: {
-	// DisplayName: Regal Banner
+	DisplayName: 皇家旗
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 RegalBannerBlue: {
-	// DisplayName: Regal Banner (Blue)
+	DisplayName: 皇家旗（蓝）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 RegalBannerGreen: {
-	// DisplayName: Regal Banner (Green)
+	DisplayName: 皇家旗（绿）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
@@ -13023,7 +13017,7 @@ WeirdBloomPainting: {
 }
 
 CogRail: {
-	// DisplayName: Cog Rail
+	DisplayName: 齿轮轨道
 	/* Tooltip:
 		'''
 		Can be hammered into an origin rail that spawns a cog
@@ -13042,7 +13036,7 @@ TallAncientGrassSeeds: {
 }
 
 SoullessKeeperBox: {
-	// DisplayName: Music Box (Soulless Keeper)
+	DisplayName: 音乐盒（失魂守夜人）
 	// Tooltip: Yuri O - Crushing Silence
 }
 
@@ -13067,7 +13061,7 @@ SoullessAqueductsBox: {
 }
 
 BustedZoneAccessPanel: {
-	// DisplayName: Busted Lab Access Panel - 0
+	DisplayName: 受损的实验室同行面板-0
 	// Tooltip: ""
 	/* Lore:
 		'''
@@ -13079,12 +13073,12 @@ BustedZoneAccessPanel: {
 }
 
 ShadeTempleWindow: {
-	// DisplayName: Shadestone Temple Window
+	DisplayName: 堕影石神庙窗户
 	// Tooltip: ""
 }
 
 ShadeTempleWindow2: {
-	// DisplayName: Giant Shadestone Temple Window
+	DisplayName: 巨型堕影石神庙窗户
 	// Tooltip: ""
 }
 
@@ -13094,7 +13088,7 @@ AncientStatue_BigGareth: {
 }
 
 RegalBannerBig: {
-	// DisplayName: Large Regal Banner
+	DisplayName: 大型皇家旗
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
@@ -13104,12 +13098,12 @@ RegalBannerBigBlue: {
 }
 
 RegalBannerBigGreen: {
-	// DisplayName: Large Regal Banner (Green)
+	DisplayName: 大型皇家旗（绿）
 	// Tooltip: Right Click while holding Shift to cycle through styles
 }
 
 FeatherOfLight: {
-	// DisplayName: Feather Of Light
+	DisplayName: 光之羽
 	// Tooltip: The knife makes a lightspeed jump to slash the cursor position
 }
 
@@ -13174,7 +13168,7 @@ WandererFigurine: {
 }
 
 OmegaSlayerBag: {
-	// DisplayName: Treasure Box (Final Prototype)
+	DisplayName: 宝藏盒（最终原型机）
 	// Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
@@ -13198,7 +13192,7 @@ HolyAllianceStatue2: {
 }
 
 OmegaSlayerMask: {
-	// DisplayName: Omega Slayer Mask
+	DisplayName: 欧米茄弑君者面具
 	// Tooltip: ""
 }
 
@@ -13213,7 +13207,7 @@ TwinfaceFigurine: {
 }
 
 SpringletItem: {
-	// DisplayName: Springlet
+	DisplayName: 小跳鼠
 	// Tooltip: ""
 }
 
@@ -13233,17 +13227,17 @@ SpacePaladinFigurine: {
 }
 
 ShinkitePickaxe: {
-	// DisplayName: Shinkite Pickaxe Axe
+	DisplayName: 绯红钢镐斧
 	// Tooltip: ""
 }
 
 OmegaSlayerTrophy: {
-	// DisplayName: Omega Slayer Trophy
+	DisplayName: 欧米茄弑君者纪念章
 	// Tooltip: ""
 }
 
 EmeraldPendant: {
-	// DisplayName: Emerald Pendant
+	DisplayName: 翡翠吊坠
 	/* Tooltip:
 		'''
 		Dealing {0} elemental damage increases user's defense, up to 50
@@ -13267,7 +13261,7 @@ OSBox3: {
 }
 
 EvergoldCrate: {
-	// DisplayName: Evergold Crate
+	DisplayName: 亘金匣
 	// Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
@@ -13281,7 +13275,7 @@ AkkaRoseSentry: {
 }
 
 AncientCommanderStaff: {
-	// DisplayName: Ancient Commander Staff
+	DisplayName: 远古指挥官法杖
 	/* Tooltip:
 		'''
 		{$CommonItemTooltip.Sentry}
@@ -13314,7 +13308,7 @@ SpiderBoots: {
 }
 
 CreedRing: {
-	// DisplayName: Creed Ring
+	DisplayName: 信条之戒
 	/* Tooltip:
 		'''
 		Consuming healing potions cause beams of light to stream down from the sky
@@ -13324,7 +13318,7 @@ CreedRing: {
 }
 
 PotOfAshes: {
-	// DisplayName: Pot of Avarice
+	DisplayName: 强欲之壶
 	/* Tooltip:
 		'''
 		Allows 2 Crux Cards to be active at once
@@ -13335,22 +13329,22 @@ PotOfAshes: {
 }
 
 EvergoldChest: {
-	// DisplayName: Evergold Chest
+	DisplayName: 亘金箱
 	// Tooltip: ""
 }
 
 EvergoldChestLocked: {
-	// DisplayName: Locked Evergold Chest
+	DisplayName: 上锁的亘金箱
 	// Tooltip: ""
 }
 
 EvergoldKey: {
-	// DisplayName: Evergold Key
+	DisplayName: 亘金钥匙
 	// Tooltip: Opens one Evergold Chest or Gate
 }
 
 SkullOfBloodstone: {
-	// DisplayName: Skull of Bloodstone
+	DisplayName: 血石颅骨
 	/* Tooltip:
 		'''
 		Deals {0} damage to every enemy in sight
@@ -13359,12 +13353,12 @@ SkullOfBloodstone: {
 }
 
 BeastFang: {
-	// DisplayName: Beast Fang
+	DisplayName: 巨兽獠牙
 	// Tooltip: Blood Loss from the {0} element restores 50 health to the user
 }
 
 DragonheartAmulet: {
-	// DisplayName: Dragonheart Amulet
+	DisplayName: 龙心护身符
 	/* Tooltip:
 		'''
 		10% increased {0} elemental damage
@@ -13374,7 +13368,7 @@ DragonheartAmulet: {
 }
 
 BewitchedFoxglove: {
-	// DisplayName: Bewitched Foxglove
+	DisplayName: 巫术毛地黄
 	/* Tooltip:
 		'''
 		Every 4% of the user's {0} elemental damage is converted into a fairy, up to 20%
@@ -13385,7 +13379,7 @@ BewitchedFoxglove: {
 }
 
 BurningEyeRing: {
-	// DisplayName: Burning Eye Ring
+	DisplayName: 炽目之环
 	/* Tooltip:
 		'''
 		Marks the furthest onscreen enemy from user
@@ -13401,17 +13395,17 @@ SkeletalRemains_Zealot: {
 }
 
 GoldPlatedChip: {
-	// DisplayName: Gold Plated Chip
+	DisplayName: 镀金筹码
 	// Tooltip: "'That was so Gold!'"
 }
 
 LuckyTalisman: {
-	// DisplayName: Lucky Talisman
+	DisplayName: 幸运法宝
 	// Tooltip: Permanently increases luck
 }
 
 IronfurAmulet: {
-	// DisplayName: Ironfur Amulet
+	DisplayName: 铁髯护身符
 	/* Tooltip:
 		'''
 		Every 2% of the user's {0} elemental resistance is converted into +1 defense, up to +20
@@ -13421,7 +13415,7 @@ IronfurAmulet: {
 }
 
 WinterhornAmulet: {
-	// DisplayName: Winterhorn Amulet
+	DisplayName: 冬角护身符
 	/* Tooltip:
 		'''
 		8% increased {0} and {1} elemental resistance
@@ -13472,12 +13466,12 @@ RadianMask: {
 }
 
 GoldbellyFrogItem: {
-	// DisplayName: Goldbelly Frog
+	DisplayName: 金腹蛙
 	// Tooltip: ""
 }
 
 GoldLeafTea: {
-	// DisplayName: Gold Leaf Tea
+	DisplayName: 金叶茶
 	/* Tooltip:
 		'''
 		Massive improvements to all stats
@@ -13486,27 +13480,27 @@ GoldLeafTea: {
 }
 
 SilverwoodShrub: {
-	// DisplayName: Silverwood Shrub
+	DisplayName: 银木灌木
 	// Tooltip: ""
 }
 
 SilverwoodShrub2: {
-	// DisplayName: Silver-Silverwood Shrub
+	DisplayName: 银色银木灌木
 	// Tooltip: ""
 }
 
 GoldenTeapot: {
-	// DisplayName: Golden Teapot
+	DisplayName: 金茶壶
 	// Tooltip: ""
 }
 
 BustedCyberTech: {
-	// DisplayName: Busted Cyber Radio
+	DisplayName: 坏掉的赛博收音机
 	// Tooltip: ""
 }
 
 BastionPylon: {
-	// DisplayName: Bastion Pylon
+	DisplayName: 要塞晶塔
 	/* Tooltip:
 		'''
 		Teleport to another pylon
@@ -13525,7 +13519,7 @@ DocetItem: {
 }
 
 ScarletRib: {
-	// DisplayName: Scarlet Rib
+	DisplayName: 猩红缎带
 	/* Tooltip:
 		'''
 		All {0} elemental weapons gain the {1} element
@@ -13544,7 +13538,7 @@ UglyCatPainting2: {
 }
 
 ClockworkSword: {
-	// DisplayName: Cogwork Blade
+	DisplayName: 发条剑
 	/* Tooltip:
 		'''
 		Hold left-click to extend the blade's reach
@@ -13559,7 +13553,7 @@ ArchclothBannerTattered: {
 }
 
 ShadowGlare: {
-	// DisplayName: Shadow Glare
+	DisplayName: 暗影怒视
 	/* Tooltip:
 		'''
 		Slaying enemies will cause you to shoot eye beams at the nearest target
@@ -13570,7 +13564,7 @@ ShadowGlare: {
 }
 
 SoullessAutomatonCorpse: {
-	// DisplayName: Soulless Automaton Corpse
+	DisplayName: 失魂自动机残骸
 	// Tooltip: ""
 }
 
@@ -13585,12 +13579,12 @@ EntombedAutomatonFigurine: {
 }
 
 InkEelItem: {
-	// DisplayName: Ink Eel
+	DisplayName: 墨鳗
 	// Tooltip: ""
 }
 
 TeleporterDrive: {
-	// DisplayName: Teleporter Drive
+	DisplayName: 传送器驱动
 	/* Tooltip:
 		'''
 		Repairs a certain device
@@ -13599,7 +13593,7 @@ TeleporterDrive: {
 }
 
 ChampionsHerald: {
-	// DisplayName: Champion's Herald
+	DisplayName: 卫士传呼杖
 	/* Tooltip:
 		'''
 		Summons Hikarite Champions to pierce your foes with arrows of light
@@ -13608,12 +13602,12 @@ ChampionsHerald: {
 }
 
 CogworkRemains: {
-	// DisplayName: Cogwork Remains
+	DisplayName: 发条遗骸
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 OmegaTechPistols: {
-	// DisplayName: Omega Dual-Pistols
+	DisplayName: 欧米茄双枪
 	/* Tooltip:
 		'''
 		Right-click to toss one in the air, catching it gives a stackable fire rate boost
@@ -13622,7 +13616,7 @@ OmegaTechPistols: {
 }
 
 HyperCleaver: {
-	// DisplayName: Hyper Cleaver
+	DisplayName: 超级斩切刃
 	/* Tooltip:
 		'''
 		Right-click to turn into a buzzsaw and launch yourself towards your cursor
@@ -13631,7 +13625,7 @@ HyperCleaver: {
 }
 
 SunderMaracas: {
-	// DisplayName: Sunder Maracas
+	DisplayName: 崩裂沙锤
 	// Tooltip: Bounces and creates fireworks on hit
 }
 
@@ -13646,17 +13640,17 @@ ChipLauncher: {
 }
 
 SuperZap: {
-	// DisplayName: Super Zapinator
+	DisplayName: 超级冲击枪
 	// Tooltip: "'It might be broken'"
 }
 
 OmegaZap: {
-	// DisplayName: Omega Zapinator
+	DisplayName: 欧米茄冲击枪
 	// Tooltip: "'It might be BROKEN'"
 }
 
 WoodenStake: {
-	// DisplayName: Wooden Stake
+	DisplayName: 木尖桩
 	// Tooltip: ""
 }
 
@@ -13666,7 +13660,7 @@ CasinoCoupon: {
 }
 
 ObliteratorCannon: {
-	// DisplayName: Obliterator Cannon
+	DisplayName: 歼灭者大炮
 	/* Tooltip:
 		'''
 		Fires sweeping streams of bolts
@@ -13677,17 +13671,17 @@ ObliteratorCannon: {
 }
 
 TeslaCannon: {
-	// DisplayName: Tesla Cannon
+	DisplayName: 特斯拉大炮
 	// Tooltip: Charges up and shoots homing ball lightning
 }
 
 OmegaGrenadeLauncher: {
-	// DisplayName: X-Bomber
+	DisplayName: X型轰炸者
 	// Tooltip: Fires a spread of bombs that explode into four beams
 }
 
 DreamDye: {
-	// DisplayName: Dream Dye
+	DisplayName: 梦染料
 	// Tooltip: ""
 }
 
@@ -13702,7 +13696,7 @@ EvergoldPortcullis: {
 }
 
 SlotSword: {
-	// DisplayName: Poker
+	DisplayName: 扑克
 	/* Tooltip:
 		'''
 		Right-click to perform a parry
@@ -13716,12 +13710,12 @@ SlotSword: {
 }
 
 EvergoldCogLever: {
-	// DisplayName: Evergold Cog Lever
+	DisplayName: 亘金齿轮控制杆
 	// Tooltip: ""
 }
 
 CogworkGauche: {
-	// DisplayName: Cogwork Gauche
+	DisplayName: 齿轮格挡匕首
 	/* Tooltip:
 		'''
 		Right-click to perform a parry
@@ -13730,7 +13724,7 @@ CogworkGauche: {
 }
 
 ProtectorsDagger: {
-	// DisplayName: Protector's Dagger
+	DisplayName: 守护者的匕首
 	/* Tooltip:
 		'''
 		Increases the size of melee weapons
@@ -13740,23 +13734,23 @@ ProtectorsDagger: {
 }
 
 FoolBag: {
-	// DisplayName: Treasure Bag (Dylith)
+	DisplayName: 宝藏袋（迪利斯）
 	// Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
 BionicAugment: {
-	// DisplayName: Bionic Augment
+	DisplayName: 仿生增幅器
 	// Tooltip: Permanently adds a new accessory slot for flight accessories
 	// WingSlotTooltip: ...but since Wing Slot mod already is enabled, this does nothing!
 }
 
 BloodThresherBody: {
-	// DisplayName: Blood Thresher Breastplate
+	DisplayName: 鲜血鞭笞者胸甲
 	Tooltip: 增加15%仪式伤害
 }
 
 BloodThresherHead: {
-	// DisplayName: Blood Thresher Skull
+	DisplayName: 鲜血鞭笞者颅骨
 	/* Tooltip:
 		'''
 		40% increased ritual dagger damage
@@ -13765,7 +13759,7 @@ BloodThresherHead: {
 }
 
 BloodThresherLegs: {
-	// DisplayName: Blood Thresher Leggings
+	DisplayName: 鲜血鞭笞者护腿
 	/* Tooltip:
 		'''
 		12% increased ritual damage
@@ -13774,7 +13768,7 @@ BloodThresherLegs: {
 }
 
 BloodThresherHead2: {
-	// DisplayName: Blood Thresher Head
+	DisplayName: 鲜血鞭笞者头甲
 	/* Tooltip:
 		'''
 		15% increased ritual damage
@@ -13783,7 +13777,7 @@ BloodThresherHead2: {
 }
 
 BrokenMemoryChip: {
-	// DisplayName: Broken Memory Chip
+	DisplayName: 破碎的记忆芯片
 	// Tooltip: "'The data is irrecoverable...'"
 }
 
@@ -13793,7 +13787,7 @@ ModdedController: {
 }
 
 SpookyPopper: {
-	// DisplayName: Spooky Popper
+	DisplayName: 惊魂拉炮
 	/* Tooltip:
 		'''
 		Calls upon the Raveyard, ending at midnight
@@ -13813,7 +13807,7 @@ KyrethasLock: {
 }
 
 DroneDeployer: {
-	// DisplayName: Drone Deployment Device
+	DisplayName: 无人机部署装置
 	/* Tooltip:
 		'''
 		Summons a Teo-Chrome-issued Laboratory Drone to fight for you
@@ -13822,7 +13816,7 @@ DroneDeployer: {
 }
 
 EvergoldPauldron: {
-	// DisplayName: Evergold Pauldron
+	DisplayName: 亘金肩甲
 	/* Tooltip:
 		'''
 		Increases Striking Moment damage bonus by 50%
@@ -13831,7 +13825,7 @@ EvergoldPauldron: {
 }
 
 SeaAngelStaff: {
-	// DisplayName: Sea Angel Staff
+	DisplayName: 海天使法杖
 	/* Tooltip:
 		'''
 		Summons a sea angel to fight for you
@@ -13840,7 +13834,7 @@ SeaAngelStaff: {
 }
 
 OmegaOverseerBody: {
-	// DisplayName: Omega Overseer Chestplate
+	DisplayName: 欧米茄监察者胸甲
 	/* Tooltip:
 		'''
 		5% increased ritual damage
@@ -13849,7 +13843,7 @@ OmegaOverseerBody: {
 }
 
 OmegaOverseerHead: {
-	// DisplayName: Omega Overseer Helmet
+	DisplayName: 欧米茄监察者头盔
 	/* Tooltip:
 		'''
 		10% increased ritual damage
@@ -13858,7 +13852,7 @@ OmegaOverseerHead: {
 }
 
 OmegaOverseerLeggings: {
-	// DisplayName: Omega Overseer Boots
+	DisplayName: 欧米茄监察者战靴
 	/* Tooltip:
 		'''
 		5% increased ritual damage
@@ -13887,7 +13881,7 @@ ObsidianWatcherFigurine: {
 }
 
 DevilCake: {
-	// DisplayName: Devil's Cake
+	DisplayName: 恶魔蛋糕
 	/* Tooltip:
 		'''
 		Massive improvements to all stats
@@ -13896,7 +13890,7 @@ DevilCake: {
 }
 
 ShadestoneShackle: {
-	// DisplayName: Shadesteel Shackle
+	DisplayName: 堕影钢镣铐
 	/* Tooltip:
 		'''
 		{$CommonItemTooltip.Whips}
@@ -13926,7 +13920,7 @@ ObsidianTomb: {
 }
 
 FireExtinguisher: {
-	// DisplayName: Fire Extinguisher
+	DisplayName: 灭火器
 	/* Tooltip:
 		'''
 		Converts the {0} element of your weapons into {1}
@@ -13935,7 +13929,7 @@ FireExtinguisher: {
 }
 
 TranscendentBinds: {
-	// DisplayName: Transcendent Binds
+	DisplayName: 超凡束缚
 	/* Tooltip:
 		'''
 		{$Mods.Redemption.Items.SpectralBond.Tooltip}
@@ -13970,12 +13964,12 @@ BigObsidianVase: {
 }
 
 ForgottenSwordFragment1: {
-	// DisplayName: Forgotten Sword Hilt
+	DisplayName: 遗忘之剑剑柄
 	// Tooltip: "'A piece of a charred weapon...'"
 }
 
 ForgottenSwordFragment2: {
-	// DisplayName: Forgotten Sword Blade
+	DisplayName: 遗忘之剑剑刃
 	// Tooltip: "'A piece of a charred weapon...'"
 }
 
@@ -13984,78 +13978,17 @@ AncientStatue_TimeMother: {
 	// Tooltip: ""
 }
 
-NebSummon: {
-	// DisplayName: 银河石
-	/* Tooltip:
-		'''
-		召唤星宇天使
-		仅夜间可用
-		不消耗
-		''' */
-	// SummonP2: 右键直接召唤涅布琉斯的终极形态
+TriheadBracelet: {
+	// DisplayName: Trihead Bracelet
+	// Tooltip: Crux Cards deal summon damage and benefit from whip tag effects
 }
 
-BlightedBoline: {
-	// DisplayName: 枯萎巫匕
-	// Tooltip: 玩家灵魂等级提高后，下次挥舞武器会发射一根诅咒荆棘刺
+MoRTomorrowPainting: {
+	// DisplayName: MoR Tomorrow
+	// Tooltip: "'A. Tied'"
 }
 
-RadPillDeco: {
-	// DisplayName: 辐射药丸（装饰）
-	// Tooltip: "[c/ff0000:不可破坏 (5000% 镐力)]"
-}
-
-SkeletonRemains3_Special: {
-	// DisplayName: 遗骸(刺客)
-	// Tooltip: ""
-}
-
-SkeletonRemains3: {
-	// DisplayName: 遗骸3
-	// Tooltip: ""
-}
-
-SkeletonRemains4_Special: {
-	// DisplayName: 遗骸 (共同卫兵)
-	// Tooltip: ""
-}
-
-SkeletonRemains4: {
-	// DisplayName: 遗骸4
-	// Tooltip: ""
-}
-
-SkeletonRemains5_Special: {
-	// DisplayName: 遗骸(加苏男人)
-	// Tooltip: ""
-}
-
-SkeletonRemains5: {
-	// DisplayName: 遗骸5
-	// Tooltip: ""
-}
-
-SkeletonRemains7_Special: {
-	// DisplayName: 遗骸（德鲁伊）
-	// Tooltip: ""
-}
-
-SkeletonRemains7: {
-	// DisplayName: 遗骸7
-	// Tooltip: ""
-}
-
-CruxCardHazmatZombie: {
-	// DisplayName: Crux Card Hazmat Zombie
-	// Tooltip: ""
-}
-
-SkeletonRemains2: {
-	// DisplayName: 遗骸2
-	// Tooltip: ""
-}
-
-SkeletonRemains6: {
-	// DisplayName: 遗骸6
-	// Tooltip: ""
+ChummyChudPainting: {
+	// DisplayName: Chummy Chud
+	// Tooltip: "'M. John'"
 }
