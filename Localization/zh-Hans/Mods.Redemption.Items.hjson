@@ -40,15 +40,15 @@ GeigerMuller: {
 
 GracesGuidance: {
 	DisplayName: 格蕾丝之指引
-	/* Tooltip:
+	Tooltip:
 		'''
-		10% increased {0} and {1} elemental damage
-		8% increased {0} and {1} elemental critical strike chance
-		Stacks if both elements are present
-		Critical strikes with a {0} elemental weapon has a chance to release homing lightmass
-		An aura of holy flames surrounds you while holding a {1} or {0} elemental weapon
-		Increases length of invincibility after taking damage
-		''' */
+		增加10%{0}与{1}元素伤害
+		增加8%{0}与{1}元素暴击率
+		两种元素同时存在时叠加
+		使用{0}元素武器暴击时有概率释放追踪光雨
+		手持{1}或{0}元素武器时，周身环绕神圣火焰光环
+		延长受击后的无敌时间
+		'''
 }
 
 HazmatSuit: {
@@ -115,36 +115,36 @@ InfectionShield: {
 
 MicroshieldCore: {
 	DisplayName: 微盾核心
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a Microshield Drone that moves in the way of incoming projectiles
-		When a projectile hits the shield, it will release a discharge and reflect it
-		The shield can take 200 damage, once destroyed, it will take 30 seconds to reactivate
-		''' */
+		召唤一架微型护盾无人机，移动到飞来的射弹前方进行拦截
+		射弹击中护盾时，护盾会释放一次放电并将其反弹
+		护盾可承受200点伤害，被击破后需要30秒重新激活
+		'''
 }
 
 PocketShieldGenerator: {
 	DisplayName: 口袋护盾生成仪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a bubble shield that can protect the user from a high amount of damage before breaking
-		However, on the impact that breaks the shield, damage inflicted is doubled
-		Once broken, has a 1 minute cooldown
-		While an Energy Pack is in your inventory, the shield will restore 8 of its life at the cost of 1% Energy per second
-		Cooldown is reduced while you have an Energy Pack too
-		10% increased {0} elemental damage and resistance
-		''' */
+		召唤一个泡泡护盾，在破碎前保护玩家免受大量伤害
+		但在护盾被打破时，玩家承受本次攻击两倍的伤害
+		护盾破碎后，进入1分钟的冷却时间
+		玩家物品栏内存在能量罐时，护盾每秒消耗1%能量，回复8点护盾耐久
+		拥有能量罐时，冷却时间也会缩短
+		增加10%{0}元素伤害与抗性
+		'''
 }
 
 PowerCellWristband: {
 	DisplayName: 电池腕带
-	/* Tooltip:
+	Tooltip:
 		'''
-		8% increased critical strike chance for {0} and {1} elemental weapons
-		Stacks if both elements are present
-		An aura of fire surrounds you while holding a {0} or {1} elemental weapon
-		'Fueled with the sun itself'
-		''' */
+		增加8%{0}与{1}元素暴击率
+		两种元素同时存在时叠加
+		手持{0}或{1}元素武器时，周身环绕火焰光环
+		“由太阳本身提供燃料”
+		'''
 }
 
 PowerDrill: {
@@ -159,13 +159,13 @@ RitualistEmblem: {
 
 SacredCross: {
 	DisplayName: 神圣十字架
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases length of invincibility after taking damage
-		Critical strikes with a {0} elemental weapon has a chance to release homing lightmass
-		5% increased {0} elemental damage
-		5% increased {1} elemental resistance
-		''' */
+		延长受击后的无敌时间
+		使用{0}元素武器暴击时有概率释放追踪光雨
+		增加5%{0}元素伤害
+		增加5%{1}元素抗性
+		'''
 }
 
 SlayerController: {
@@ -204,12 +204,12 @@ HamSandwich: {
 
 HeartOfInfection: {
 	DisplayName: 感染之心
-	/* Tooltip:
+	Tooltip:
 		'''
-		The user occasionally emits a life-draining force that steals life from debuffed enemies
-		20% increased {0} elemental resistance
-		15% increased {0} elemental damage
-		''' */
+		玩家会偶尔释放出汲取生命的力场，从有减益的敌人身上汲取生命值
+		增加20%{0}元素抗性
+		增加15%{0}元素伤害
+		'''
 }
 
 HEVSuit: {
@@ -266,11 +266,11 @@ MutagenRitualist: {
 
 MutagenSummon: {
 	DisplayName: 召唤师诱变器
-	/* Tooltip:
+	Tooltip:
 		'''
-		15% increased summon damage
-		Increases your max number of sentries by 1
-		''' */
+		增加15%召唤伤害
+		增加1哨兵数量上限
+		'''
 }
 
 MysteriousXenomiteFragment: {
@@ -280,30 +280,30 @@ MysteriousXenomiteFragment: {
 
 NebWings: {
 	DisplayName: 涅布琉斯之翼
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.FlightAndSlowfall}
-		Increases duration of the Stardash ability
-		Decreases cooldown of the Stardash ability
-		Hold the directional key after Stardashing to preserve more momentum
-		15% increased {0} elemental resistance
-		''' */
+		延长星冲的持续时间
+		缩短星冲的冷却时间
+		星冲后按住方向键可保留更多动量
+		增加15%{0}元素抗性
+		'''
 }
 
 ObliterationDrive: {
 	DisplayName: 歼灭者驱动器
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a ridable Omega Obliterator
-		Lights are coloured based on your eye colour or team
-		Requires an Energy Pack to use attacks or charge
-		While mounted:
-		- Your defense cannot go below 80
-		- Grants immunity to knockback and 20% damage reduction
-		- Left-click to do an attack based on your held item's damage type
-		- Right-click to charge in the direction of the cursor
-		Right-click the item in the inventory to enable visible hitbox
-		''' */
+		召唤可骑乘的欧米伽歼灭者
+		灯光颜色取决于你的眼睛颜色或队伍颜色
+		需要持有能量罐才能发动攻击或冲锋
+		骑乘时：
+		- 你的防御力不会低于80
+		- 免疫击退，并获得20%伤害减免
+		- 左键发动攻击，攻击类型取决于你所持物品的伤害类型
+		- 右键朝光标方向冲锋
+		在物品栏中右键点击该物品可显示判定框
+		'''
 	// SpecialTooltip: "[c/D2BCFF:{0}]"
 }
 
@@ -323,13 +323,13 @@ ToasterPet: {
 
 VasaraPendant: {
 	DisplayName: 神锤坠饰
-	/* Tooltip:
+	Tooltip:
 		'''
-		Taking damage stirs up the ire of Ukko from within you
-		Once built up, Ukko's ire conjures smashing rocks and lightning to strike all foes around you for 5 seconds
-		15 second cooldown
-		20% increased {0} elemental resistance
-		''' */
+		受到伤害会激起潜藏于你体内的乌戈之怒
+		充能完毕后，乌戈之怒会释放碎岩与闪电攻击你周围的所有敌人，持续5秒。
+		15秒冷却时间
+		增加20%{0}元素抗性
+		'''
 	IreLine: "乌戈之怒： "
 }
 
@@ -345,16 +345,16 @@ BouquetOfThorns: {
 
 CircletOfBrambles: {
 	DisplayName: 蒺藜环
-	/* Tooltip:
+	Tooltip:
 		'''
-		6% increased {0} elemental critical strike chance
-		The following class weapons gain new effects:
-		- Melee: Has a chance to sprout brambles of thorns from slain enemies
-		- Ranged: Projectiles have a chance to burst into splinters on collision
-		- Magic: Shoots a spread of stingers every 5th use
-		- Summon: Minions have a chance to do a claw swipe upon dealing contact damage
-		- Ritual: Upon your Spirit Level increasing, life-draining thorns burst out of you in all directions
-		''' */
+		增加6%{0}元素暴击率
+		以下伤害类型的武器会获得新效果：
+		- 近战：击杀敌人有概率从敌人身上生成荆棘
+		- 远程：弹幕碰撞时有概率爆裂成尖刺碎片
+		- 魔法：每5次攻击发射一连串毒刺
+		- 召唤：仆从造成接触伤害时有概率进行一次爪击
+		- 仪式：灵魂等级提升时，吸取生命的荆棘会从你体内向四周迸发
+		'''
 }
 
 CrownOfTheKing: {
@@ -368,12 +368,12 @@ CrownOfTheKing: {
 
 CrystallizedKnowledge: {
 	DisplayName: 认知结晶
-	/* Tooltip:
+	Tooltip:
 		'''
-		Dealing elemental damage can cause orbiting crystals to appear
-		The crystals inherit a random element from the damage
-		Getting hit will cause the crystals to break away from the user
-		''' */
+		造成元素伤害时有概率出现环绕自身的晶体
+		晶体将随机继承此次伤害的一种元素
+		被击中时水晶会从玩家周围爆开
+		'''
 }
 
 CuddlyTeratoma: {
@@ -447,11 +447,11 @@ HeartInsignia: {
 
 KeepersCirclet: {
 	DisplayName: 守夜人的头环
-	/* Tooltip:
+	Tooltip:
 		'''
-		Humanoid skeletons become friendly
-		All types of Epidotran Skeletons will fight for you
-		''' */
+		人形骷髅变得友好
+		所有类型的埃庇多特骷髅都会为你而战
+		'''
 }
 
 LeatherSheath: {
@@ -465,23 +465,23 @@ LeatherSheath: {
 
 NecklaceOfPerception: {
 	DisplayName: 感知项链
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases movement speed after taking damage
-		Increases movement speed while an enemy is near
-		6% increased critical strike chance
-		Grants night vision
-		''' */
+		受到伤害后增加移动速度
+		附近有敌人时增加移动速度
+		增加6%暴击率
+		获得夜视能力
+		'''
 }
 
 NecklaceOfSight: {
 	DisplayName: 视域项链
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases movement speed while an enemy is close
-		6% increased critical strike chance
-		Grants night vision
-		''' */
+		敌人靠近时增加移动速度
+		增加6%暴击率
+		获得夜视能力
+		'''
 }
 
 OcciesCollar: {
@@ -511,12 +511,12 @@ StonePuppet: {
 
 TrappedSoulBauble: {
 	DisplayName: 缚魂珠
-	/* Tooltip:
+	Tooltip:
 		'''
-		Occassionally siphons magic from foes, granting a small magic damage boost per siphoned enemy
-		10% increased {0} elemental damage and resistance
-		+20 max mana
-		''' */
+		偶尔从敌人身上吸取魔力，每吸取一个敌人，都会小幅提升魔法伤害
+		增加10%{0}元素伤害与抗性
+		+20最大魔力值
+		'''
 }
 
 AlignmentChanger: {
@@ -531,30 +531,30 @@ AlignmentChanger: {
 
 HardlightBoots: {
 	DisplayName: 强光靴
-	/* Tooltip:
+	Tooltip:
 		'''
-		5% increased damage and critical strike chance
-		10% increased movement speed
-		''' */
+		增加5%伤害与暴击率
+		增加10%移动速度
+		'''
 }
 
 HardlightCasque: {
 	DisplayName: 强光胄盔
-	/* Tooltip:
+	Tooltip:
 		'''
-		13% increased ritual damage
-		5% increased ritual critical strike chance
-		''' */
+		增加13%仪式伤害
+		增加5%仪式暴击率
+		'''
 }
 
 HardlightCowl: {
 	DisplayName: 强光风帽
-	/* Tooltip:
+	Tooltip:
 		'''
-		13% increased magic damage
-		5% increased magic critical strike chance
-		Increases maximum mana by 50 and 15% reduced mana cost
-		''' */
+		增加13%魔法伤害
+		增加5%魔法暴击率
+		增加50最大魔力值，并降低15%魔力消耗
+		'''
 }
 
 HardlightHelm: {
@@ -577,7 +577,7 @@ HardlightHood: {
 
 HardlightPlate: {
 	DisplayName: 强光板甲
-	// Tooltip: 10% increased damage and critical strike chance
+	Tooltip: 增加10%伤害与暴击率
 }
 
 HardlightVisor: {
@@ -619,11 +619,11 @@ XenomitePlate: {
 
 HikariteBreastplate: {
 	DisplayName: 璨钢披风
-	/* Tooltip:
+	Tooltip:
 		'''
-		20% increased melee damage
-		20% increased melee speed
-		''' */
+		增加20%近战伤害
+		增加20%近战速度
+		'''
 	Lore:
 		'''
 		“斗篷与胸甲复刻自第一批古代魔窟十字军。
@@ -633,11 +633,11 @@ HikariteBreastplate: {
 
 HikariteGreaves: {
 	DisplayName: 璨钢护胫
-	/* Tooltip:
+	Tooltip:
 		'''
-		15% increased melee speed
-		35% increased movement speed
-		''' */
+		增加15%近战速度
+		增加35%移动速度
+		'''
 	Lore:
 		'''
 		“护胫复刻自第一批古代魔窟十字军。
@@ -647,11 +647,11 @@ HikariteGreaves: {
 
 HikariteHelmet: {
 	DisplayName: 璨钢巨盔
-	/* Tooltip:
+	Tooltip:
 		'''
-		30% increased melee damage
-		25% increased melee critical strike chance
-		''' */
+		增加30%近战伤害
+		增加25%近战暴击率
+		'''
 	Lore:
 		'''
 		“头盔复刻自第一批古代魔窟十字军。
@@ -685,29 +685,29 @@ ShadeLeggings: {
 
 ShinkiteChestplate: {
 	DisplayName: 绯红钢甲
-	/* Tooltip:
+	Tooltip:
 		'''
-		20% increased melee damage
-		25% increased melee speed
-		''' */
+		增加20%近战伤害
+		增加25%近战速度
+		'''
 }
 
 ShinkiteHelmet: {
 	DisplayName: 绯红钢盔
-	/* Tooltip:
+	Tooltip:
 		'''
-		30% increased melee damage
-		20% increased melee critical strike chance
-		''' */
+		增加30%近战伤害
+		增加20%近战暴击率
+		'''
 }
 
 ShinkiteLeggings: {
 	DisplayName: 绯红钢护腿
-	/* Tooltip:
+	Tooltip:
 		'''
-		20% increased melee speed
-		20% increased movement speed
-		''' */
+		增加20%近战速度
+		增加20%移动速度
+		'''
 }
 
 VortiHat: {
@@ -926,7 +926,7 @@ FowlCrown: {
 
 InfectedMask: {
 	DisplayName: 感染面具
-	// Tooltip: "'Become infected... cosmetically'"
+	Tooltip: “变成感染者……仅限外观”
 }
 
 IntruderArmour: {
@@ -993,7 +993,7 @@ SkullDiggerMask: {
 
 SkySquiresGreaves: {
 	DisplayName: 天空侍卫护胫
-	// Tooltip: 10% increased movement speed
+	Tooltip: 增加10%移动速度
 	Lore:
 		'''
 		'由靛钢制成的胫甲，为以桑的天空侍卫所佩戴。这种金属呈蓝色调，触感冰冷
@@ -1003,7 +1003,7 @@ SkySquiresGreaves: {
 
 SkySquiresHelm: {
 	DisplayName: 天空侍卫头盔
-	// Tooltip: 4% increased ranged critical strike chance
+	Tooltip: 增加4%远程暴击率
 	Lore:
 		'''
 		'一顶由靛钢制成的萨利特盔，为以桑的天空侍卫所佩戴。天空侍卫是南方的一支部队，
@@ -1013,7 +1013,7 @@ SkySquiresHelm: {
 
 SkySquiresTabard: {
 	DisplayName: 天空侍卫制服
-	// Tooltip: +1 increased ranged damage
+	Tooltip: +1远程伤害
 	Lore:
 		'''
 		'一件由靛钢和布料制成的方格纹战袍，为以桑的天空侍卫所穿戴。
@@ -1608,20 +1608,20 @@ FloppyDisk3_1: {
 
 FloppyDisk4: {
 	DisplayName: 软盘
-	/* Tooltip:
+	Tooltip:
 		'''
-		'A very new floppy disk. A T-Bot might be able to decode the data...'
+		“一个很新的软盘。某位T-机器人也许能破译其中的数据……”
 		(1/2)
-		''' */
+		'''
 }
 
 FloppyDisk4_1: {
 	DisplayName: 软盘
-	/* Tooltip:
+	Tooltip:
 		'''
-		'A very new floppy disk. A T-Bot might be able to decode the data...'
+		“一个很新的软盘。某位T-机器人也许能破译其中的数据……”
 		(2/2)
-		''' */
+		'''
 }
 
 FloppyDisk5: {
@@ -1831,12 +1831,12 @@ Archcloth: {
 
 BlackenedHeart: {
 	DisplayName: 黑化之心
-	/* Tooltip:
+	Tooltip:
 		'''
-		Permanently increases maximum life by 50
-		Becomes purely cosmetic if a Medic Kit or Earthen Heart has already been used
-		Can only be used if the max amount of life fruit has been consumed
-		''' */
+		永久增加50最大生命
+		若已使用过医疗包或大地之心，则仅具有装饰效果
+		只有在使用生命果达到最大生命上限后才能使用
+		'''
 }
 
 CoastScarabShell: {
@@ -1871,18 +1871,18 @@ EmptyCruxCard: {
 
 GathicCryoCrystal: {
 	DisplayName: 加苏寒晶
-	/* Tooltip:
+	Tooltip:
 		'''
-		Makes you chilled when held
-		'A freezing cold crystal'
-		''' */
+		手持时会使你陷入寒冷
+		“一颗寒冷刺骨的冰晶”
+		'''
 }
 
 GolemEye: {
 	DisplayName: 鹰冠魔像之眼
 	// Tooltip: ""
 	Tip1: 蕴含风暴般的能量，最好把它带在身边保管
-	// Tip2: Place down and encase the eye within the stones of its origins, and its true power will present itself
+	Tip2: 将其放置下来，用孕育它的原始之石包裹住眼睛，它真正的力量便会显现
 }
 
 GraveSteelAlloy: {
@@ -1922,7 +1922,7 @@ MoonflareFragment: {
 
 PureIronAlloy: {
 	DisplayName: 净钢合金
-	// Tooltip: "'Pure as snow'"
+	Tooltip: “纯洁如雪”
 }
 
 TreeBugShell: {
@@ -2565,7 +2565,7 @@ AncientAutoPainting: {
 
 AncientFallenStatue: {
 	DisplayName: 远古堕落者雕塑
-	// Tooltip: Can be shimmered to life
+	Tooltip: 可投入微光使其复活
 }
 
 BorealStatuette: {
@@ -2630,14 +2630,14 @@ HKMiniStatue: {
 
 HKStatue: {
 	DisplayName: 半神雕像……？
-	/* Tooltip:
+	Tooltip:
 		'''
-		[c/ffea9b:'Cleave through injustice, O blade reclaimed,]
-		[c/ffea9b:Let withered and wretched be scorched and maimed,]
-		[c/ffea9b:Earth torn asunder by thunder and frost,]
-		[c/ffea9b:Seek out my embers, my flame long lost...']
+		[c/ffea9b:斩碎不公吧，失而复得的利刃，]
+		[c/ffea9b:让枯槁卑劣之徒，遭焚毁残损]
+		[c/ffea9b:雷霆与冰霜，将大地撕成碎片，]
+		[c/ffea9b:去寻我的余烬，那久失的烈焰……]
 		{$Mods.Redemption.SpecialTooltips.Unbreakable5000}
-		''' */
+		'''
 }
 
 JStatue: {
@@ -2675,15 +2675,15 @@ KSPainting: {
 
 KSStatue: {
 	DisplayName: 弑君者雕像
-	/* Tooltip:
+	Tooltip:
 		'''
-		[c/ffea9b:'Ashes to ashes, dust to the winds]
-		[c/ffea9b:Fighting for purpose, unclean of my sins]
-		[c/ffea9b:No dreams to pursue, can't bear to stall]
-		[c/ffea9b:If I never have to die,]
-		[c/ffea9b:Am I alive at all?']
+		[c/ffea9b:尘归尘，土随风，]
+		[c/ffea9b:为意义而战，却背负洗不净的罪孽，]
+		[c/ffea9b:无梦可追，却又无法忍受停滞，]
+		[c/ffea9b:身躯若可长存，]
+		[c/ffea9b:心灵安能不朽？]
 		{$Mods.Redemption.SpecialTooltips.Unbreakable5000}
-		''' */
+		'''
 }
 
 MudGuardianPainting: {
@@ -3139,12 +3139,12 @@ SolarPanel: {
 
 ErhanBox: {
 	DisplayName: 音乐盒（埃尔罕）
-	// Tooltip: MaestroVGM - Holy Inquisition
+	Tooltip: MaestroVGM - Holy Inquisition（神圣审判）
 }
 
 ForestBossBox: {
 	DisplayName: 音乐盒（来自埃庇多特的对手）
-	Tooltip: Peritune - Dramatic4
+	Tooltip: Peritune - Dramatic4（戏剧性4）
 }
 
 ForestBossBox2: {
@@ -3154,12 +3154,12 @@ ForestBossBox2: {
 
 FowlMorningBox: {
 	DisplayName: 音乐盒（鸡晓）
-	// Tooltip: MaestroVGM - Dawn of the Coop
+	Tooltip: MaestroVGM - Dawn of the Coop（鸡舍黎明）
 }
 
 HallOfHeroesBox: {
 	DisplayName: 音乐盒（英雄殿堂）
-	// Tooltip: MaestroVGM - Ode to Legends
+	Tooltip: MaestroVGM - Ode to Legends（传奇颂歌）
 }
 
 KeeperBox: {
@@ -3169,7 +3169,7 @@ KeeperBox: {
 
 KSBox: {
 	DisplayName: 音乐盒（弑君者III）
-	// Tooltip: MaestroVGM - Titanium Will
+	Tooltip: MaestroVGM - Titanium Will（钛金意志）
 }
 
 LabBossMusicBox: {
@@ -3199,7 +3199,7 @@ OmegaBox: {
 
 OmegaBox2: {
 	DisplayName: 音乐盒（欧米伽歼灭者）
-	// Tooltip: TYESKI - HAILFIRE
+	Tooltip: TYESKI - HAILFIRE（冰雹烈火）
 }
 
 PZMusicBox: {
@@ -3224,7 +3224,7 @@ WastelandBox: {
 
 SkullDiggerBox: {
 	DisplayName: 音乐盒（掘颅者）
-	// Tooltip: Yuri O - The Loudness of Silence
+	Tooltip: Yuri O - The Loudness of Silence（寂静的喧嚣）
 }
 
 AncientGrassSeeds: {
@@ -3562,7 +3562,7 @@ PetrifiedWoodWall: {
 
 PlantMatter: {
 	DisplayName: 植物质
-	// Tooltip: Can be extractinated
+	Tooltip: 可在提炼机中提炼
 }
 
 PrisonBars: {
@@ -3822,11 +3822,11 @@ SlayerMedal: {
 
 SpriteSpawner: {
 	// DisplayName: Sprite Spawner
-	/* Tooltip:
+	Tooltip:
 		'''
-		Spawns sprites at the cursor and continuously draws them at that location.
-		Can be used to test shaders. You should use Edit and Continue to do this.
-		''' */
+		在光标位置生成图像，并在该位置持续绘制
+		可用于测试着色器。为此请使用“编辑并继续”功能
+		'''
 }
 
 NanoAxe2: {
@@ -4011,12 +4011,12 @@ Keycard2: {
 
 MedicKit: {
 	DisplayName: 医疗包
-	/* Tooltip:
+	Tooltip:
 		'''
-		Permanently increases maximum life by 50
-		Becomes purely cosmetic if a Blackened Heart or Earthen Heart has already been used
-		Can only be used if the max amount of life fruit has been consumed
-		''' */
+		永久增加50最大生命
+		若已使用过黑化之心或大地之心，则仅具有装饰效果
+		只有在使用生命果达到最大生命上限后才能使用
+		'''
 }
 
 MiniWarhead: {
@@ -4115,7 +4115,7 @@ Avocado: {
 
 BileFlask: {
 	DisplayName: 胆汁瓶
-	// Tooltip: Melee and Whip attacks inflict Burning Acid
+	Tooltip: 近战与鞭子攻击会对敌人施加沸腾酸液
 }
 
 CharismaPotion: {
@@ -4194,7 +4194,7 @@ IceCreamFloat: {
 
 NitroglycerineFlask: {
 	DisplayName: 硝酸甘油瓶
-	// Tooltip: Melee and Whip attacks gain the {0} Bonus
+	Tooltip: 近战与鞭子攻击获得{0}加成
 }
 
 Olives: {
@@ -4246,12 +4246,12 @@ RadiationPill: {
 
 RevivalPotion: {
 	DisplayName: 复苏药水
-	/* Tooltip:
+	Tooltip:
 		'''
-		Use on a knocked out town npc to wake them up
-		Consume to cure most debuffs
-		Gives only 10 seconds of potion sickness
-		''' */
+		给不省人事的城镇npc使用让他们苏醒
+		治疗大多数减益
+		只会造成10秒药水疾病
+		'''
 }
 
 RoastLarva: {
@@ -4264,12 +4264,12 @@ RoastLarva: {
 }
 
 Shadeshake: {
-	DisplayName: 空洞奶昔
-	/* Tooltip:
+	DisplayName: 堕影奶昔
+	Tooltip:
 		'''
 		{$CommonItemTooltip.MajorStats}
-		'Tastes like black liquorice'
-		''' */
+		“尝起来像黑甘草糖”
+		'''
 }
 
 Soulshake: {
@@ -4457,25 +4457,25 @@ OmegaTransmitter: {
 	Second: 第二欧米伽原型机
 	Third: 第三欧米伽原型机
 	Fourth: 第四欧米伽原型机
-	// Fourth2: 4th Omega Prototype (No Checkpoints)
+	Fourth2: 第四欧米伽原型机 (无检查点)
 	TooltipNone: 现在无法召唤欧米伽原型机
 	TooltipFirst: 第一欧米伽原型机
 	TooltipSecond: 第二欧米伽原型机
-	/* TooltipThird:
+	TooltipThird:
 		'''
-		3rd Omega Prototype
-		Only usable after the first 2 Omega Prototypes have been defeated
-		''' */
-	/* TooltipFourth:
+		第三欧米伽原型机
+		只有在击败前两台欧米伽原型机后才能使用
 		'''
-		4th Omega Prototype
-		Only usable after Nebuleus has been defeated
-		''' */
-	/* TooltipFourth2:
+	TooltipFourth:
 		'''
-		4th Omega Prototype (No Checkpoints)
-		Only usable after Nebuleus has been defeated
-		''' */
+		第四欧米伽原型机
+		只有在击败涅布琉斯后才能使用
+		'''
+	TooltipFourth2:
+		'''
+		第四欧米伽原型机 (无检查点)
+		只有在击败涅布琉斯后才能使用
+		'''
 }
 
 WeddingRing: {
@@ -4555,13 +4555,13 @@ BileBullet: {
 
 EnergyPack: {
 	DisplayName: 能量罐
-	/* Tooltip:
+	Tooltip:
 		'''
-		While in inventory, allows the user to use energy-based weaponry
-		Energy-based weaponry can pierce through Guard Points
-		Can be stacked up to 3 times, each giving +100 energy capacity
-		Having more than 3 in your inventory will not increase energy capacity further
-		''' */
+		物品栏内持有时，可使用能量武器
+		能量武器可以穿透格挡值
+		最多可叠加3层，每层增加100点能量上限
+		物品栏内超过3个后，能量上限不会继续提高
+		'''
 }
 
 Divinity: {
@@ -4584,12 +4584,12 @@ Dusksong: {
 
 GigapeiliContactor: {
 	DisplayName: 千兆电反仪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fires a short-ranged spread of electrical bolts
-		Right-click to deploy a stationary drone, or to call it back
-		Bolts hitting the drone will magnetize them towards the nearest enemy
-		''' */
+		发射一簇短程散射的电击弹
+		右键可部署一架固定式无人机，或将其召回
+		电击弹命中无人机后会被磁化，射向最近的敌人
+		'''
 }
 
 GlobalDischarge: {
@@ -4641,11 +4641,11 @@ Pommisauva: {
 
 Rockslide: {
 	DisplayName: 岩崩
-	/* Tooltip:
+	Tooltip:
 		'''
-		Casts a large amount of rocks to float above the user
-		Release left-click to launch them at cursor point
-		''' */
+		长按左键释放大量岩石漂浮在玩家头顶
+		松开左键时将岩石发射向光标处
+		'''
 	Lore:
 		'''
 		“国王特内布里斯所拥有的远古遗物。据说这本巨著记载了掌握心灵秘术的核心要义。
@@ -4664,30 +4664,30 @@ SunshardGreatstaff: {
 		'''
 	/* Lore:
 		'''
-		'A golden staff, protected by a monastery of clerics in Thamor.
-		Imbued with holy magic, it was revered for its healing capabilities,
-		with numerous pursuing its power to heal themselves or their loved ones.'
+		'“一根金质法杖，被萨穆尔的一座修道院守护。
+		它洋溢着神圣魔力，因其治愈能力而被奉为至宝，
+		成千上万的人都在追求它的神力来治愈自己或他们所爱之人”'
 		''' */
 }
 
 SunshardGreatstaff_Heavy: {
 	DisplayName: 太阳裂片巨杖（重型共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
-		Casts a burst of redemptive sparks
-		Casts a holy ray of light every 3 consecutive shots
-		[c/FFD09C:Heavy Attunement: Removes the sparks; Fires a spread of lasers at a slower pace]
-		''' */
+		溅射出救赎火花
+		每三次射击释放一次圣光射线
+		[c/FFD09C:重型共鸣：移除火花；以较慢的速度发射散射激光]
+		'''
 }
 
 SunshardGreatstaff_Light: {
 	DisplayName: 太阳裂片巨杖（轻型共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
-		Casts a burst of redemptive sparks
-		Casts a holy ray of light every 3 consecutive shots
-		[c/FFD09C:Light Attunement: Removes the holy ray; Rapidfire sparks]
-		''' */
+		溅射出救赎火花
+		每三次射击释放一次圣光射线
+		[c/FFD09C:轻型共鸣：移除圣光射线；快速连发火花]
+		'''
 }
 
 Synthesizer: {
@@ -4706,12 +4706,12 @@ XenomiteScepter: {
 
 BlindJustice: {
 	DisplayName: 魔惧之圣镰，盲目正义
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-click to perform a parry that covers the user's front
-		After a successful parry, left-click to counter with a Radiance Spin Slash
-		Deals double damage against demonic enemies
-		''' */
+		右键进行格挡，护住正前方
+		成功格挡后，左键以光辉回旋斩进行反击
+		对恶魔敌人造成双倍伤害
+		'''
 	Lore:
 		'''
 		“这把简雅神圣的武器曾被著名的圣殿骑士埃蒙所拥有。
@@ -4756,17 +4756,17 @@ CyberChakram: {
 
 ForgottenGreatsword: {
 	DisplayName: 奥弗斯的遗忘大剑
-	/* Tooltip:
+	Tooltip:
 		'''
-		Spins the blade around the user and sets ablaze
-		Forms a firestorm that engulfs the user, dealing {0} damage
-		Release left-click to disperse it, launching nearby enemies away
-		''' */
+		围绕玩家旋转剑刃并溅射出火花
+		一段时间后掀起覆盖玩家的烈焰风暴，造成{0}伤害
+		松开左键将风暴散开，推开附近的敌人
+		'''
 	/* Lore:
 		'''
-		'A silver sword with a steel handle, forged by Ophos, a fabled blacksmith from Eldarmyr.
-		Said to be proficient in Firestorm magic, he would mark his works with a gem imbued with his magical power.
-		This weapon in particular uses a traditional design of the Territory of Northhill.'
+		'一把铁柄银剑，由惠-安格隆传说中的铁匠奥弗斯锻造。
+		据说奥弗斯精通火风魔法，他会用一颗宝石来标记自己的作品，以此将魔力灌注到武器中。
+		这把武器特地使用了北丘地区的传统设计。'
 		''' */
 }
 
@@ -4851,11 +4851,11 @@ Spellsong: {
 
 Spellsong_Spirit: {
 	DisplayName: 西陲之核，咒歌（灵魂共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
-		Slashes emit {0} waves
-		[c/FFD09C:Spirit Attunement: 2-swing combo; Each slash conjures mirage blades]
-		''' */
+		挥砍时释放{0}刃波
+		[c/FFD09C:灵魂共鸣：二连挥砍；每次挥砍都会召唤幻影剑刃]
+		'''
 }
 
 SwordRemote: {
@@ -4889,17 +4889,17 @@ TinyCleaver: {
 
 WraithSlayer: {
 	DisplayName: 幽魂杀手
-	/* Tooltip:
+	Tooltip:
 		'''
-		Successful consecutive hit or slaying ghostly enemies summons Cursed Samurai
-		Cursed Samurai will act as temporary minions to aid you
-		Deals more damage to ghostly enemies
-		''' */
+		连续命中或击杀幽灵敌人会召唤咒魂武士
+		咒魂武士会作为临时仆从协助你
+		对幽灵系敌人造成更高伤害
+		'''
 	/* Lore:
 		'''
-		'An old sword found in a mansion of Northern Ithon, said to be possessed by its creator's spirit.
-		It is told that a man had once bought the blade, driving him to madness while in his possession,
-		slaughtering his family.'
+		'在北以桑一座宅邸中找到的旧剑。相传被锻造者的灵魂凭依。
+		曾经有人把这把剑买了回去，结果陷入了癫狂之中，
+		最终拿着它砍向了他的家人。'
 		''' */
 }
 
@@ -4914,40 +4914,40 @@ BileLauncher: {
 
 CorruptedDAN: {
 	DisplayName: 腐化D.A.N
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fires two blasts of rockets per use
-		Continuing to hold left-click will spin the weapon while firing, creating a spiral of homing rockets
-		Continuing to hold left-click while aiming downwards will charge a red beam that'll cause eruptions on impact
-		The downwards beam costs 15 Energy to use
-		66% chance to not consume ammo, 90% chance during the homing rocket spiral
-		''' */
+		每次使用发射两轮火箭弹
+		长按左键一边旋转武器一边开火，发射一连串跟踪导弹
+		按住左键并向下瞄准会蓄力一道红色光束，命中时引发爆裂
+		向下光束消耗15点能量
+		66%概率不消耗弹药，追踪火箭弹螺旋期间为90%
+		'''
 }
 
 CorruptedDoubleRifle: {
 	DisplayName: 腐化双管步枪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Converts normal bullets into high velocity bullets
-		Builds heat through consecutive hits, loses heat by missing shots
-		Heat increases damage dealt by up to 40%
-		Right-click at max heat to fire two searing beams, resetting the gun's damage and dealing {0} damage
-		The searing beams cost 6 Energy to use
-		33% chance not to consume ammo
-		''' */
+		将普通子弹转化为高射速子弹
+		连续命中会积累热量，未击中则会损失热量
+		热量至多使造成的伤害提高40%
+		热量达到最大时右键可发射两道灼热光束，重置枪械的伤害加成并造成{0}伤害
+		灼热光束消耗6点能量
+		33%概率不消耗弹药
+		'''
 }
 
 DAN: {
 	DisplayName: D.A.N
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fires two blasts of bullets per use
-		Continuing to hold left-click will spin the weapon while firing, creating a spiral of bullets
-		Continuing to hold left-click while aiming downwards will charge a purple beam that'll cause eruptions on impact
-		The downwards beam costs 15 Energy to use
-		66% chance to not consume ammo, 90% chance during the bullet spiral
-		'From Intrusion, with love'
-		''' */
+		每次使用发射两轮子弹
+		长按左键一边旋转武器一边开火，发射一连串子弹
+		按住左键并向下瞄准会蓄力一道紫色光束，命中时引发爆裂
+		向下光束消耗15点能量
+		66%概率不消耗弹药，子弹螺旋期间为90%
+		“爱，来自入侵者”
+		'''
 }
 
 DoubleRifle: {
@@ -4962,22 +4962,22 @@ DoubleRifle: {
 
 DrillRevolver: {
 	DisplayName: 钻机左轮
-	/* Tooltip:
+	Tooltip:
 		'''
-		Converts bullets into drill bits that shred through enemies and tiles
-		Inflicts Broken Armor
-		''' */
+		将子弹转化为钻头，钻头能穿透敌人与方块
+		对敌人施加破损盔甲
+		'''
 }
 
 FlakCannon: {
 	DisplayName: 高射炮
-	/* Tooltip:
+	Tooltip:
 		'''
-		Uses grenades as ammo
-		Fires flak grenades that penetrate through defense
-		Holding left-click will charge a stream of grenades with no additional ammo consumption
-		'Quite the unreal bang bang and boom boom'
-		''' */
+		以手榴弹为弹药
+		发射无视防御的高射榴弹
+		长按左键可以蓄力发射多枚榴弹，且不消耗额外的弹药
+		“乒乓作响，宛若梦幻”
+		'''
 }
 
 GhastlyRecurve: {
@@ -5001,11 +5001,11 @@ HyperTechRevolvers: {
 
 PrototypeAtomRifle: {
 	DisplayName: 原型·原子步枪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Requires an Energy Pack to be in your inventory
-		Replaces bullets with Plasma Rounds for 4 Energy
-		''' */
+		物品栏内需要有能量罐
+		消耗4点能量将子弹替换为等离子弹
+		'''
 	Lore:
 		'''
 		“帝铬公司的实验武器，在一次董事会会议后被研发出来。会议上，军火商毫无原由地
@@ -5016,12 +5016,12 @@ PrototypeAtomRifle: {
 
 SlayerGun: {
 	DisplayName: 超科技爆破枪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Requires an Energy Pack to be in your inventory
-		Replaces normal bullets with Energy Bolts for 2 Energy (6 for Spread Shot)
-		Right-clicking changes type of fire
-		''' */
+		物品栏内需要有能量罐
+		消耗2点能量将普通子弹替换为能量弹（散弹模式为6点）
+		右键切换射击模式
+		'''
 	Mode1: 火力模式
 	Mode2: 散弹模式
 	Mode3: 反弹模式
@@ -5052,12 +5052,12 @@ ToxicGrenade: {
 
 UraniumRaygun: {
 	DisplayName: 铀光束枪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Requires an Energy Pack to be in your inventory
-		Fires rings of uranium for 2 Energy each
-		Can pierce through tiles and enemies
-		''' */
+		物品栏内需要有能量罐
+		每次消耗2点能量发射铀光束环
+		可穿透物块与敌人
+		'''
 }
 
 AndroidHologram: {
@@ -5067,12 +5067,12 @@ AndroidHologram: {
 
 GolemStaff: {
 	DisplayName: 太阳神杖
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$Mods.Redemption.GenericTooltips.AuraSentry}
-		Summons a golem guardian that emits an empowering aura
-		Right-click to disable the sentry
-		''' */
+		召唤一个释放强化光环的石巨人守卫
+		右键取消哨兵
+		'''
 }
 
 InfectedTentacle: {
@@ -5118,12 +5118,12 @@ EmpyreanBlind: {
 
 Lament: {
 	DisplayName: 悼歌
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to rip mask shards out of nearby enemies that coalesce into a giant mask
-		Can have up to 4 giant masks active at a time
-		Right-click to hurl the mask into enemies, bouncing between foes with strong force and inflicting Smashed
-		''' */
+		长按左键从附近的敌人身上撕下面具碎片，汇聚成一张巨型面具
+		至多同时存在4张巨型面具
+		右键将面具掷向敌人，在敌人之间弹射并施加粉碎
+		'''
 }
 
 OOFingergun: {
@@ -5148,11 +5148,11 @@ PlutoniumNukeRadio: {
 
 PoemOfIlmatar: {
 	DisplayName: 伊尔玛达尔之诗
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to create a tornado that picks up enemies
-		Builds up a spiral of rocks to launch at nearby enemies, dealing {0} damage
-		''' */
+		长按左键制造一股卷起敌人的龙卷风
+		龙卷风会卷起岩石向敌人射出，造成{0}元素伤害
+		'''
 }
 
 TeslaCoil: {
@@ -5196,11 +5196,11 @@ Hacksaw: {
 
 MythrilsBane: {
 	DisplayName: 秘银祸锋
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hitting armed enemies with the blade inflicts Disarmed and Broken Armor
-		Blocks weak physical projectiles
-		''' */
+		用剑刃攻击带有武器的敌人会造成缴械与破损盔甲减益
+		摧毁较弱的物理弹幕
+		'''
 	Lore:
 		'''
 		“泽弗斯的大剑，获取于厄尔隆的首都阿尔加思。
@@ -5220,25 +5220,25 @@ PiercingNebulaWeapon: {
 
 PZGauntlet: {
 	DisplayName: 疫染铁拳
-	/* Tooltip:
+	Tooltip:
 		'''
-		Punches enemies up-close
-		Holding left-click and hitting an enemy will fire a flurry of fists
-		Grants contact damage immunity while punching
-		''' */
+		近距离猛击敌人
+		长按左键并命中敌人会打出一阵密集的连拳
+		拳冲时免疫碰撞伤害
+		'''
 }
 
 SunInThePalm: {
 	DisplayName: 掌中日
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold out this mechanical hand to grow a ball of energy
-		Disintegrates most projectiles after reaching a certain size
-		Release left-click to shrink it back down, overcharging will cause it to explode and set the user on fire
-		Hold right-click to charge a punch
-		Grants contact damage immunity while punching
-		'The power of the sun, in the palm of my hand'
-		''' */
+		伸出机械臂以在掌心蓄能一颗能量球
+		能量球达到一定尺寸后能摧毁大部分弹幕
+		松开左键会减小能量球的尺寸，过载充能会引起爆炸并点燃玩家
+		长按右键为拳冲蓄力
+		拳冲时免疫碰撞伤害
+		“太阳的力量，就在我的手掌心”
+		'''
 	Lore:
 		'''
 		“应用了歼灭者热射线同款的突破性散热技术
@@ -5252,12 +5252,12 @@ SunInThePalm: {
 
 Ukonvasara: {
 	DisplayName: 乌戈之锤
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-click to change attack modes
-		'Ukko, the Golden King, the Elder of the Skies, mend me an earthly
-		sword out of iron, for me to relieve this foe, of their head.'
-		''' */
+		右键切换攻击模式
+		“乌戈，黄金之王，天空的长者，请以钢铁为我
+		铸就一把尘世之剑，让我取下这敌人的首级。”
+		'''
 	Mode1: 乌戈之剑
 	Mode2: 乌戈之锤
 	Mode3: 乌戈之斧
@@ -5271,11 +5271,11 @@ Ukonvasara: {
 		乌戈之锤：挥动锤子，击中敌人后在所有附近的敌人之间释放闪电链
 		击中最后一个敌人后，锤子会猛击附近的一个敌人造成大量伤害，然后返回玩家手中
 		'''
-	/* AxeMode:
+	AxeMode:
 		'''
-		Axe Mode : Hold left-click to spin the axe around you, release to launch the user at cursor point, leaving lingering lightning
-		Press DOWN while being launched to slam onto the ground in a storm of lightning
-		''' */
+		乌戈之斧：长按左键旋转斧头，松开后将玩家射向光标位置，飞行路径上留下闪电尾迹
+		飞行途中按住“下”键会猛击地面并释放闪电风暴
+		''' 
 	Lore:
 		'''
 		“乌戈的锤子，锻造自他的先祖，改良于他本人。在他死后，
@@ -5338,11 +5338,11 @@ Electronade: {
 
 PlutoniumRailgun: {
 	DisplayName: 钚轨道炮
-	/* Tooltip:
+	Tooltip:
 		'''
-		Requires an Energy Pack to be in your inventory
-		Shoots three piercing beams of plutonium for 3 Energy each
-		''' */
+		物品栏内需要有能量罐
+		发射三道穿透性钚光束，每道消耗3点能量
+		'''
 }
 
 Salamanisku: {
@@ -5373,43 +5373,43 @@ SwarmerCannon: {
 
 XeniumElectrolaser: {
 	DisplayName: 异金镭射激光枪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Requires an Energy Pack to be in your inventory
-		Hold left-click to fire blasts of electrified laser beams, which gradually increase in accuracy
-		Once it is 100% accurate, it will fire a large beam that deals heavy damage
-		Right-click to fire a precision shot for 5 Energy that can penetrate surfaces and lingers
-		The precision shot has a 5 second cooldown
-		''' */
+		物品栏内需要有能量罐
+		长按左键散射电能光束，攻击过程中精度逐渐提高
+		当精准度达到100%时，发射一束大激光，造成高额伤害
+		右键消耗5点能量发射一发精准射击，可穿透地形并持续残留
+		精准射击有5秒冷却时间
+		'''
 }
 
 CosmosChains: {
 	DisplayName: 星宇锁链
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.Whips}
-		Summons friendly cosmic eyes on hit
-		''' */
+		击中敌人召唤友好的星宇之眼
+		'''
 }
 
 Pihlajasauva: {
 	DisplayName: 花楸树杖
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$Mods.Redemption.GenericTooltips.AuraSentry}
-		Summons a rowan tree that emits an vigorous aura
-		Right-click to disable the sentry
-		''' */
+		召唤一棵释放活力光环的花楸树
+		右键取消哨兵
+		'''
 }
 
 PortableHoloProjector: {
 	DisplayName: 便携式全息投影仪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summon a hologram-projected minion to fight for you
-		Has multiple attack modes it automatically swaps to
-		Minion shoots faster upon whipping an enemy
-		''' */
+		召唤一个全息投影仆从为你作战
+		拥有多种会自动切换的攻击模式
+		鞭击敌人后，仆从的射击速度会加快
+		'''
 }
 
 XeniumDrone: {
@@ -5487,32 +5487,32 @@ CantripStaff: {
 
 CantripStaff_Blank: {
 	DisplayName: 巫咒法杖（空白共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
-		Casts a ball of magic
-		Casts a spread of tiny bolts every 3 consecutive shots
-		[c/FFD09C:Blank Attunement: Arcane bolts; Every 3rd use is a spreadshot]
-		''' */
+		发射一颗魔法球
+		每连续射击3次，发射一簇散射的微小飞弹
+		[c/FFD09C:空白共鸣：奥术飞弹；每第3次使用为散射射击]
+		'''
 }
 
 CantripStaff_Cold: {
 	DisplayName: 巫咒法杖（寒冷共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
-		Casts a ball of magic
-		Casts a bouncing bolt every 3 consecutive shots
-		[c/FFD09C:Cold Attunement: Frost bolts; Every 3rd use is a bouncing bolt]
-		''' */
+		发射一颗魔法球
+		每连续射击3次，发射一枚弹跳飞弹
+		[c/FFD09C:寒冷共鸣：霜冻飞弹；每第3次使用为弹跳飞弹]
+		'''
 }
 
 CantripStaff_Life: {
 	DisplayName: 巫咒法杖（生命共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
-		Casts a ball of magic
-		Casts a bolt that splits on hit every 3 consecutive shots
-		[c/FFD09C:Life Attunement: Nature bolts; Every 3rd use is a splitting bolt]
-		''' */
+		发射一颗魔法球
+		每连续射击3次，发射一枚命中后分裂的飞弹
+		[c/FFD09C:生命共鸣：自然飞弹；每第3次使用为分裂飞弹]
+		'''
 }
 
 ContagionSpreader: {
@@ -5602,11 +5602,11 @@ SoulScepter: {
 
 SoulScepter_Mournful: {
 	DisplayName: 灵魂节杖（悲痛共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
-		'Her soul was not my target...'
-		[c/FFD09C:Mournful Attunement: Shoots 5 soul-charges rapidly]
-		''' */
+		“她的灵魂不是我的目标……”
+		[c/FFD09C:悲痛共鸣：快速射出5道灵魂弹]
+		'''
 }
 
 Bindeklinge: {
@@ -5622,15 +5622,15 @@ Bindeklinge: {
 
 BladeOfTheMountain: {
 	DisplayName: 山峦之刃
-	/* Tooltip:
+	Tooltip:
 		'''
-		Deflects physical or {0} projectiles, including your own Icefall crystals
-		Deals more damage at the tip of the blade
-		Hitting on the very tip of the blade can freeze enemies
-		Enemies with knockback immunity cannot be frozen
-		Has synergy with Icefall
-		'Send them to their snowy grave'
-		''' */
+		格挡物理或{0}弹幕，包括你自己冰坠的冰晶
+		剑的尖端能造成更高的伤害
+		用尖端击中敌人会将敌人冻结
+		无法冻结免疫击退的敌人
+		可以与冰坠连携
+		“把他们送进冰冷的墓中”
+		'''
 	Lore:
 		'''
 		“曾只是一把平平无奇的大剑，为钢铁联邦一位著名的战士所持有。她最后一役的对手是一只
@@ -5722,7 +5722,7 @@ ForestNymphsSickle: {
 
 ForgottenSword: {
 	DisplayName: 遗忘者之剑
-	// Tooltip: Spins the blade around the user and sets ablaze, flinging embers in its wake
+	Tooltip: 旋转烈焰剑刃，发射余烬并留下尾迹
 	Lore:
 		'''
 		“这把剑由一群来自安格隆的探险家在魔窟发现，以骨头
@@ -5733,18 +5733,18 @@ ForgottenSword: {
 
 Halbirdhouse: {
 	DisplayName: 鸡舍戟
-	// Tooltip: Launches an egg after every 3rd hit
+	Tooltip: 每三次攻击射出一发鸡蛋
 }
 
 KeepersClaw: {
 	DisplayName: 守夜人之爪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hitting enemies with the slash inflicts Necrotic Gouge
-		Physical slashes deal double damage to undead and skeletons
-		Hold left-click to charge a Blood Wave, taking away some of your life to fire life-stealing projectiles
-		'The hand of my beloved, cold and dead...'
-		''' */
+		用斩击命中敌人会施加伤痕坏死
+		物理斩击对亡灵与骷髅造成双倍伤害
+		长按左键为鲜血刃波蓄力，消耗生命值发射汲取生命的弹幕
+		“我爱人的手，冰冷而死亡……”
+		'''
 }
 
 NoblesHalberd: {
@@ -5781,11 +5781,11 @@ SkullDiggerFlail: {
 
 SwordSlicer: {
 	DisplayName: 泽弗斯的折锋剑
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hitting armed enemies inflicts Disarmed
-		Blocks weak physical projectiles
-		''' */
+		击中带有武器的敌人会施加缴械
+		可格挡较弱的物理弹幕
+		'''
 	Lore:
 		'''
 		“由泽弗斯的叔叔德拉文在训练时赠送给他。剑中间的狭缝用来卡住对手的剑刃，
@@ -5800,12 +5800,12 @@ XenoXyston: {
 
 Zweihander: {
 	DisplayName: 双手大剑
-	/* Tooltip:
+	Tooltip:
 		'''
-		Deflects weak physical projectiles
-		Deals more damage at the tip of the blade
-		'Parry this you filthy casual!'
-		''' */
+		格挡较弱的物理弹幕
+		剑的尖端可造成更高伤害
+		“你来挡我试试啊，肮脏的贱民！”
+		'''
 	Lore:
 		'''
 		“一把来自梅曼特的著名大剑。使用这样一把笨重的武器需要非常大的力气，
@@ -5834,11 +5834,11 @@ DragonSlayersBow: {
 
 EaglecrestSling: {
 	DisplayName: 鹰冠投石索
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold to swing the sling around the user, release to toss the pebble
-		Release at the right moment to empower the next pebble, up to 5 times
-		''' */
+		长按左键旋转投石索，松开时投掷石头
+		在恰当时机松开可强化下一枚石头，最多叠加5次
+		'''
 }
 
 EggBomb: {
@@ -5912,25 +5912,25 @@ DaerelsSilverwoodBow: {
 
 BlazingBalisong: {
 	DisplayName: 炽炎蝴蝶刀
-	/* Tooltip:
+	Tooltip:
 		'''
-		Plants hellfire charges onto the enemy
-		Upon your Spirit Level increasing, all hellfire charges explode
-		''' */
+		在敌人身上标记狱炎充能
+		当玩家灵魂等级提高时，所有的狱炎充能都会爆炸
+		'''
 }
 
 BloodLetter: {
 	DisplayName: 血涵
-	// Tooltip: Holding right-click will drain your Spirit Gauge in exchange for increased life regeneration
+	Tooltip: 按住右键会消耗玩家灵魂值以换取生命再生
 }
 
 BuddingBoline: {
 	DisplayName: 芽体巫匕
-	/* Tooltip:
+	Tooltip:
 		'''
-		After your Spirit Level increases, the following hit spawns a flower
-		The flower emits a buffing aura
-		''' */
+		玩家灵魂等级提高后，下次命中敌怪会释放一朵花
+		花朵会释放增益光环
+		'''
 }
 
 GraveSteelSecespita: {
@@ -5940,7 +5940,7 @@ GraveSteelSecespita: {
 
 Incisor: {
 	DisplayName: 骨切牙
-	// Tooltip: On hit, temporarily reduces the enemy's defense by 5 times your Spirit Level
+	Tooltip: 命中后暂时将敌怪防御降低，降低值为玩家灵魂等级的五倍
 }
 
 KeepersKnife: {
@@ -5984,33 +5984,33 @@ CorpseWalkerStaff: {
 
 CruxCardAnglonSkeletons: {
 	// DisplayName: Crux Card: Common Guard
-	/* Tooltip:
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirits of a Skeleton Warden, Flagbearer, and Noble
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		22 second total cooldown
-		[c/99D4FF:'A balanced team of offense, defense, and support. The warden]
-		[c/99D4FF:stands between foe and friend, warding the noble with a tower]
-		[c/99D4FF:shield from oncoming attacks, as the flagbearer boosts their abilities.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤骷髅监守者、骷髅旗手与骷髅贵族的灵魂
+		右键可使这些灵魂回到你的位置
+		同时只能使用一张魂符
+		22秒总冷却时间
+		[c/99D4FF:“一支均衡的战队，由攻击、防御、支援人员组成。监守者]
+		[c/99D4FF:立于敌友之间，以塔盾护卫贵族，]
+		[c/99D4FF:抵挡袭来的攻势，而旗手则增强他们的能力。”]
+		'''
 }
 
 CruxCardForestNymph: {
 	// DisplayName: Crux Card: Forest Nymph
-	/* Tooltip:
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirit of a Forest Nymph
-		Right-click to return the spirit back to your position
-		Can only use one Crux Card at a time
-		10 second cooldown
-		[c/99D4FF:'A cautious fighter with high vitality. The Nymph's]
-		[c/99D4FF:spirit will slash at foes with her sickle, a deadly weapon]
-		[c/99D4FF:against dark creatures. Nearing defeat, she will flee,]
-		[c/99D4FF:piercing foes with roots from afar.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤森林仙女的灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		10秒冷却时间
+		[c/99D4FF:“一名谨慎的战士，她的精力格外旺盛。]
+		[c/99D4FF:森林仙女的灵魂会使用镰刀斩击敌人，]
+		[c/99D4FF:那把镰刀是对付黑暗生物的利器。]
+		[c/99D4FF:快被打败时，她会逃跑，在远处用根刺击敌人。”]
+		'''
 }
 
 CruxCardGathicSkeletons: {
