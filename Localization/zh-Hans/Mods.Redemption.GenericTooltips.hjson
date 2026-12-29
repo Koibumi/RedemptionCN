@@ -47,7 +47,7 @@ ArmorSetBonus: {
 		Damage: 增加{0}%{1}元素伤害
 		SolarCelestial:
 			'''
-			
+
 			将{0}元素生成的星星消失时的小爆炸替换为剧烈的燃烧
 			燃烧造成{1}元素伤害，伤害大小取决于玩家的防御值
 			'''
@@ -105,36 +105,14 @@ ArmorSetBonus: {
 			Increases your max number of minions by 1
 			''' */
 		Visor: 从弑君者飞船发射一波导弹轰炸，瞄准距离你光标最近的敌人
-		// Keybind: 在控件中为[特殊能力]绑定按键
-		// Press: 按住
 	}
 
-	Xenomite: {
-		/* Bonus:
-			'''
-			6% increased damage
-			Increased Energy regeneration if an Energy Pack is in your inventory
-			Press {0} to unleash toxic gas in a radius around yourself, inflicting Virality
-			''' */
-		/* Press:
-			'''
-
-			按住
-			''' */
-		/* Keybind:
-			'''
-			增加6%伤害
-			物品栏内存在能量罐时增加能量回复速度
-			在控件中为[特殊能力]绑定按键
-			''' */
-		/* Bonus1:
-			'''
-			增加6%伤害
-			物品栏内存在能量罐时增加能量回复速度
-			''' */
-		// Bonus2: “在玩家周围释放有毒气体，造成沸腾酸液减益”
-	}
-
+	/* Xenomite.Bonus:
+		'''
+		6% increased damage
+		Increased Energy regeneration if an Energy Pack is in your inventory
+		Press {0} to unleash toxic gas in a radius around yourself, inflicting Virality
+		''' */
 	Xenium:
 		'''
 		物品栏内存在能量罐时增加能量回复速度
@@ -256,3 +234,6 @@ ArmorSetBonus: {
 		10% increased {0} elemental damage and resistance
 		''' */
 }
+
+// DaggerTooltip: Extracts spirit to fuel Rites
+// RiteTooltip: Strike enemies with daggers to build Spirit Level

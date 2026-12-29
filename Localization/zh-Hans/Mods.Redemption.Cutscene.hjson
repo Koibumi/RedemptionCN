@@ -84,7 +84,6 @@ Erhan: {
 		// Keeper1: Thou'rt summoning demons AND undead!?[0.5] I've had'eth enough of thee!
 		// Keeper2: First a demon,[0.1] now an undead'st!?[0.5] This is getting ridiculous!!
 		// Keeper3: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAH!!
-		// Egg1: 不许对牧师扔鸡蛋！
 	}
 
 	Defeat: {
@@ -233,9 +232,6 @@ KS3: {
 		StartGood: 我先前警告过你，[0.1]所以当我把你压碎地上的时候，不要去找妈妈哭！
 		StartSSR: 你知道被我的部队发垃圾邮件有多烦吗？就因为你这个好战的混蛋。[1]也许我该给你一个教训！
 		StartEvil: 你在我的黑名单上，[0.1]所以少说废话，开始吧！
-		// KeeperDowned1: "[@b0][@h0]事实上……[0.5]你就是那个和守夜人战斗的人，对吧！"
-		// KeeperDowned2: "[@h2]那本是我的任务！"
-		// KeeperDowned3: "[@h0]太好了，[0.1]这下我更有理由把你打成灰了！"
 	}
 
 	PlayerKilled: {
@@ -389,7 +385,7 @@ KS3Clone: {
 KS3Message: {
 	Attacked1: 你是有点好战啊。
 	Attacked2: 不过你应该知道我们有一百万号，对吧？[1]总之，[0.1]我是来转达弑君者的口信的。
-	Message: "\"我很快就要去另一个世界了，[0.1]你和我之间如果还有什么未完成的事情，[0.3]我会尽快解决的。\""
+	Message: '''"我很快就要去另一个世界了，[0.1]你和我之间如果还有什么未完成的事情，[0.3]我会尽快解决的。"'''
 	Variant: 去你的吧。
 	1: 别攻击。
 	2: 我是来转达弑君者的口信的。
@@ -688,7 +684,6 @@ Nebuleus: {
 		2Alt: 请原谅我的窥探，[0.1]我确实一直在远处观察着你。
 		// 3: Prove to me your resolve,[0.1] and I will show my own.
 		4: 如果你输给了我，[0.1]你便可能幸免于那些远强于我的观察者的注视。
-		// 5: 如果你输给了我，[0.1]你便可能幸免于那些远强于我的观察者的注视。
 	}
 
 	Resummon: {
@@ -745,8 +740,6 @@ Nebuleus: {
 		8: 转眼间就要再次死去…
 		9: 我真是可悲。
 	}
-
-	// Name: 涅布琉斯：
 }
 
 HallowedKnight: {
@@ -966,6 +959,7 @@ Fool: {
 		// B7: ...[0.5]When the World dreams its final nightmare,[1] may my successor stand bolder than I.
 		// B8: In the end,[0.5] I couldn't protect anything.[1] But...
 		// B9: "[@b]I...[1][@c] can rest my weary soul,[0.5] knowing our Archpriest will be your end."
+		// G13: Meet me in the chapel.
 	}
 
 	P2: {

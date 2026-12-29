@@ -334,7 +334,12 @@ DemonSkullRemainsTile: {
 	// Inspect: The residing spirit refuses your call...
 }
 
-// GodslayerChestTile.MapEntry: Godslayer Chest
+GodslayerChestTile: {
+	// MapEntry: Godslayer Chest
+	// MapEntry0: Godslayer Chest
+	// MapEntry1: Locked Godslayer Chest
+}
+
 // WardenAltarTile.MapEntry: Warden's Altar
 // DreamRoseTile.MapEntry: Dream Rose Tile
 // ShadowTree.MapEntry: Shadow Tree
@@ -553,10 +558,3 @@ BastionPylonTile: {
 // ForgeAutomatonTileFake.MapEntry: "{$Mods.Redemption.Tiles.ForgeAutomatonTile.MapEntry}"
 // HeavyAutomatonRemainsTile.Inspect: The spirit refuses your call...
 // ObsidianTombTile.MapEntry: Obsidian Tomb
-// ShadestoneGateTile.MapEntry: 空洞石大门
-// ShadestoneBathtubTile.MapEntry: 空洞石浴缸
-// ShadestoneBookcaseTile.MapEntry: 空洞石书架
-// ShadestoneCandelabraTile.MapEntry: 空洞石烛台
-// ShadestoneCandleTile.MapEntry: 空洞石蜡烛
-// ShadestonePianoTile.MapEntry: 空洞石钢琴
-// ShadestoneSofaTile.MapEntry: 空洞石沙发

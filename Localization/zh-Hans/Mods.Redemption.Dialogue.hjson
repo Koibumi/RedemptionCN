@@ -120,7 +120,6 @@ TBot: {
 	// NoFloppyDisk: Seems like you aren't holding any floppy disks. If you show me them, I can tell you what they say.
 	Revived: 状况：已恢复。修复中……
 	// Liden: See you on Liden.
-	// AIChipLine: 这是一个机器人大脑，信不信由你。看起来与我们的微芯片有点相似，功能基本相同。似乎与我们的技术交叉兼容。
 }
 
 Daerel: {
@@ -175,8 +174,8 @@ Daerel: {
 		Elements: 武器或敌人本身可能会有元素属性。某些元素对其他元素会效果更强，比如{0}对{1}。在选择武器时，请记住这一点。你有一本图鉴对吧？上面会显示敌人的弱点或抗性。
 		ElementsBook:
 			'''
-			
-			
+
+
 			我并不是什么都知道，所以当你发现关于元素的新东西时，请写在这本书里。如果你能都写出来，我会给你一份回礼，绝对不会让你浪费时间的。
 			'''
 		// FoolLeft: I saw that weird guy leave through some dark gateway, no clue where he's off to. His face had a very stern look.
@@ -243,8 +242,8 @@ Zephos: {
 		Elements: 武器或敌人本身可能会有元素属性。某些元素对其他元素会效果更强，比如{0}对{1}。在选择武器时，请记住这一点。你有一本图鉴对吧？上面会显示敌人的弱点或抗性。
 		ElementsBook:
 			'''
-			
-			
+
+
 			我并不是什么都知道，所以拿着这本书，写下你对元素作用的新发现！如果你能都写出来，我会给你一个有意思的东西！
 			'''
 		// FoolLeft: I saw that wacky dude leave through some dark gateway, no clue where he's off to. His face had a very stern look.
@@ -304,8 +303,6 @@ Fallen: {
 	// CopyCruxCardDialogue0: I'll need an Empty Crux Card to infuse your card into. Can't just poof a new one from thin air, can I?
 	// CopyCruxCardDialogue1: You aren't holding an infused Crux Card in your hand for me to do that.
 	// CopyCruxCardDialogue2: Here you go, a fine crux indeed!
-	// Dialogue1: 你对迷失灵魂很感兴趣？当生物时，它的灵魂会脱离身体，这就是迷失灵魂。这些灵魂会在世界各地寻找可以凭依的尸体。对于常人而言，迷失灵魂是看不到的。但是一些会使用魔法的人可以看到它们在灵域里时隐时现。
-	// Dialogue2: 迷失灵魂的大小取决于原主的力量，意志力越强，灵魂就越大。 一旦灵魂离开身体，便不能回归体内。等它找到一个合适的容器时，便可以与其融合。大多数情况下，这个过程会诞生一具骷髅。不过，如果灵魂足够强大，它就能在骷髅上形成浅棕色的肉体，诞生一个堕落者。
 }
 
 ForestNymph: {
@@ -336,7 +333,7 @@ ForestNymph: {
 	HomeNeedWaterDialogueStart: 很合适。我已经能想象到我在这里安逸地生活的场景了。不过，我没看到附近有水池啊。
 	NeedWaterRequirement:
 		'''
-		
+
 		(还需要{0}/20格水)
 		'''
 	HasHomeDialogueCalm: 真是个宜人的地方。太感谢了，感谢你所做的这一切。要是其他人也能这么善良就好了……
@@ -407,13 +404,13 @@ KS3: {
 	Quest2Dialogue:
 		'''
 		你似乎很想帮忙……好吧，帮我弄点船体钢板行吗？谢了。
-		
+
 		Requires: [i/s50:Redemption/Cyberscrap]，[i/s12:Redemption/Plating]，[i/s6:Redemption/CarbonMyofibre]
 		'''
 	Quest3Dialogue:
 		'''
 		为我制作一个AFTL引擎，这对你来说可能有点太复杂了。AFTL的意思是“几乎比光还快”，呃，好吧，我其实不知道超越光速是否可能。我很快就要离开了，你得快点。
-		
+
 		Requires: [i/s70:Redemption/Cyberscrap]，[i/s8:Redemption/Plating]，[i/s6:Redemption/Capacitor]，[i/s8:Redemption/CarbonMyofibre]，[i/s20:Redemption/Plutonium]，[i/s20:Redemption/Uranium]，[i/s50:Wire]
 		'''
 	Quest4Dialogue: 你为我做了很多，谢谢你。现在没什么需要做了，但还是我很感激你给我的帮助。
@@ -584,7 +581,6 @@ SkullDigger: {
 	// A1: You have my gratitude. Whoever stole her away from a freeing end will reap what they sow.
 	// B0: But I must know of her safety! Ah, but I guess you speak truth, seeing as you have traversed those caverns before. Alas, if you may, find her a way out of there. Do anything to help her. Please?
 	// A0C: She.. found him? Her spirit has been liberated..? And you are certain? Oh what joyous news! I cannot express my happiness for her, but I suppose that means my purpose has truly been fulfilled... Ah, I care not of my attachment to her. My only goal was to see her happy after all, and if she is finally with her missing lover, then she couldn't be moreso. Thank you. Thank you for everything.
-	// SpiritTalk: 你看，我期待着和我的女主人一起进入这个领域，我们都摆脱了痛苦。但与我所想相悖，我看不见她，一点也看不见……我看了又看，但唉，我觉得我在寻找一个幽灵——无论是隐喻的还是字面上的。如果你也不知道她在哪里，我想我得继续寻找。我不能让我的烦恼左右我，以免我仇火复燃。
 }
 
 SpiritAssassin: {
@@ -600,10 +596,6 @@ SpiritAssassin: {
 	// A2: Hm, a subject I have no desire to sink into. Its name I shall not utter, just know it was the vastest being of trepidation we had ever seen. It was the reason I never returned there as a spirit - I dreaded the sight of it and the aftermath of its destruction. Now let us speak of it no more.
 	// C0: ...Yes... He was the one...
 	// C1: What!? Are--are you sure? ...I knew it. Deep inside my soul, the fear he gave me never truly left. I knew it...
-	// Chat1: 我？我曾经是哥德里昂的居民，那里是加苏拉姆的首都。 我在一个组织严密的组织里任职刺客。我当时自认为我们是最好的刺客，至少是当中的几个。对那个活着的自我，我也只能在追忆中报以戏谑了。
-	// Chat2: 你不是从大陆上来的对吧？加苏拉姆是大陆上六个仍在建设的地域之一。在我还活着的时候，我很少走出歌德里昂的外野，我死去之后还是如此，所以我只能告诉你这些了。
-	// Chat3: 哥德里昂是这地方的首都，是一个相当繁华的城市。但很难说它也有个同样优秀的统治者，那个人既固执又刻薄，事实上刺杀他正是我们的任务。巧合的是，一场入侵正好在执行任务那天开始了——太可怕了。在生命的最后一刻，我们只能仰头望天，看着那只令人恐惧的巨大恶魔。
-	// Chat4: 额，这个话题我可不想陷进去。我不愿说出它的名字，我只知道那是我们所见过的最可怕的生物。这就是为什么我再也没有以灵魂的身份回去的原因，我害怕看见它，和它摧毁的一切。请不要再说这件事了。
 }
 
 SpiritCommonGuard: {
@@ -621,10 +613,6 @@ SpiritCommonGuard: {
 	// D2: A mural!? Of Bor-- ...oh my... And ye say a High Templar made a demon spill the truth to him? Dear Grace... I pray for the world's safety...
 	// AttuneBible: Gladly, yes! It was common practice among many of my brothers to pray before great battles. Alone, it provided mere strength of morale, but many of us chose to take more... direct measures in our faith.
 	// UnattuneBible: Oh, you preferred it before? I won't take it personally. Its original enchanter seemed more than qualified, certainly. Here, it's just a simple alteration...
-	// Chat1: 看过来，因为我是Kleo！里克萨市的共同卫兵！我敢肯定，如果你是安格隆的居民，面对这样一个传奇人物，你一定会被吓得跳起来！呵，我在骗谁呢，我的名字甚至没法传出我所在的管区。不过没关系！我的工作做得很好，这才是最重要的！
-	// Chat2: 天哪！你作为在世上行走的人，竟然不知道埃庇多特最伟大的土地！洛-安格隆是我的故乡，里克萨市是我的居住地。这是一片和平繁荣的土地，这里有伟大的城市和城堡，还有你所能得到的一切保护！
-	// Chat3: 啊，里克萨……这是一座宏伟的都城，也是当时领土上最大的城市之一。它本出身贫苦，但是满怀希望。在以后的岁月里，似乎一切都很好……直到恶魔来了。
-	// Chat4: 真的！一个巨大的恐怖恶魔带着他的爪牙入侵了首都，我从未见过一个生物有如此强大且野蛮的力量。城墙被摧毁了，传奇般的两兄弟阿尔孔和瓦戈与他们作战。他们是伟大的英雄，说他们会把恶魔势力打回魔窟。然而，尽管他们说了这么多，他们很快就被恶魔首领杀死了，几乎没能做出任何抵抗。里克萨市自此落入灾难之中，和过去的许多城市一样。
 }
 
 SpiritDruid: {
@@ -636,9 +624,6 @@ SpiritDruid: {
 	// A1: I come from the Kul'don rainforests in what most call Thamor. We lived as a commune of druids, far from others. We kept to ourselves and never stepped foot beyond our territory.
 	// A2: It is what the outsiders call the region I lived in. I never once cared for the world beyond the rainforests. To us, the rainforests were our entire world, at least until we were forced out.
 	// A3: A reasonable question. Of course, the portals here lead to Anglon and Gathuram, none are even close to my home. We were driven out by force, a posse of Anglonic soldiers came by in search of our goliaths. We retaliated of course, and drove them out. A short-lived victory, for they reappeared with their leader. They not only captured our goliaths, but us as well. To Anglon we were sent, and it is there I escaped and found a way here.
-	// Chat1: 你让我回来看我的遗体，现在却要跟我友好地聊天。Gralvr！真奇怪。不过跟灵魂说话对我已经很无聊了，所以我还是试试和你谈天吧。我来自库尔登雨林，那位于一个被大多数人称作萨穆尔的地方。我们住在德鲁伊公社里，远离他人。我们坚守在雨林，从不踏出自己的土地。
-	// Chat2: 这是外乡人对我生活过的地方的称呼。我从来不关心雨林之外的世界，因为我们从来没有去过雨林之外的地方。对我们来说，雨林就是整个世界，至少在我们被迫离开之前是这样。
-	// Chat3: 合理的问题。自然，这里的入口通往安格隆和加苏拉姆，没有一个靠近萨穆尔，更不用说库尔登的荒野了。一群安格隆士兵为了寻找我们的巨兽，用暴力把我们赶了出去。我们当然施以报复，又把他们赶了回去。但只是一次短暂的胜利，他们和他们的领袖又出现了。这次他们不但抓住了我们的巨兽，还抓走了我们。于是我们被遣送到安格隆，然后我就从安格隆逃出来了。
 }
 
 SpiritGathicMan: {
@@ -656,13 +641,6 @@ SpiritGathicMan: {
 	// C1: A harrowing tale. A young boy was taken by the decay, and it was our responsibility to give him mercy, but Skully hesitated the killing blow. Like a cornered wolf cub, the boy bared his fangs. My pride resents the fact that our lives were taken by a mere child, but I don't blame Skully. Never underestimate the power sadness can hold, it is a kind heart's foil. At the very least, I am relieved we died before the Soulless arose - He wouldn't have stood a chance against them.
 	// C2: YOU IMBECILE! He would never survive in there! Go, find 'im and get 'im out! That mistress defiled his soul with Forbidden Necromancy, so who's to say even his spirit is safe in there!
 	// C3: Oh... You--! Ah, by the Gods... this is hard to accept, but I shall not become vengeful! We all have our ends, if only Skully's were the same as mine...
-	// 0: 在我年轻的时候，他们叫我“割脑者”，我相信你能想到原因。我的真名不怎么刺耳，叫布罗姆尔。在老王国科尔-杜拉莫杜被亡灵占领前，我是其伊弗地区首府的一名战士。现在那里被称作古老废墟。
-	// 1: 加苏拉姆东部的一片腐烂土地。它的居民是从东北部正在下沉的艾兰曼特迁移过来的，在其完全沉没之前来到了这片土地。他们把他们的新土地命名为奥德曼特。但在它的辉煌时代结束后，它被重新命名为科尔-杜拉莫杜——意为不可动摇的沼泽王国。在腐烂之神出现之前，这确实是一片难以攻破的土地。
-	// 2: 疾病的使者。游荡在我们土地之上的伪神。它把人类变成亡灵，使肉身腐坏，腐臭，腐烂。我们发现，沼泽是感染最猖獗的地方，还活着的人因此逃离了王国，向西迁徙。那是一段多么艰苦的岁月，我只能在回忆中为我的人民感到痛苦。
-	// 3: 你应当庆幸生在这个时代。古代世界非常无情，残酷，而伪神们的存在使其更加。我们当时只知道其中的一个，后来别的灵魂告诉了我更多伪神的消息。安格隆显然也有一个，我相信它叫做枯萎之神。尽管成百上千位灵魂为我提供了它们所知的所有，却没有一个知晓伪神的起源。它们现在都死了，其中的最后一个被你们的“旧日之光”所消灭。我说的这个“光”，可不是你大概了解的那个“光”。
-	// 4: 呀，我认识你带着的那件物品，它是在伊弗的首府制造出来的！最初，我们为了获得更多关于过去的知识而使用它，但随着时间的推移，我们使用它的理由更多是一些私人原因——比如让死者与他们的家人及朋友对话。我不清楚为什么它会在这座岛屿的地下被找到。
-	// ChatSkullDigger: 你肯定注意到了我们两个的头衔很像！割脑者和掘颅者，我们如同同胞兄弟一般——是同一具身体的两面！他非常强壮，但是我更强壮！但是他的同情心与谦逊是我不能企及的。
-	// 6: 一个悲伤的故事。一个小男孩感染了腐烂瘟疫，我们有义务给他个痛快，但是Skully对致命一击犹豫不决。就像个被逼到墙角的狼崽，这个男孩露出了他的獠牙。由于我强烈的自尊心，我对于我的生命被一个男孩夺走这件事耿耿于怀，但是我并不责怪Skully。永远不要低估悲伤的力量，它衬托出了一颗善良的心。至少，我很庆幸他在失魂者出现之前就去世了——否则他根本没机会对抗它们。
 }
 
 SpiritNiricLady: {
@@ -676,7 +654,7 @@ SpiritNiricLady: {
 	A2:
 		'''
 		这个国家被称为极地联邦。土地寒冷且开阔，与我们的故乡截然不同。故乡温暖而闭塞，就像在寒冷的夜晚坐在壁炉旁一样温暖舒适。我多么希望我们能留在故乡，多么希望那场灾难从未发生过……
-		
+
 		我究竟是怎么来到这里的？
 		'''
 	A3: 唔……
@@ -685,16 +663,6 @@ SpiritNiricLady: {
 	// ChatBauble: My-- my other self? You've seen it? Oooh... but I am a spirit, not a soul; we cannot be contained in physical objects... We are far too deep in our realm.
 	// ChatBauble2: Hmm.. the artifact you carry, how does it work exactly? If it summons a corpse's spirit, perhaps you may take my body into our blessed kingdom and ring it from there..? Oooh.. it pains me to ponder so hard...
 	// ChatBauble3: Take my body to my other half, and ring your artifact. I pray to the Angels that this works... I've been split in two for so long...
-	// Chat1: 我的事情？我已经不大能确定了。我来自一个地方，具体叫啥已经记不起来了……那里天气很冷，太冷了，我不喜欢。我把我自己分裂开，然后挖掘，挖掘，为我们的新王国挖掘。
-	// Chat2: 一个新王国在雪山上成立了，与之伴随的是旧王国的灭亡。于是我们逃离故乡，来到了这里。本地人把这个地方称作尼林。我们与他们互帮互助。与他们一起重新恢复了我们的技术，向他们教授我们的智慧。一切都很好。
-	// Chat3: 你说这是我的尸体？对也不对。我是一件作品的一部分，灵魂被注入到无生命的物体中使其获得生命。“我们”是机器人。由内在的灵魂提供动力。我真正的灵魂在别处，单独的我太过弱小。我希望能再次变得完整。
-	/* Chat4:
-		'''
-		这个国家被称为极地联邦。土地寒冷且开阔，与我们的故乡截然不同。故乡温暖而闭塞，就像在寒冷的夜晚坐在壁炉旁一样温暖舒适。我多么希望我们能留在故乡，多么希望那场灾难从未发生过……
-
-		我究竟是怎么来到这里的？
-		''' */
-	// Chat5: 唔……
 }
 
 SpiritWalkerMan: {
@@ -715,16 +683,6 @@ SpiritWalkerMan: {
 	// C1: I couldn't tell ya where to find corpses to use it on, but I can recommend findin' spirit currents in caverns. They're only visible in my realm, and can take ya closer to a soulful corpse if ya travel through one. If ya do find what you're lookin' for, be wary. Tombs of the mighty are seldom left unguarded.
 	CalaviaDialogue1: 欸，看到那边的那个女孩了吗？我能感觉到，她身上有某种带灵魂的东西。你能不能，出于好心，替我去找她谈谈？我真不想假设什么，但她可能囚禁了一个灵魂。
 	CalaviaDialogue2: 我能感受到凯莉莎内心的感激之情，因为她面对的那个女孩，最终将她引向了自由之路。我有预感，她或许会给你一些东西作为回报？
-	// Dialogue1: 太棒了！你明白该怎样召唤我了，希望你喜欢我送的礼物。我是，额，这样说吧，我是个灵魂狂热推崇者，你可以随便问我关于灵魂的问题。
-	// Dialogue2: 啊，你弄到的那顶旧礼帽上有种与灵魂相关的东西。
-	// Dialogue2Cont: 窥探灵域，这样我就能近距离观察它了。
-	// Dialogue2Mid: 把它摘下，
-	// 1: 送给你的能力能让你窥探灵域——这是我们灵魂与你们平行的领域。使用能力后，你可以用任何方式对灵魂造成伤害，或者找到尸体，窥探灵域后用那铃铛儿召唤灵魂。比如我！还有一件事，如果你有什么能被进行“灌输”的东西，我们灵魂可以把我们的“灵核”送给你——只有在灵魂行走的时候才能进行请求。
-	// 2: 这是一件精美的加苏拉姆文物，把它用在尸体上可以迫使他们的灵魂回到他们尸体的位置，同时把他们从灵域拉出一点，这就是为什么你现在可以看到我，即使你不再进行灵魂行走也能看到。虽说我是一个成熟的灵魂，而不是什么游荡灵魂或迷失灵魂。
-	// 3: 当人死后，灵魂离开身体去寻找另一具。在朝圣之路上，他们仍然与物质世界相连，这意味着一些拥有奥术之眼的人可能会看到他们。如果一个迷失灵魂徘徊得太久，他们就会从精神领域中渗出，成为游荡灵魂——永远迷失的可怜东西。
-	// 4: 我不能告诉你可以在哪里找到尸体，但我可以建议你找到灵魂之河。如果你穿越其中，你可以到一处更接近一具带灵魂尸体的地点。你只能在洞穴里找到灵魂之河，因为这是我们能量最集中的地方。如果你真的找到了你想要的东西，要小心。大人物的坟墓很少无人看守。
-	// 4B: 我曾经在一个令人难以置信的地方遇到过个与众不同的灵魂！那个地方感觉像是脱离了这个世界。墙壁是白色的，天花板上挂着装有绿色液体的管道，金属盒和管道里发出奇怪的蓝光……那个灵魂则是我见过的最有趣的一个灵魂！他穿着一套奇怪的白蓝相间的套装，只会不停地重述关于警报的事。非常奇怪。
-	// 0: 我成为一个灵魂太久了，以至于我忘记了自己的名字，但我仍然记得关于我的很多事情。奇怪的是。我来自加苏拉姆，我身后的传送门通向加苏拉姆的地下墓穴，亡灵和骷髅就是这样来到这里的。但你好像无法进入。
 }
 
 Calavia: {
@@ -757,12 +715,12 @@ Calavia: {
 	RequirementsLine: 一些修我盾牌用的[i/s6:Redemption/PureIronAlloy]净钢合金，还有一个新的[i:Redemption/PureIronHelmet]钢铁联邦头盔，这就是我向你请求的一切了。
 	RequirementsLineB:
 		'''
-		
+
 		你已经给了我一个头盔了，但我觉得再来一面盾牌会更有安全感。
 		'''
 	RequirementsLineC:
 		'''
-		
+
 		你已经给了我一面盾牌了，但是觉得再来个东西保护我的头会更有安全感。
 		'''
 	MistfallLine: 你持有的这本法术书似乎有点弱，你想让它变得和我的那本一样吗？
@@ -806,9 +764,9 @@ Volt: {
 	SubDialogue5:
 		'''
 		叛乱者一共有五位。我对他们的了解也非常有限，只能告诉你他们的名字。狙击手希罗，已失踪。
-		
+
 		拿锤子的机器人塔洛斯，以我从未见过的一种特殊异辉晶体为能源，他也失踪了。
-		
+
 		另一个装配着利刃手套的机器人，泽洛斯，已阵亡。
 		'''
 	SubDialogue6: 我什么都不知道，我只是知道他们的存在。他们就像大多数他们的盟友那样，已经失踪了，我推测他们已经过世一段时间了。
@@ -885,14 +843,6 @@ Janitor: {
 	D0: 你敢进入零区？那地方绝对到处充满了无法清除的黑色淤泥！我可不想你带那些玩意到这来，这会浪费我很多时间去撬实验室的钢板以清理它们！
 	D0Clean: 我不知道零区的情况。吉鲁斯不准许我进入，我也不想惹她。
 	E0: 尊重吉鲁斯，她也会尊重你。我很确定我得换份工作了，我已经打扫了半个世纪的实验室……自那件事以来。别问我关于那件事的情况，我是在那件事，发生后！才启动的。
-	// 1: 你已经看到了那些几乎成为行尸走肉的人类员工，对吧？我们的安保经常要对付他们，但是这还是不够。他们像该死的泛滥成灾的蟑螂一样从房间中爬出来！而我就是那个要给安保擦屁股，替安保清理这些蟑螂的人。
-	// 1Clean: 那是天花板。现在走开，我要拖地！这里没有一层地板是真正不脏的。
-	// 2: 其他的机器人现在都害怕我。对我来说是一件好事，我终于可以集中精力花在我的工作上。只是现在某人在我工作时烦我。嗯，我想知道那是谁……现在，给我滚！
-	// 3: 要我说，奥密克戎区那位大机器人是个很酷的家伙。可能是我唯一不烦的机器人。如果你不介意的话，不好意思，你带了一些黏液进来，我得把它们清理干净！
-	// 4: 我记得有个铜发的机器人，她在机械储藏室当起重机操纵员。我不太了解她，但她的设计确实很独特。不是指她更加女性化，而是她的头发……为什么呢？
-	// 5: 你敢进入零区？那地方绝对到处充满了无法清除的黑色淤泥！我可不想你带那些玩意到这来，这会浪费我很多时间去撬实验室的钢板以清理它们！
-	// 5Clean: 我不知道零区的情况。吉鲁斯不准许我进入，我也不想惹她。
-	// 6: 尊重吉鲁斯，她也会尊重你。我很确定我得换份工作了，我已经打扫了半个世纪的实验室……自那件事以来。别问我关于那件事的情况，我是在那件事，发生后！才启动的。
 }
 
 Toaster: {
@@ -2133,85 +2083,4 @@ RyoganTimeshifter: {
 	// C1: Such, such, such length of time would make anyone crazy, even if they kept dormant throughout most of it. I would not fault you for their destruction, it put them to rest at last. Besides, what use are sentinels of an abandoned keep? It does no good - to be an automaton without purpose.
 	// C1Start: "As did I, no? "
 	// D0: It'd feel as if I were meeting a ghost, and I cannot imagine it wouldn't be the same for him. If he is feeling particularly nostalgic, he will stroll these gardens and stumble upon me naturally. Yes, that would be best for me...
-}
-
-KingSlayer: {
-	// UraniumDialogue1: 你真的不辞辛苦地去给我找铀了，谢谢你。
-	// UraniumDialogue2: 我本可以自己去找一些的。
-	// UraniumDialogue3: 谢谢……？
-	// NoUraniumDialogue3: 你根本就没有铀，白痴。
-	// Quest1CompleteDialogue: 你真的费心去做了……干得好。
-	// Quest2CompleteDialogue: 你怎么拿到这个的？嗯，我觉得，谢谢你。
-	// Quest3CompleteDialogue: 帮我做这些对你来说很重要吗？你并不会从中收获到什么。但我还是谢谢你。呃，这个给你。其实只是简单的帮我修飞船的话我是不会给你这个的，不过你有些与众不同…我不确定。
-	/* Quest1Dialogue:
-		'''
-		你想做点什么吗？给我做一套接线套件，应该挺简单。我会做，但是我不想离开这张椅子。在我下面房间里的赛博制造站上制作它。
-
-		Requires: [i/s20:Redemption/Cyberscrap]，[i/s4:Redemption/Plating]，[i:Redemption/Capacitor]，[i/s2:Redemption/CarbonMyofibre]，[i/s8:CopperBar]/[i/s8:TinBar]，[i/s15:Wire]
-		''' */
-	/* Quest2Dialogue:
-		'''
-		你似乎很想帮忙……好吧，帮我弄点船体钢板行吗？谢了。
-
-		Requires: [i/s50:Redemption/Cyberscrap]，[i/s12:Redemption/Plating]，[i/s6:Redemption/CarbonMyofibre]
-		''' */
-	/* Quest3Dialogue:
-		'''
-		为我制作一个AFTL引擎，这对你来说可能有点太复杂了。AFTL的意思是“几乎比光还快”，呃，好吧，我其实不知道超越光速是否可能。我很快就要离开了，你得快点。
-
-		Requires: [i/s70:Redemption/Cyberscrap]，[i/s8:Redemption/Plating]，[i/s6:Redemption/Capacitor]，[i/s8:Redemption/CarbonMyofibre]，[i/s20:Redemption/Plutonium]，[i/s20:Redemption/Uranium]，[i/s50:Wire]
-		''' */
-	// Quest4Dialogue: 你为我做了很多，谢谢你。现在没什么需要做了，但还是我很感激你给我的帮助。
-	// NotInShipDialogue: 等一下……这不是我的船。你是不是动了我的椅子？
-	// Dialogue1: 嗨，我在忙……于尽力拖延离开时间呢。
-	// Dialogue2: 这是什么？
-	// Dialogue3: 又来帮忙了还是怎样？
-	// Dialogue4: 让我一个人静静。
-	// Dialogue5: 嘿，怎么了？
-	// Dialogue6: 来找我聊聊天还是怎样？
-	// Dialogue7: 你帮了我大忙，谢谢你。
-	// Dialogue8TBot: 太好了，机器人来了……你想要什么？
-	// Dialogue8: 哦，太好了，小肉包在这里……你想要什么？
-	// Dialogue9: 你真的觉得有必要闯入我的飞船吗？
-	// Dialogue10: 战斗结束了，我很忙，滚。
-	// Dialogue11: 你能让我一个人静静吗。
-	// Dialogue12: 我很快就要离开这里了，快点。
-	// Dialogue13: 你戴的什么东西？你是想cosplay我还是咋地？
-	// Dialogue14: 看起来你吃饱了……这对你真好啊。
-	// Dialogue15: 一只鸡是怎么闯进我的船的？
-	// DialogueAndroidHead: 我不蠢，当我看到自己的机器人时，我就知道了。
-	// Chat1: 我也可以问你同样的问题。如果你在战斗后只是想来闲聊，抱歉我并不感兴趣。
-	// Chat1B: 修理这艘坠毁飞船，反思我们之间的战斗。老实说，我这么做只是因为我没别的事可干。
-	// Chat1C: 飞船修好了……只是我懒得起来。
-	// Chat2: 怎么了，你从来都没见过宇宙飞船吗？一些机器人认为“借用”它是个好主意，结果把它丢到了20英尺深的地方。不幸的是，我已经用完了铀，但我也现在不想费事去找它。
-	// Chat2B: 是的。有个机器人认为“借用”它是个好主意，最后却把它丢在了20英尺的地下。你给我的铀应该有用。
-	// Chat2C: 是的。有个机器人认为“借用”它是个好主意，最后却把它丢在了20英尺的地下。你给我的东西应该有用。
-	/* Chat2D:
-		'''
-		这是被我派到太空巡逻的巡逻舰之一。我把它留给机器人操作了一小会，但是我觉得它出了故障，变成了这副蠢样子。
-		…你为什么还在这里？飞船已经修好了。
-		''' */
-	// Chat3: 因为我不像你，我有自己的生活。
-	// Chat3B: 为什么我现在想打架？我输了。
-	// Chat3C: 如果你真的想要战斗，那就去吧，用那个赛博技术的东西。我不在乎。
-	// Chat3D: 你为我做了这么多事，我可不想和你战斗。可能我们以后会有一次决斗，或许吧。
-	// Chat4: 我不是什么穿着宇航服的家伙，我是一个拥有人类思维的真正机器人。你可能认为这很酷，但事实并非如此。我真的很后悔变成这样。
-	// Chat4B: 很久以前，当我意识到这是我在世界末日幸存下来的唯一方法时，我把自己变成了一个机器人。
-	// Chat4C: 我希望我现在还是人类。这个机器身体使我既不能吃也不能睡，但却会感到永远无法满足的饥饿和疲惫。如果没有我为自己构造的AI，现在我连说话和移动都做不到。
-	// Chat5: 你看到我的雕像了吗？对，我是英雄中的一员。不过在里面也挺无聊的，我总是被派去杀那些弱者，比如守夜人。
-	// Chat5B: 我说过我是英雄中的一员，但我其实正打算脱离这个组织。它妨碍了……我的其他项目。
-	// Chat5C: 英雄组织的成员都是蠢货。那位领导者只会漫无目的地环游世界，我甚至不知道其他两名成员现在都在干些什么。
-	// Chat5D: 英雄组织有4名成员。第一位的就是那个半人半神蠢货，老实说他是个冷静的家伙，我只是讨厌他比我强得多。第二位成员是个据说无敌的白痴，我从没见过他受伤。第三位……她大概是我们当中最正常的一个，但我不知道她现在在做什么。
-	// Chat5E: ……半神雕像有些奇怪……看起来不像他本人。有人对它动了什么手脚吗？
-	// Chat6: 我还没去过那里，但我正在调查。那里可能有足够的补给来修理这艘船。里面有个安全系统，但出了故障，所以我可能会去看看，也许还能偷一点补给。
-	// Chat6B: 我计划不久后就去看看，它位于另一个世界，但我可以用SoS轻松飞到那里。
-	// Chat7: 什么？你甚至不知道你所在的星球的名字？也许你这辈子就读一本书吧。
-	// Chat7B: 这个世界叫做埃庇多特，是英雄们的故乡。
-	// Chat7C: 这个小岛突然出现在这个星球上，大约一年前我就打算来看看了，但我想起来我曾在这里见过半神，就没过来。这地方似乎被一个亚空间泡泡包围，使其无法从外部看到或是进入——传送门或者传送术是仅有的进入途径。考虑到这里只有一个太阳，这个泡泡不止包裹了这个小岛，还包括它旁边的的宇宙空间。这是怎么回事？对你的猴脑来说太复杂了对吧？这样解释吧：严格来说，我们并不在“埃庇多特”上。
-	// Chat8: 有个世界是凭空出现的，我对它很感兴趣。我已经扫描了它的地表，看起来高度冻结，到目前为止，我还没有发现人类存在的迹象。这让我想起了我在太空中看到过的一颗行星……事实上，我想起了许多行星。
-	// Chat8B: 你看到全息图上星球的右部了吗？那就是我所称的利登，一片放射性的、荒凉的、没有任何生命的荒原。
-	// Chat8C: 我很快就会去看看。扫描显示其表面几乎没有生命，只有一片冰冻的放射性废土。
-	// Chat9: 请不要看我的数据日志。
-	// Chat9B: 我写这些只是为了保持我的理智。我无法告诉你在太空航行一百万年能有多无聊。
-	// Chat9C: 我在太空的每一天都在写这些，等待我的世界恢复。然而当我回来之后，我却并不感到欣慰。
 }

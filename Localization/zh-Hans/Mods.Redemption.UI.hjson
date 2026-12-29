@@ -141,7 +141,7 @@ SpiritWalker: {
 	ColoredName:
 		'''
 		[c/60D0D7:灵魂行者]
-		
+
 		'''
 	Description:
 		'''
@@ -149,8 +149,6 @@ SpiritWalker: {
 		当你在灵域中时，会产生灵魂之河，这提供了一种将你传送至带灵魂的遗骸附近的方法。
 		用[i:Redemption/DeadRinger]死亡之铃右键带灵魂的遗骸以召唤灵魂。
 		'''
-	// Hold: "长按 "
-	// Context: 一秒以窥探灵域
 }
 
 Stardash: {

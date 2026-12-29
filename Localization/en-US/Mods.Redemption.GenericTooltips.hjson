@@ -234,3 +234,6 @@ ArmorSetBonus: {
 		10% increased {0} elemental damage and resistance
 		'''
 }
+
+DaggerTooltip: Extracts spirit to fuel Rites
+RiteTooltip: Strike enemies with daggers to build Spirit Level

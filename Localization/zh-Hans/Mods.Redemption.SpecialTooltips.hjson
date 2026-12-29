@@ -46,7 +46,7 @@ PureIron: {
 		“钢铁联邦战士使用的面罩头盔
 		这种金属会不断发出冷雾，摸起来很冷，
 		但钢铁联邦战士接受过训练，能承受如此恶劣的低温。
-		
+
 		钢铁联邦战士是加苏拉姆同盟国的主要军事力量，
 		人员遍布地区各处。”
 		'''
@@ -55,7 +55,7 @@ PureIron: {
 		“钢铁联邦战士使用的由一种金属与皮革制成的胸甲。
 		这种金属会不断发出冷雾，摸起来很冷，
 		但钢铁联邦战士接受过训练，能承受如此恶劣的低温。
-		
+
 		钢铁联邦战士是加苏拉姆同盟国的主要军事力量，
 		人员遍布地区各处。”
 		'''
@@ -64,7 +64,7 @@ PureIron: {
 		“钢铁联邦战士使用的由一种金属与皮革制成的护膝。
 		这种金属会不断发出冷雾，摸起来很冷，
 		但钢铁联邦战士接受过训练，能承受如此恶劣的低温。
-		
+
 		钢铁联邦战士是加苏拉姆同盟国的主要军事力量，
 		人员遍布地区各处。”
 		'''
@@ -472,7 +472,7 @@ KS3WallDatalog: {
 ThankYouLetter: {
 	Missed:
 		'''
-		
+
 		本次游玩中你没能做，但是可以下次游玩做的事情：
 		'''
 	HoldShift: 按住[Shift]检查有什么你没看到的消息
@@ -508,6 +508,4 @@ ThankYouLetter: {
 	// TheCoffin: -Entering the memory of a traumatised spirit
 	// SpiritLadyQuest: -Making a certain spirit whole again
 	// RuinedKingdom: -Entering a bygone kingdom
-	// Newb: -在传送门下方发现一个可疑物体
-	// Omega: -和三台致命机械战斗
 }

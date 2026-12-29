@@ -72,7 +72,7 @@ HazmatSuit2: {
 }
 
 HazmatSuit3: {
-	DisplayName: 防护服套装 (经典版)
+	DisplayName: 防护服套装（经典版）
 	Tooltip:
 		'''
 		免疫废弃实验室与废土的水感染
@@ -82,7 +82,7 @@ HazmatSuit3: {
 }
 
 HazmatSuit4: {
-	DisplayName: 防护服套装 (芬兰版)
+	DisplayName: 防护服套装（芬兰版）
 	Tooltip:
 		'''
 		免疫废弃实验室与废土的水感染
@@ -996,8 +996,8 @@ SkySquiresGreaves: {
 	Tooltip: 增加10%移动速度
 	Lore:
 		'''
-		'由靛钢制成的胫甲，为以桑的天空侍卫所佩戴。这种金属呈蓝色调，触感冰冷
-		在南部以桑地区被用作铁的替代品——那里铁资源匮乏。'
+		“由靛钢制成的胫甲，为以桑的天空侍卫所佩戴。这种金属呈蓝色调，触感冰冷
+		在南部以桑地区被用作铁的替代品——那里铁资源匮乏。”
 		'''
 }
 
@@ -1006,8 +1006,8 @@ SkySquiresHelm: {
 	Tooltip: 增加4%远程暴击率
 	Lore:
 		'''
-		'一顶由靛钢制成的萨利特盔，为以桑的天空侍卫所佩戴。天空侍卫是南方的一支部队，
-		负责保护伊林、克吕库与诺拉帕斯诸王国。'
+		“一顶由靛钢制成的萨利特盔，为以桑的天空侍卫所佩戴。天空侍卫是南方的一支部队，
+		负责保护伊林、克吕库与诺拉帕斯诸王国。”
 		'''
 }
 
@@ -1016,8 +1016,8 @@ SkySquiresTabard: {
 	Tooltip: +1远程伤害
 	Lore:
 		'''
-		'一件由靛钢和布料制成的方格纹战袍，为以桑的天空侍卫所穿戴。
-		这套护甲比大多数装备具有更好的灵活性，便于快速奔赴救援。'
+		“一件由靛钢和布料制成的方格纹战袍，为以桑的天空侍卫所穿戴。
+		这套护甲比大多数装备具有更好的灵活性，便于快速奔赴救援。”
 		'''
 }
 
@@ -1382,7 +1382,7 @@ UnconHead: {
 }
 
 UnconHead2: {
-	DisplayName: 统御者头饰(无假皮)
+	DisplayName: 统御者头饰（无假皮）
 	// Tooltip: ""
 }
 
@@ -1392,7 +1392,7 @@ UnconLegs: {
 }
 
 UnconLegs2: {
-	DisplayName: 统御者靴(无假皮)
+	DisplayName: 统御者靴（无假皮）
 	// Tooltip: ""
 }
 
@@ -1406,7 +1406,7 @@ UnconPetItem: {
 	Tooltip:
 		'''
 		召唤小Tremor
-		“一把不属于这个世界的断剑，据说是世界末日的前兆。：
+		“一把不属于这个世界的断剑，据说是世界末日的前兆。”
 		'''
 }
 
@@ -2365,17 +2365,17 @@ HospitalBed: {
 }
 
 InfectedCorpse1: {
-	DisplayName: 尸体(坐)
+	DisplayName: 尸体（坐）
 	// Tooltip: ""
 }
 
 InfectedCorpse2: {
-	DisplayName: 尸体(仰卧)
+	DisplayName: 尸体（仰卧）
 	// Tooltip: ""
 }
 
 InfectedCorpse3: {
-	DisplayName: 尸体(俯卧)
+	DisplayName: 尸体（俯卧）
 	// Tooltip: ""
 }
 
@@ -2435,17 +2435,17 @@ LabPlatform: {
 }
 
 LabRail_L: {
-	DisplayName: 实验室护栏 (左)
+	DisplayName: 实验室护栏（左）
 	// Tooltip: ""
 }
 
 LabRail_Mid: {
-	DisplayName: 实验室护栏 (中)
+	DisplayName: 实验室护栏（中）
 	// Tooltip: ""
 }
 
 LabRail_R: {
-	DisplayName: 实验室护栏 (右)
+	DisplayName: 实验室护栏（右）
 	// Tooltip: ""
 }
 
@@ -2583,8 +2583,8 @@ DoppelsSword: {
 	// Tooltip: ""
 	Lore:
 		'''
-		'一把奇异的剑，由耀钢铸造而成，来自白银时代。
-		剑上鲜有战斗留下的痕迹，显然它的持有者很少使用它。抚摸它时，会感到一种莫名的怀念感。'
+		“一把奇异的剑，由耀钢铸造而成，来自白银时代。
+		剑上鲜有战斗留下的痕迹，显然它的持有者很少使用它。抚摸它时，会感到一种莫名的怀念感。”
 		'''
 }
 
@@ -2666,7 +2666,7 @@ KSPainting: {
 	DisplayName: 弑君者弑君中
 	Tooltip:
 		'''
-		"“Anti M.”"
+		“Anti M.”
 		译者注：King slayer这个名字在英文里面有歧义，可以是“王的杀手（即弑君者）”也可以是“杀手的王”
 		由于“弑君者”是个广为流传的译名，汉化中就将“King slayer”和代指“King slayer”的“slayer”全部译为了“弑君者”
 		玩了个双关梗的绘画“King Slayer King Slaying”被翻译为“弑君者弑君中”
@@ -3119,7 +3119,7 @@ SlayerChair: {
 	Tooltip:
 		'''
 		如果你有这个，那你要么是作弊了，要么是破坏了什么东西。
-		[c/ff0000:难以破坏(击败第三原型机后用5000%镐力挖掘)]
+		[c/ff0000:难以破坏（击败第三原型机后用5000%镐力挖掘）]
 		'''
 }
 
@@ -3503,7 +3503,7 @@ LabPlating: {
 }
 
 LabPlatingUnsafe: {
-	DisplayName: 实验室金属板 (危险)
+	DisplayName: 实验室金属板（危险）
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
@@ -3531,7 +3531,7 @@ LabTubes: {
 }
 
 LeadFenceBlackWallItem: {
-	DisplayName: 铅栅栏 (带黑色背景)
+	DisplayName: 铅栅栏（带黑色背景）
 	// Tooltip: ""
 }
 
@@ -3546,7 +3546,7 @@ NiricPipe: {
 }
 
 OvergrownLabPlating: {
-	DisplayName: 苔藓生长的实验室金属板 (危险)
+	DisplayName: 苔藓生长的实验室金属板（危险）
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
@@ -3902,7 +3902,7 @@ AbandonedTeddy: {
 }
 
 AkkaBag: {
-	DisplayName: 宝藏袋(阿卡)
+	DisplayName: 宝藏袋（阿卡）
 	// Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
@@ -3954,7 +3954,7 @@ EnergyCell: {
 }
 
 ErhanBag: {
-	DisplayName: 宝藏袋(埃尔罕)
+	DisplayName: 宝藏袋（埃尔罕）
 	// Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
@@ -3991,7 +3991,7 @@ JoesBanjo: {
 }
 
 KeeperBag: {
-	DisplayName: 宝藏袋(守夜人)
+	DisplayName: 宝藏袋（守夜人）
 	// Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
@@ -4029,7 +4029,7 @@ MiniWarhead: {
 }
 
 NebBag: {
-	DisplayName: 宝藏袋(涅布琉斯)
+	DisplayName: 宝藏袋（涅布琉斯）
 	// Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
@@ -4457,7 +4457,7 @@ OmegaTransmitter: {
 	Second: 第二欧米伽原型机
 	Third: 第三欧米伽原型机
 	Fourth: 第四欧米伽原型机
-	Fourth2: 第四欧米伽原型机 (无检查点)
+	Fourth2: 第四欧米伽原型机（无检查点）
 	TooltipNone: 现在无法召唤欧米伽原型机
 	TooltipFirst: 第一欧米伽原型机
 	TooltipSecond: 第二欧米伽原型机
@@ -4473,7 +4473,7 @@ OmegaTransmitter: {
 		'''
 	TooltipFourth2:
 		'''
-		第四欧米伽原型机 (无检查点)
+		第四欧米伽原型机（无检查点）
 		只有在击败涅布琉斯后才能使用
 		'''
 }
@@ -4490,7 +4490,7 @@ WeddingRing: {
 }
 
 ThornBag: {
-	DisplayName: 宝藏袋 (荆棘)
+	DisplayName: 宝藏袋（荆棘）
 	// Tooltip: "{$CommonItemTooltip.RightClickToOpen}"
 }
 
@@ -4662,12 +4662,12 @@ SunshardGreatstaff: {
 		溅射出救赎火花
 		每三次射击释放一次圣光射线
 		'''
-	/* Lore:
+	Lore:
 		'''
-		'“一根金质法杖，被萨穆尔的一座修道院守护。
+		“一根金质法杖，被萨穆尔的一座修道院守护。
 		它洋溢着神圣魔力，因其治愈能力而被奉为至宝，
-		成千上万的人都在追求它的神力来治愈自己或他们所爱之人”'
-		''' */
+		成千上万的人都在追求它的神力来治愈自己或他们所爱之人”
+		'''
 }
 
 SunshardGreatstaff_Heavy: {
@@ -4735,7 +4735,7 @@ Chernobyl: {
 	Tooltip:
 		'''
 		被杀死的敌人会爆出火球
-		'太核逝了！'
+		“太核逝了！”
 		'''
 }
 
@@ -4762,12 +4762,12 @@ ForgottenGreatsword: {
 		一段时间后掀起覆盖玩家的烈焰风暴，造成{0}伤害
 		松开左键将风暴散开，推开附近的敌人
 		'''
-	/* Lore:
+	Lore:
 		'''
-		'一把铁柄银剑，由惠-安格隆传说中的铁匠奥弗斯锻造。
+		“一把铁柄银剑，由惠-安格隆传说中的铁匠奥弗斯锻造。
 		据说奥弗斯精通火风魔法，他会用一颗宝石来标记自己的作品，以此将魔力灌注到武器中。
-		这把武器特地使用了北丘地区的传统设计。'
-		''' */
+		这把武器特地使用了北丘地区的传统设计。”
+		'''
 }
 
 GravityHammer: {
@@ -4780,7 +4780,7 @@ HammerOfProving: {
 	Tooltip:
 		'''
 		在空中长按左键向下冲击
-		锤击地面会召唤神圣之锤，神圣之锤的数量取决于你之前击中敌人的次数
+		锤击地面会召唤{0}把神圣之锤，数量取决于你之前击中敌人的次数
 		神圣之锤额外造成{1}伤害
 		此时增加玩家的下落速度
 		在达到一定速度后能击晕敌人
@@ -4895,12 +4895,12 @@ WraithSlayer: {
 		咒魂武士会作为临时仆从协助你
 		对幽灵系敌人造成更高伤害
 		'''
-	/* Lore:
+	Lore:
 		'''
-		'在北以桑一座宅邸中找到的旧剑。相传被锻造者的灵魂凭依。
+		“在北以桑一座宅邸中找到的旧剑。相传被锻造者的灵魂凭依。
 		曾经有人把这把剑买了回去，结果陷入了癫狂之中，
-		最终拿着它砍向了他的家人。'
-		''' */
+		最终拿着它砍向了他的家人。”
+		'''
 }
 
 BileLauncher: {
@@ -5275,11 +5275,11 @@ Ukonvasara: {
 		'''
 		乌戈之斧：长按左键旋转斧头，松开后将玩家射向光标位置，飞行路径上留下闪电尾迹
 		飞行途中按住“下”键会猛击地面并释放闪电风暴
-		''' 
+		'''
 	Lore:
 		'''
 		“乌戈的锤子，锻造自他的先祖，改良于他本人。在他死后，
-		 这把锤子依照当地习俗放在了他的墓上。这是雷霆魔法的至高统领。”
+		这把锤子依照当地习俗放在了他的墓上。这是雷霆魔法的至高统领。”
 		'''
 }
 
@@ -5313,7 +5313,7 @@ DarkSteelBow: {
 		'''
 	Lore:
 		'''
-		“这把弓由传奇弓匠莱克图.舍德亨特所打造，作为在厄尔隆的首都阿尔加思举办
+		“这把弓由传奇弓匠莱克图·舍德亨特所打造，作为在厄尔隆的首都阿尔加思举办
 		的一场特殊比赛的奖品。比赛获胜者是戴雷尔，以微弱的优势赢得了弓。
 		整把弓用厄尔隆丛林的红木与开采于恶魔遗骸的暗钢打造而成。”
 		'''
@@ -5696,8 +5696,8 @@ ElderWoodSword: {
 }
 
 Firebreak: {
-	// DisplayName: Firebreak
-	// Tooltip: Rains down fire from the skies when hitting a target
+	DisplayName: 防火带
+	Tooltip: 命中目标时，自天空降下火雨。
 }
 
 FlintAndSteel: {
@@ -5998,7 +5998,7 @@ CruxCardAnglonSkeletons: {
 }
 
 CruxCardForestNymph: {
-	// DisplayName: Crux Card: Forest Nymph
+	DisplayName: 魂符：森林仙女
 	Tooltip:
 		'''
 		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
@@ -6014,108 +6014,108 @@ CruxCardForestNymph: {
 }
 
 CruxCardGathicSkeletons: {
-	// DisplayName: Crux Card: Gathic Soldiers
-	/* Tooltip:
+	DisplayName: 魂符：加苏拉姆士兵
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirits of 2 Skeleton Wanderers and 2 Duelists
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		28 second total cooldown
-		[c/99D4FF:'A team of pure and quick offense. These spirits will pierce and]
-		[c/99D4FF:slice foes in an almost primitive display of tactics. At least the]
-		[c/99D4FF:duelists are smart enough to try dodging incoming projectiles.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤两名骷髅游荡者和两名骷髅决斗者的灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		28秒冷却时间
+		[c/99D4FF:“一支纯粹而迅猛的攻击型战队。]
+		[c/99D4FF:这些灵魂会以一种近乎原始本能的战术刺穿和切割敌人。不过至少]
+		[c/99D4FF:决斗者还有点脑子，会试着躲避飞来的弹幕。”]
+		'''
 }
 
 CruxCardGladestone: {
-	// DisplayName: Crux Card: Crumbling Automatons
-	/* Tooltip:
+	DisplayName: 魂符：崩蚀构装体
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirits of 2 Ancient Gladestone Golems
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		30 second total cooldown
-		[c/99D4FF:'A durable duo of the inanimate. Beneath their rocky]
-		[c/99D4FF:exterior lies a rusted revelation. These spirits will]
-		[c/99D4FF:launch themselves or their foes with stone pillars.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤两只远古林间石像的灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		30秒冷却时间
+		[c/99D4FF:“两台耐用的机械。在它们岩石般的外表之下，]
+		[c/99D4FF:隐藏着锈迹斑斑的秘密。这些灵魂会用石柱]
+		[c/99D4FF:将自己或是敌人击飞出去。”]
+		'''
 }
 
 CruxCardMossyGoliath: {
-	// DisplayName: Crux Card: Mossy Goliath
-	/* Tooltip:
+	DisplayName: 魂符：苔覆巨兽
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the great spirit of a Mossy Goliath
-		Right-click to return the spirit back to your position
-		Can only use one Crux Card at a time
-		1 minute cooldown
-		[c/99D4FF:'A grounded beast from muddy rainforests. The Goliath's]
-		[c/99D4FF:stomp can stun foes, and its roar disorients. Along with]
-		[c/99D4FF:its fierce dashes, it can also breathe a toxic breath.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤苔藓巨兽的巨大灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		1分钟冷却时间
+		[c/99D4FF:“一只来自泥泞雨林的陆行巨兽。这种巨兽的]
+		[c/99D4FF:践踏可以击晕敌人，它的咆哮则能扰乱对手。]
+		[c/99D4FF:除了凶狠的猛攻之外，它还会喷吐有毒气体。”]
+		'''
 }
 
 CruxCardSkeleton: {
-	// DisplayName: Crux Card: Bone Duo
-	/* Tooltip:
+	DisplayName: 魂符：骷髅二人组
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirits of 2 Epidotran Skeletons
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		8 second total cooldown
-		[c/99D4FF:'A short-sighted duo of skeletal friends. They don't know]
-		[c/99D4FF:exactly what's going on, but are happy to be here. Upon seeing]
-		[c/99D4FF:an enemy, they will rush to bash them with their boney heads.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤2个埃庇多特骷髅的灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		8秒冷却时间
+		[c/99D4FF:“一对目光短浅的骷髅好友。他们并不清楚]
+		[c/99D4FF:究竟发生了什么，但很高兴能在这里。一看到]
+		[c/99D4FF:敌人，他们就会冲过去用自己骨感的脑袋猛撞对方。”]
+		'''
 }
 
 CruxCardSkeletonAssassin: {
-	// DisplayName: Crux Card: Gank Squad
-	/* Tooltip:
+	DisplayName: 魂符：伏击小队
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirits of 3 Skeleton Assassins
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		18 second total cooldown
-		[c/99D4FF:'A cruel trio of stealthy spirits. This gang of bones will]
-		[c/99D4FF:will shroud themselves in shadow, stalking foes to give]
-		[c/99D4FF:them a nasty stab.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤3个骷髅刺客的灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		18秒冷却时间
+		[c/99D4FF:“由三个隐秘的灵魂组成的凶残战队。这伙骷髅会将]
+		[c/99D4FF:自己隐藏在阴影之中，悄悄跟踪敌人，然后给予]
+		[c/99D4FF:他们致命一击。”]
+		'''
 }
 
 CruxCardSkullDigger: {
-	// DisplayName: Crux Card: Skull Digger
-	/* Tooltip:
+	DisplayName: 魂符：掘颅者
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the great spirit of Skull Digger
-		Right-click to return the spirit back to your position
-		Can only use one Crux Card at a time
-		1 minute cooldown
-		[c/99D4FF:'A loyal protector. Skull Digger has always tried to]
-		[c/99D4FF:remain merciful to even his greatest foes, but to those]
-		[c/99D4FF:who threaten the ones he loves, he is willing to reap.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤掘颅者的巨大灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		1分钟冷却时间
+		[c/99D4FF:“一位忠诚的守护者。掘颅者始终想对]
+		[c/99D4FF:敌人保持仁慈的态度，就算是最强大的对手。但对于那些]
+		[c/99D4FF:威胁他所爱之人的家伙，他愿意大开杀戒。”]
+		'''
 }
 
 CruxCardTied: {
-	// DisplayName: Crux Card: Asher
-	/* Tooltip:
+	DisplayName: 魂符：阿什卡
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirit of Asher
-		Right-click to return the spirit back to your position
-		Can only use one Crux Card at a time
-		30 second cooldown
-		[c/99D4FF:'A nimble figher and friend. Asher's past is a mystery]
-		[c/99D4FF:to all but one. His spirit will slice and dice foes, and]
-		[c/99D4FF:try to dodge incoming projectiles.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤阿什卡的灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		30秒冷却时间
+		[c/99D4FF:“一位敏捷的战士和朋友。阿什卡的过去对所有人来说都是个谜团]
+		[c/99D4FF:只有他一人知晓。他的灵魂会斩杀切碎敌人，并]
+		[c/99D4FF:试图躲避飞来的弹幕。”]
+		'''
 }
 
 CystlingSummon: {
@@ -6125,12 +6125,13 @@ CystlingSummon: {
 
 GaucheStaff: {
 	DisplayName: 拙岩法杖
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$Mods.Redemption.GenericTooltips.AuraSentry}
-		Summons a granite guardian that emits an empowering aura
-		Right-click to disable the sentry
-		''' */
+		召唤一个花岗岩守卫，散发强化光环
+		在光环内，鞭子速度与伤害提升15%
+		右键取消炮台
+		'''
 }
 
 HolyBible: {
@@ -6144,24 +6145,24 @@ HolyBible: {
 }
 
 HolyBible_Spirit: {
-	// DisplayName: Holy Bible (Spirit Attunement)
-	/* Tooltip:
+	DisplayName: 圣经（灵魂共鸣）
+	Tooltip:
 		'''
-		Tosses the book, stopping at cursor point
-		Shoots 4 short-ranged rays of light
-		'You dare question the words of the mighty Jimmy!?'
-		[c/FFD09C:Spirit Attunement: Greatly increased duration; Easier to reposition; Shorter range]
-		''' */
+		扔出书本，悬停在光标位置
+		射出四条短距离的光线
+		“你胆敢质疑伟大的吉米的话！？”
+		[c/FFD09C:灵魂共鸣：持续时间大幅增加；更容易重新定位；射程更短]
+		'''
 }
 
 HolyBible_Force: {
-	// DisplayName: Holy Bible (Force Attunement)
-	/* Tooltip:
+	DisplayName: 圣经（力量共鸣）
+	Tooltip:
 		'''
-		Tosses the book, stopping at cursor point
-		'You dare question the words of the mighty Jimmy!?'
-		[c/FFD09C:Force Attunement: Rays replaced by pulses; Stronger knockback; Larger radius; Slower speed]
-		''' */
+		扔出书本，悬停在光标位置
+		“你胆敢质疑伟大的吉米的话！？”
+		[c/FFD09C:力量共鸣：射线改为脉冲；击退效果增强；范围扩大；速度降低]
+		'''
 }
 
 KingsOakStaff: {
@@ -6192,7 +6193,7 @@ LogStaff: {
 
 MagmaStaff: {
 	DisplayName: 熔岩法杖
-	// Tooltip: Summons a Winged Salamander to spit flammable oil on foes
+	Tooltip: 召唤一只带翼沙罗曼蛇，向敌人喷射可燃油液
 }
 
 MoonflareStaff: {
@@ -6379,7 +6380,7 @@ ShadesteelGate: {
 }
 
 ShadesteelHangingCell2: {
-	DisplayName: 悬挂式空洞铁笼 (回响)
+	DisplayName: 悬挂式空洞铁笼（回响）
 	// Tooltip: ""
 }
 
@@ -6419,7 +6420,7 @@ ShadePotsItem: {
 }
 
 SkeletonRemains1_Special: {
-	DisplayName: 遗骸 (附有灵魂)
+	DisplayName: 遗骸（附有灵魂）
 	// Tooltip: ""
 }
 
@@ -6489,17 +6490,17 @@ JunkMetalWallItem: {
 }
 
 LabPlatingWallUnsafe: {
-	DisplayName: 实验室墙 (危险)
+	DisplayName: 实验室墙（危险）
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable}"
 }
 
 MossyLabPlatingWall: {
-	DisplayName: 长有苔藓的实验室墙 (危险)
+	DisplayName: 长有苔藓的实验室墙（危险）
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable}"
 }
 
 MossyLabWall: {
-	DisplayName: 完全被苔藓覆盖的实验室墙(危险)
+	DisplayName: 完全被苔藓覆盖的实验室墙（危险）
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable}"
 }
 
@@ -6560,12 +6561,12 @@ EldritchRoot: {
 
 GildedSeaEmblem: {
 	DisplayName: 镀金海洋徽章
-	/* Tooltip:
+	Tooltip:
 		'''
-		{0} elemental weapons have a chance to soak enemies
-		15% increased {0} elemental damage and resistance
-		10% decreased {2} elemental damage and resistance
-		''' */
+		{0} 属性武器有概率浸湿敌人
+		{0} 属性伤害与抗性提升 15%
+		{2} 属性伤害与抗性降低 10%
+		'''
 }
 
 Ice: {
@@ -6694,18 +6695,18 @@ CockatriceRelic: {
 }
 
 CruxCardCalavia: {
-	// DisplayName: Crux Card: Kyretha
-	/* Tooltip:
+	DisplayName: 魂符：凯莉莎
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the great spirit of Kyretha, Blade of the Mountain
-		Right-click to return the spirit back to your position
-		Can only use one Crux Card at a time
-		2 minute cooldown
-		[c/99D4FF:'A proud warrior unshackled. Kyretha's spirit slashes and stabs]
-		[c/99D4FF:foes with her famed blade of ice. Calavia's agility pales in]
-		[c/99D4FF:comparison to the original Blade of the Mountain.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤持山峦之刃的凯莉莎巨大灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		2分钟冷却时间
+		[c/99D4FF:“一位摆脱束缚的骄傲战士。凯莉莎的灵魂用她著名的冰之刃劈砍和刺击敌人。]
+		[c/99D4FF:卡拉维亚的敏捷身手]
+		[c/99D4FF:与这位山峦之刃的原主相比黯然失色。”]
+		'''
 }
 
 CuckooCloak: {
@@ -6718,7 +6719,7 @@ EggPet: {
 	Tooltip:
 		'''
 		召唤一个蛋
-		'……这是煮熟的。'
+		“……这是煮熟的。”
 		'''
 }
 
@@ -6777,12 +6778,12 @@ ChickendWand: {
 
 DawnHerald: {
 	DisplayName: 报晓
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$Mods.Redemption.GenericTooltips.AuraSentry}
-		Summons a Rooster Booster in a nest that crows an empowering aura
-		Right-click to disable the sentry
-		''' */
+		召唤一只卧在巢中的兴奋鸡，散发强化光环
+		右键取消哨兵
+		'''
 }
 
 LabPlatingUnsafe2: {
@@ -6812,23 +6813,23 @@ OvergrownLabPlating2: {
 
 CelestineDreamsong: {
 	DisplayName: 天青梦曲
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases vision within the Soulless Caverns
-		Immunity to the 'Soulless' debuff
-		An aura of light surrounds you, damaging soulless enemies
-		'Those of us who hide a darkness see a different kind of light'
-		''' */
+		提升在失魂洞窟内的视野
+		免疫 “失魂” 减益效果
+		周围环绕光环，对失魂类敌人造成伤害
+		“我们这些心怀暗影之人，所见的是另一种光。”
+		'''
 }
 
 MaskOfGrief: {
 	DisplayName: 消沉假面
-	/* Tooltip:
+	Tooltip:
 		'''
-		Decreases enemy aggro while in Soulless Caverns
-		10% increased critical strike chance while in the Soulless Cavern
-		Makes {0} elemental weapons more effective against Soulless targets
-		''' */
+		在失魂洞窟内降低敌人仇恨值
+		身处失魂洞窟时暴击率提升 10%
+		使 {0} 属性武器对失魂类目标效果增强
+		'''
 }
 
 SielukaivoShadowbinder: {
@@ -6949,7 +6950,7 @@ ChakrogAngler: {
 
 EvergoldBar: {
 	DisplayName: 亘金锭
-	// Tooltip: "'Eternal gold'"
+	Tooltip: “永恒黄金”
 }
 
 EvergoldNautilus: {
@@ -6959,7 +6960,7 @@ EvergoldNautilus: {
 
 EvergoldOre: {
 	DisplayName: 亘金块
-	// Tooltip: "'Eternal gold'"
+	Tooltip: “永恒黄金”
 }
 
 GhostCrab: {
@@ -6974,13 +6975,13 @@ LurkingKetred: {
 
 ScorchingCoal: {
 	DisplayName: 灼热煤炭
-	// Tooltip: Fuel for the Ancient Smeltery
+	Tooltip: 远古熔炉的燃料
 	// CountLine: Needed for smeltery: {0}
 }
 
 SlateShell: {
 	DisplayName: 石板螺
-	// Tooltip: Can be extractinated
+	Tooltip: 可以被提取
 }
 
 StormShrimp: {
@@ -7000,7 +7001,7 @@ KingdomTorch: {
 
 SilverwoodCampfire: {
 	DisplayName: 银木篝火
-	// Tooltip: Life regen is increased when near a campfire
+	Tooltip: 靠近篝火时生命再生提速
 }
 
 AngelStatueItem_SC: {
@@ -7010,7 +7011,7 @@ AngelStatueItem_SC: {
 
 ShadeCampfire: {
 	DisplayName: 堕影篝火
-	// Tooltip: Life regen is increased when near a campfire
+	Tooltip: 靠近篝火时生命再生提速
 }
 
 ShadesteelLever: {
@@ -7020,12 +7021,12 @@ ShadesteelLever: {
 
 AleHorn: {
 	DisplayName: 银木酒角
-	// Tooltip: Makes you tipsy
+	Tooltip: 让你微醺
 }
 
 AnvilLog: {
 	DisplayName: 远古铁砧
-	// Tooltip: Functions as a normal anvil
+	Tooltip: 功能等同于普通铁砧
 }
 
 SilverwoodBarrel: {
@@ -7085,17 +7086,17 @@ SilverwoodCrate: {
 
 SilverwoodCrateCoal: {
 	DisplayName: 银木煤炭匣
-	// Tooltip: Filled with coal
+	Tooltip: 装满煤炭
 }
 
 SilverwoodCrateEvergold: {
 	DisplayName: 银木亘金匣
-	// Tooltip: Filled with evergold
+	Tooltip: 装满亘金
 }
 
 SilverwoodCrateTNT: {
 	DisplayName: 银木TNT匣
-	// Tooltip: Filled with dynamite
+	Tooltip: 装满炸药
 }
 
 SilverwoodDoor: {
@@ -7185,7 +7186,7 @@ Silverwood: {
 
 CyberTeleporter: {
 	DisplayName: 赛博传送器
-	// Tooltip: Transports you to Deep Space
+	Tooltip: 将你传送至深空
 }
 
 KSBattlestation: {
@@ -7210,7 +7211,7 @@ ToxicAngel: {
 
 ToxicAngel2: {
 	DisplayName: 被净化的毒天使
-	// Tooltip: "'Tastes like jelly'"
+	Tooltip: “尝起来像果冻”
 }
 
 AncientAlloyBrick: {
@@ -7260,92 +7261,92 @@ SilverwoodBeam: {
 
 SpaceSubSpawner: {
 	DisplayName: 占位：毁灭版深空投放装置！！
-	// Tooltip: It reads - [c/b8eff5:'SPAAAAAAAAAAAAAAAAAAAAAAAAAACE']
+	Tooltip: 上面写着 - [c/b8eff5:“太空空空空空空空空空空空空！”]
 }
 
 VesselPickaxeAxe: {
 	DisplayName: 容器镐斧
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hitting an enemy will make them bleed heavily for a long period of time
-		Can mine Vessel Fragments
-		''' */
+		击中敌人会让他们长时间大量流血
+		可以开采容器碎片
+		'''
 }
 
 VesselSmasher: {
 	DisplayName: 容器粉碎者
-	// Tooltip: Smashing an enemy will make it take 10% more damage for 5 seconds
+	Tooltip: 重击敌人后，使其在 5 秒内受到的伤害提升 10%
 }
 
 ManiacsLantern: {
 	DisplayName: 狂人提灯
-	// Tooltip: When held, creates an invisible force that repels soulless enemies away from you
+	Tooltip: 持有时，会产生一种无形的力量，推开失魂的敌人
 }
 
 AbyssalSmoothie: {
 	DisplayName: 深渊思慕雪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Massive improvements to all stats
-		Causes blindness for a short duration
-		'Tastes abyssmal'
-		''' */
+		所有属性大幅提升
+		短时间内会导致失明
+		‘味道糟透了’
+		'''
 }
 
 AncientMushroomSoup: {
 	DisplayName: 远古蘑菇汤
-	/* Tooltip:
+	Tooltip:
 		'''
-		Massive improvements to all stats
-		'Mushroom, mushroom'
-		''' */
+		所有属性大幅提升
+		“蘑菇，蘑菇”
+		'''
 }
 
 ChakrogAnglerPotion: {
 	DisplayName: 鮟鱇药水
-	/* Tooltip:
+	Tooltip:
 		'''
-		You emit bright light while submerged
-		Clears the Soulless Cavern's waters
-		Increased damage while submerged
-		''' */
+		你在水下会发出明亮的光
+		净化失魂洞穴的水
+		在水下造成的伤害增加
+		'''
 }
 
 ClockworkOrange: {
 	DisplayName: 发条橙
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.MajorStats}
-		'We can destroy what we have eaten, but we cannot uneat it.'
-		''' */
+		“我们能毁掉吃下之物，却无法将其从腹中归还。”
+		'''
 }
 
 CookedBoulderslate: {
 	DisplayName: 熟石板鱼
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.MajorStats}
-		'Tastes like slate... and boulders'
-		''' */
+		“尝起来像石头……还有板岩”
+		'''
 }
 
 DeepDwellDish: {
 	DisplayName: 一碟深栖鱼
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.MediumStats}
-		'Tastes like [REDACTED]'
-		''' */
+		“尝起来像[已屏蔽]”
+		'''
 }
 
 DreambinderElixir: {
 	DisplayName: 缚梦灵药
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases length of invincibility after taking damage
-		Not consumable
-		'Remembering the warmth of a much brighter day'
-		''' */
+		延长受击后的无敌时长
+		不消耗
+		“铭记往昔明媚之日的暖意”
+		'''
 }
 
 DreambinderElixirPlaceable: {
@@ -7355,98 +7356,98 @@ DreambinderElixirPlaceable: {
 
 EvergoldSoup: {
 	DisplayName: 亘金汤
-	/* Tooltip:
+	Tooltip:
 		'''
-		Massive improvements to all stats
-		'Tastes like royalty'
-		''' */
+		所有属性大幅提升
+		“尝起来像皇室的味道”
+		'''
 }
 
 InsulatiumPotion: {
 	DisplayName: 绝缘药水
-	/* Tooltip:
+	Tooltip:
 		'''
-		Provides immunity to the Electrified debuff
-		Electrifies nearby enemies
-		''' */
+		免疫带电减益效果
+		使附近敌人带电
+		'''
 }
 
 LurkingKetredPotion: {
 	DisplayName: 堕影视界药水
-	// Tooltip: Clears the haze of the Soulless Caverns
+	Tooltip: 驱散失魂洞穴的迷雾
 }
 
 PrisonGateKey: {
 	DisplayName: 监狱大门钥匙
-	// Tooltip: Unlocks gates in the Soulless Prison
+	Tooltip: 解锁失魂监狱的门
 }
 
 PrisonGateKey2: {
 	DisplayName: 加固监狱大门钥匙
-	// Tooltip: Unlocks reinforced gates in the Soulless Prison
+	Tooltip: 解锁失魂监狱的加固大门
 }
 
 SoulScroll: {
 	DisplayName: 灵魂卷轴
-	/* Tooltip:
+	Tooltip:
 		'''
-		Converts all soulless enemies on screen into a normal lost soul
-		1 minute cooldown
-		'It's blank...'
-		''' */
+		将屏幕内所有失魂类敌人转化为普通迷失灵魂
+		冷却时间 1 分钟
+		“一片空白……”
+		'''
 }
 
 StatuetteOfFaith: {
 	DisplayName: 小神像
-	/* Tooltip:
+	Tooltip:
 		'''
-		Temporarily creates a large Celestine Dreamsong aura around the location of use
-		Players in the aura will see better in the Soulless Caverns
-		'Have a little faith'
-		''' */
+		在释放位置临时生成大范围天青梦曲光环
+		光环内的玩家能在失魂洞窟中看的更清楚
+		“心怀些许信念。”
+		'''
 }
 
 WardensKey: {
 	DisplayName: 典狱长的钥匙
-	// Tooltip: Used to open a gate in the temple
+	Tooltip: 用来打开寺庙的大门
 }
 
 SongOfTheAbyss: {
 	DisplayName: 深渊之歌
-	/* Tooltip:
+	Tooltip:
 		'''
-		Plays a sorrowful tune
-		'Cry a requiem for sunlight'
-		''' */
+		演奏一曲悲伤的旋律
+		“为阳光奏响安魂曲”
+		'''
 }
 
 VesselShadestaff: {
 	DisplayName: 容器影杖
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to summon Shadesouls that float around the user
-		Release left-click to make them fly towards cursor point at high speeds
-		''' */
+		按住左键可以召唤围绕玩家漂浮的灵影
+		松开左键可以让它们高速飞向鼠标指针的方向
+		'''
 }
 
 CageFlail: {
 	DisplayName: 囚笼碎击者
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hitting an enemy once per use will cause echos to appear and fight for you
-		The echos deal {0} and {1} damage
-		The cage deals increased damage to enemies with less knockback resistance
-		''' */
+		单次攻击命中敌人一次，即可召唤回响为你作战
+		回响造成{0}与{1}伤害
+		该牢笼对击退抗性较低的敌人造成更高伤害
+		'''
 }
 
 DaggerOfOathkeeper: {
 	DisplayName: 捍誓者匕首
-	/* Tooltip:
+	Tooltip:
 		'''
-		Inflicts soulless
-		Slashes up and down, hold down left-click to follow up with a rapid flurry of stabs
-		Right-clicking will give you a ritual damage buff at the cost of decreased max life for 1 minute
-		''' */
+		施加失魂效果
+		进行上下斩击，按住左键可连续快速刺击
+		右键消耗最大生命值，获得持续 1 分钟的仪式伤害增益
+		'''
 }
 
 DarkStar: {
@@ -7456,43 +7457,43 @@ DarkStar: {
 
 LightOfTheAbyss: {
 	DisplayName: 深渊之光
-	/* Tooltip:
+	Tooltip:
 		'''
-		Striking foes ignites them with a powerful stacking fire debuff indicated by candlelight above the user's head
-		The spear's range increases based on the candlelight's size
-		'The abyss hungers'
-		''' */
+		击中敌人会点燃敌人，叠加强力火焰减益，效果由玩家头顶的烛火显示
+		长矛的攻击范围随烛火变大而增加
+		“深渊永饥”
+		'''
 }
 
 VesselShadescythe: {
 	DisplayName: 容器影镰
-	/* Tooltip:
+	Tooltip:
 		'''
-		Inflicts soulless
-		Hold left-click to widen the arc of the scythe's swing and increase damage
-		Striking enemies summon Phantom Scythe to orbit around you harmlessly, up to 10
-		Missing a hit will enrage your Phantom Scythes and cause them to attack the nearest enemy, gaining {0} damage
-		''' */
+		施加失魂效果
+		按住左键可以扩大镰刀挥砍范围并提升伤害
+		命中敌人时会生成无伤害的幻影镰刀在身边环绕，最多10把
+		挥砍落空时，幻影镰刀会被激怒，转而攻击最近的敌人，造成{0}伤害
+		'''
 }
 
 VesselDagger: {
 	DisplayName: 容器飞刀
-	/* Tooltip:
+	Tooltip:
 		'''
-		Daggers burst into candle light after a small distance
-		The candle light additionally deals {0} and {1} damage
-		''' */
+		匕首飞行一小段距离后化为烛火爆开
+		烛火额外造成{0}和{1}伤害
+		'''
 }
 
 SlumberEel: {
 	DisplayName: 瞌睡鳗
-	/* Tooltip:
+	Tooltip:
 		'''
-		25 summon tag damage
-		15% summon tag critical strike chance
+		25 召唤标记伤害
+		15% 召唤标记暴击率
 		{$CommonItemTooltip.Whips}
-		Soaks enemies on hit, making them more sluggish and prone to {0} damage
-		''' */
+		攻击命中时浸湿敌人，使他们动作更加迟缓，并更容易受到{0}伤害
+		'''
 }
 
 SoADevelopment: {
@@ -7537,17 +7538,17 @@ VesselChamber: {
 
 SoullessRemains: {
 	DisplayName: 失魂遗骸
-	// Tooltip: Gives Prison Gate Key
+	Tooltip: 给予监狱大门钥匙
 }
 
 SoullessRemains2: {
 	DisplayName: 失魂遗骸（加固大门钥匙）
-	// Tooltip: Gives Reinforced Prison Gate Key
+	Tooltip: 提供加固监狱大门钥匙
 }
 
 KeepHook: {
 	DisplayName: 主堡钩
-	// Tooltip: Works in the Ruined Keep
+	Tooltip: 可在破败主堡中使用
 }
 
 JoesBoots: {
@@ -7566,7 +7567,7 @@ JoesShirt: {
 }
 
 WardenMask: {
-	// DisplayName: Warden's Mask
+	DisplayName: 典狱长的面具
 	// Tooltip: ""
 }
 
@@ -7582,7 +7583,7 @@ GroundBrazier: {
 
 SmallKeepBanner: {
 	DisplayName: 小型主堡旗
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift时点击右键以切换样式
 }
 
 WallBrazier: {
@@ -7682,22 +7683,22 @@ SilverwoodLeafWall: {
 
 KeepGateKeys: {
 	DisplayName: 主堡钥匙
-	// Tooltip: Used to open a gate to the Keep
+	Tooltip: 用来打开主堡的大门
 }
 
 LivingSilverwoodLeafWand: {
 	DisplayName: 银木树叶魔棒
-	// Tooltip: Places silverwood leaves
+	Tooltip: 放置银木树叶
 }
 
 LivingSilverwoodWand: {
 	DisplayName: 生命银木魔棒
-	// Tooltip: Places living silverwood
+	Tooltip: 放置生命银木
 }
 
 LivingSilverwoodWand2: {
 	DisplayName: 扭曲生命银木魔棒
-	// Tooltip: Places living twisted silverwood
+	Tooltip: 放置扭曲生命银木魔棒
 }
 
 CoalPileItem: {
@@ -7742,27 +7743,27 @@ AngelStatueItem_RK: {
 
 BannerDelta: {
 	DisplayName: 主堡旗（德尔塔）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift时点击右键以切换样式
 }
 
 BannerFool: {
 	DisplayName: 主堡旗（迪利斯）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift时点击右键以切换样式
 }
 
 BannerForge: {
 	DisplayName: 主堡旗（锻造）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift时点击右键以切换样式
 }
 
 BannerSword: {
 	DisplayName: 主堡旗（剑）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift时点击右键以切换样式
 }
 
 BannerTattered: {
 	DisplayName: 残破的主堡旗
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift时点击右键以切换样式
 }
 
 AncientAlloyFence: {
@@ -7771,7 +7772,7 @@ AncientAlloyFence: {
 }
 
 WardenTrophy: {
-	// DisplayName: The Warden Trophy
+	DisplayName: 典狱长纪念章
 	// Tooltip: ""
 }
 
@@ -7782,7 +7783,7 @@ AncientAlloyGateItem: {
 
 AncientAxeTrap: {
 	DisplayName: 远古斧头陷阱
-	// Tooltip: Can be hammered to change length
+	Tooltip: 可用锤子敲击来调整长度
 }
 
 AncientBallTrap: {
@@ -7801,48 +7802,48 @@ AncientSpearTrap: {
 }
 
 AncientStatue_BrokenKnight: {
-	// DisplayName: Broken Ryogan Knight Statue
+	DisplayName: 破损雷欧加骑士雕像
 	// Tooltip: ""
 }
 
 AncientStatue_BrokenFool: {
-	// DisplayName: Broken Dylith Statue
+	DisplayName: 破损迪利斯雕像
 	// Tooltip: ""
 }
 
 AncientStatue_BrokenDelta: {
-	// DisplayName: Broken Delta Statue
+	DisplayName: 破损德尔塔雕像
 	// Tooltip: ""
 }
 
 AncientStatue_BrokenGareth: {
-	// DisplayName: Broken Gareth Statue
+	DisplayName: 破损加雷斯雕像
 	// Tooltip: ""
 }
 
 AncientStatue_Delta: {
-	// DisplayName: Ancient Delta Statue
+	DisplayName: 远古德尔塔雕像
 	// Tooltip: ""
 }
 
 AncientStatue_Fool: {
-	// DisplayName: Ancient Dylith Statue
+	DisplayName: 远古迪利斯雕像
 	// Tooltip: ""
 }
 
 AncientStatue_Gareth: {
-	// DisplayName: Ancient Gareth Statue
+	DisplayName: 远古加雷斯雕像
 	// Tooltip: ""
 }
 
 AncientStatue_Knight: {
-	// DisplayName: Ancient Ryogan Knight Statue
+	DisplayName: 远古雷欧加骑士雕像
 	// Tooltip: ""
 }
 
 EvergoldCogTrap: {
 	DisplayName: 亘金齿轮陷阱
-	// Tooltip: Will activate when a player is nearby or by wire
+	Tooltip: 玩家靠近时或通过电线激活。
 }
 
 KeepThrone: {
@@ -7857,16 +7858,16 @@ KeepThrone2: {
 
 AncientSmeltery: {
 	DisplayName: 远古冶炼炉
-	// Tooltip: Used for smelting evergold nuggets
+	Tooltip: 用来熔炼亘金矿
 }
 
 ArenaRubble: {
 	DisplayName: 竞技场碎石
-	/* Tooltip:
+	Tooltip:
 		'''
-		Visible when Ancient Automaton is active
+		在远古自动机启动后显现。
 		{$Mods.Redemption.SpecialTooltips.Unbreakable}
-		''' */
+		'''
 }
 
 BuzzsawBigStationary: {
@@ -7966,30 +7967,30 @@ TempleGate2: {
 
 JoeSkele: {
 	DisplayName: 骷髅乔
-	/* Tooltip:
+	Tooltip:
 		'''
-		Gives Joe's Banjo and vanity
+		获得乔的班卓琴与装饰外观
 		{$Mods.Redemption.SpecialTooltips.Unbreakable5000}
-		''' */
+		'''
 }
 
 SoullessCavernsBox: {
-	// DisplayName: Music Box (Soulless Caverns Alt)
-	// Tooltip: TYESKI - Soulless Caverns Alt
+	DisplayName: 音乐盒（失魂洞窟 备用）
+	Tooltip: TYESKI - Soulless Caverns Alt（失魂洞窟 备用）
 }
 
 VentWallItem: {
-	// DisplayName: Vent Wall Item
+	DisplayName: 通风墙体物品
 	// Tooltip: ""
 }
 
 TestWallItem: {
-	// DisplayName: Test Wall Item
+	DisplayName: 测试墙体物品
 	// Tooltip: ""
 }
 
 TestWallItem2: {
-	// DisplayName: Test Wall Item2
+	DisplayName: 测试墙体物品2
 	// Tooltip: ""
 }
 
@@ -8000,21 +8001,21 @@ ShadestoneCandleGate: {
 
 CavalryLance: {
 	DisplayName: 骑兵长矛
-	/* Tooltip:
+	Tooltip:
 		'''
-		Build momentum to increase attack power
-		Increased damage while mounted
-		Thrusts launch the user to the mount's top speed while mounted
-		''' */
+		积蓄动量来提升攻击力
+		骑乘状态下伤害提高
+		骑乘时突进会让使用者达到坐骑的最高速度
+		'''
 }
 
 SoullessCavernsBox2: {
-	// DisplayName: Music Box (Soulless Caverns)
-	// Tooltip: TYESKI - Soulless Caverns
+	DisplayName: 音乐盒（失魂洞窟）
+	Tooltip: TYESKI - Soulless Caverns（失魂洞窟）
 }
 
 AquaductWaterfallItem: {
-	// DisplayName: Aqueduct Waterfall Spawner
+	DisplayName: 水渠瀑布生成器
 	// Tooltip: ""
 }
 
@@ -8055,11 +8056,11 @@ SoullessWandererBanner: {
 
 Groundcherry: {
 	DisplayName: 灯笼果
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.MajorStats}
-		'Not to be confused with Skycherries'
-		''' */
+		“不要与灯笼鱼弄混”
+		'''
 }
 
 TreeOfLife: {
@@ -8124,19 +8125,19 @@ SpringtrapLegs: {
 
 EerieSash: {
 	DisplayName: 诡异腰带
-	// Tooltip: The number of uses decreases based on your current Spirit Level
-	// SpecialTooltip: Every [c/D2BCFF:{0}] sacrificial knife hit releases a small number of spirits
+	Tooltip: 使用次数会根据你当前的灵魂等级减少
+	SpecialTooltip: 每次[c/D2BCFF:{0}]匕首命中敌人后会放出少量灵魂
 }
 
 SpiritMonocle: {
 	DisplayName: 灵魂单片镜
-	// Tooltip: Increases ritual critical strike chance based on your current Spirit Level
-	// SpecialTooltip: "[c/D2BCFF:{0}%] increased ritual critical strike chance"
+	Tooltip: 根据当前灵魂等级提升仪式暴击率
+	SpecialTooltip: "[c/D2BCFF:{0}%] 提高仪式暴击率"
 }
 
 SoulSoldierChestplate: {
 	DisplayName: 灵魂战士胸甲
-	// Tooltip: 4% increased spirit extraction scale
+	Tooltip: 灵魂提取倍率提高4%
 }
 
 SoulSoldierGreaves: {
@@ -8146,7 +8147,7 @@ SoulSoldierGreaves: {
 
 SoulSoldierHelmet: {
 	DisplayName: 灵魂战士头盔
-	// Tooltip: 4% increased spirit extraction scale
+	Tooltip: 灵魂提取倍率提高4%
 }
 
 BlackholeHamaxe: {
@@ -8161,39 +8162,37 @@ BlackholePickaxe: {
 
 UnholyBladeFragment: {
 	DisplayName: 不洁剑刃碎片
-	// Tooltip: "'A piece of a demonic weapon...'"
+	Tooltip: “一块恶魔武器的碎片……”
 }
 
 UnholyHiltFragment: {
 	DisplayName: 不洁剑柄碎片
-	// Tooltip: "'A piece of a demonic weapon...'"
+	Tooltip: “一块恶魔武器的碎片……”
 }
 
 Godslayer: {
 	DisplayName: 崇奉誓约之剑，弑神
-	/* Tooltip:
+	Tooltip:
 		'''
-		Striking enemies will knock you into the air, left-clicking in this state will do a thrust towards the cursor
-		Thrusting an enemy will allow you to launch a homing slash trail that produces shadowflame orbs on kill
-		The slash trail and shadowflame orbs additionally deal {0} damage
-		Right-click to perform normal slashes
-		''' */
-	/* Lore:
+		击中敌人会把你击飞，处于这种状态时左键点击会向鼠标方向突刺。
+		突刺敌人后，你可以发射一个自动追踪的挥砍轨迹，击杀时会产生暗影烈焰球。
+		挥砍轨迹和暗影烈焰球额外造成{0}伤害。
+		右键点击进行普通挥砍。
 		'''
-		'A ceremonial artifact wielded by officials of the Dakr Region's hidden religion.
-		After Ruk'myreth's invasion of Ethlongia, the remaining demons vowed an oath to their Great Ruler to slaughter
-		his executioner's bloodline. The weapon was constructed from the scales of Ruk'myreth's kin, and with
-		the blade they branded themselves with the Godslayer's mark, a permanent reminder of their purpose.'
-		''' */
+	Lore:
+		'''
+		“Dakr地区隐秘教派祭司所用的仪式器物。
+		Ruk'myreth入侵Ethlongia之后，残存的恶魔向他们的主宰起誓，要铲除行刑者一脉。这件武器由Ruk'myreth同族的鳞甲打造，他们用这把刃在自己身上烙下弑神者印记，以此永远铭记自身的使命。”
+		'''
 }
 
 HeavenlyTouch: {
 	DisplayName: 天堂之触
-	/* Tooltip:
+	Tooltip:
 		'''
-		Holding left-click will focus heavenly beams onto the cursor point
-		Release early to make the heavenly beams dissipate into several lower damage rays
-		''' */
+		按住左键，把圣光汇聚到光标位置
+		提前松开左键，圣光会散开成几道伤害更低的光束
+		'''
 }
 
 PulseBlade: {
@@ -8209,12 +8208,12 @@ PulseBlade: {
 
 ClockworkDrillSpear: {
 	DisplayName: 发条钻矛
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold the drill's head inside tiles or enemies to build pressure
-		At maximum pressure, release left-click to launch the drill head at high speeds, dealing {0} damage
-		Drilling tiles send shockwaves, dealing {1} damage
-		''' */
+		把钻头抵在方块或者敌人身上蓄力
+		蓄满力后松开左键，钻头会高速飞出，造成{0}伤害
+		钻方块会产生冲击波，造成{1}伤害
+		'''
 }
 
 BloodCrystal_Large: {
@@ -8279,7 +8278,7 @@ MurotanCorpse: {
 
 AutomatonDrill: {
 	DisplayName: 自动机钻头
-	// Tooltip: Can mine Ancient Slate and Shadestone
+	Tooltip: 可以开采远古板岩和空洞石
 }
 
 BlackholeDrill: {
@@ -8304,12 +8303,12 @@ EvergoldUrn: {
 
 EpidotraMap: {
 	DisplayName: 埃庇多特地图
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-click to see the world map
-		Press W or S to zoom in or out
-		Hover cursor on the edges of the screen to pan
-		''' */
+		右键打开世界地图
+		按 W 放大、S 缩小
+		把光标移到屏幕边缘可以拖动视图
+		'''
 }
 
 AngelStatueItem_Broken: {
@@ -8324,23 +8323,23 @@ MurotanHelmet: {
 
 Lightstrike: {
 	DisplayName: 光辉突刺
-	/* Tooltip:
+	Tooltip:
 		'''
-		Inflicts Broken Armor, piercing through Guard Points
-		Hold left-click to thrust forward, sticking to the first enemy it hits and stunning it
-		Release left-click while stuck to an enemy to stab Lightstrike for large damage, bouncing you off of them
-		Can't stun enemies with knockback immunity, instead stabbing them instantly
-		''' */
+		施加破甲效果，可以穿透护甲值
+		按住左键向前突刺，命中第一个敌人后钉住敌人并使其眩晕
+		钉在敌人身上时松开左键，触发光击刺击，造成高额伤害，同时你会被弹开
+		对免疫击退的敌人无法眩晕，而是直接触发刺击
+		'''
 }
 
 ClockworkShotgun: {
 	DisplayName: 发条霰弹枪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to fire a grapple that latches to enemies, dragging the user along
-		Release left-click to fire the shotgun, instantly breaking the hook and launching the user away, dealing massive damage
-		Right-click to fire the shotgun normally
-		''' */
+		按住左键发射抓钩钩住敌人，把使用者一起拖过去
+		松开左键开枪，抓钩立刻断开，同时把使用者向后弹开，造成高额伤害
+		右键可以直接正常开火
+		'''
 }
 
 Twinklestar: {
@@ -8355,22 +8354,22 @@ Twinklestar: {
 
 BladeOfDawn: {
 	DisplayName: 晨曦之锋
-	/* Tooltip:
+	Tooltip:
 		'''
-		The first swing conjures lingering Dawning Needles
-		The second swing knocks the needles forward at high speed, dealing double the weapon's damage
-		Dawning Needles gradually weaken as they linger, and cannot crit while lingering
-		''' */
-	/* Lore:
+		第一次挥砍生成滞留的晨曦之针
+		第二次挥砍会让这些针高速向前飞出，造成双倍武器伤害
+		晨曦之针停留期间伤害会慢慢衰减，滞留时无法暴击
 		'''
-		'Passed down from leader to leader, and among the oldest surviving artifacts forged of Hikarite.
-		The unique implement on the blade could channel Holy magic through the air itself, and is said to be as bright as the morning dawn.'
-		''' */
+	Lore:
+		'''
+		“在历代首领之间代代相传，是现存最古老的光辉石造物之一。
+		刀刃上独特的装置可以直接在空中引导圣光，据说它亮得如同清晨的晨曦。”
+		'''
 }
 
 StoneTabletMines: {
 	DisplayName: 石牌
-	// Tooltip: Left-click to read the contents
+	Tooltip: 左键点击阅读内容
 }
 
 BloodskullRemains: {
@@ -8385,34 +8384,34 @@ XeniumGrenadeCannon: {
 
 EvergoldBullet: {
 	DisplayName: 亘金弹
-	// Tooltip: Sticks into enemies and shatters when hit by another Evergold Bullet
+	Tooltip: 深深扎进敌人，被另一发亘金子弹击中时就会碎裂
 }
 
 EvergoldPistol: {
 	DisplayName: 茉莉
-	/* Tooltip:
+	Tooltip:
 		'''
-		Converts bullets into Evergold Bullets
-		Point-blank shots stun targets and instantly destroys their Guard Points
-		''' */
+		把子弹转化为亘金子弹
+		贴脸射击可以眩晕目标，并直接清空对方的护甲值
+		'''
 }
 
 WardenShackle: {
-	// DisplayName: Warden's Shackle
-	// Tooltip: Direct hits with the shackle will snap it onto the enemy while left-click is held
+	DisplayName: 典狱长的镣铐
+	Tooltip: 按住左键的时镣铐直接命中敌人时会锁在敌人身上
 }
 
 StaffOfShadows: {
 	DisplayName: 阴影法杖
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a small shadow form that feeds off of enemies, gradually gaining a shadowy body
-		Tagging enemies will prompt all fully-grown summons to careen into their target in a devastating attack, killing the summon in the process
-		''' */
+		召唤一个小型暗影造物，它会吸取敌人能量，慢慢凝聚出完整暗影躯体
+		标记敌人之后，所有成型的召唤物都会冲向目标发动重击，召唤物会在此过程中消散
+		'''
 }
 
 EternalStrugglePainting: {
-	// DisplayName: Eternal Struggle
+	DisplayName: 永恒抗争
 	Tooltip: “M. Tea”
 }
 
@@ -8429,12 +8428,11 @@ PetrifiedWoodBow: {
 HikariteAlloy: {
 	DisplayName: 璨钢合金
 	// Tooltip: ""
-	/* Lore:
+	Lore:
 		'''
-		'Holy alloy said to have been brought down from the heavens by Atlasun Angels.
-		Highly valued by the many churches of Anglon, it is considered a custom to forge
-		a small piece of Hikarite into the blades of its highest members.'
-		''' */
+		“璨钢合金据说是被阿特拉苏恩天使团自天堂带下来的。
+		安格隆的诸多教会都十分珍视它，按习俗，高阶祭司的匕首刀刃上都会锻入一小块璨钢合金。”
+		'''
 }
 
 Shinkite: {
@@ -8449,11 +8447,11 @@ UnrefinedShinkite: {
 
 UndownerAbility: {
 	DisplayName: 能力关闭装置
-	/* Tooltip:
+	Tooltip:
 		'''
-		Disables all Abilities from Redemption
-		Non-Consumable
-		''' */
+		关闭救赎模组的全部能力
+		不消耗
+		'''
 }
 
 KingChickenMask: {
@@ -8477,76 +8475,75 @@ CreationPickaxe: {
 }
 
 AncientAutomatonRelic: {
-	// DisplayName: Ancient Automaton Relic
+	DisplayName: 远古自动机遗物
 	// Tooltip: ""
 }
 
 EmeraldOpus: {
 	DisplayName: 翡翠巨著
-	/* Tooltip:
+	Tooltip:
 		'''
-		Left-click fires a quick barrage of emerald shards
-		Right-click to fire or relocate a large stationary crystal
-		Hitting the crystal with emerald shards will cause it to crack, eventually exploding into deadly fragments
-		''' */
+		左键快速连发翡翠碎片
+		右键射出并放置一块大型固定水晶
+		用翡翠碎片击中水晶会使其开裂，最终爆裂成致命碎片
+		'''
 }
 
 KingsEmeraldGreatblade: {
 	DisplayName: 国王的翡翠巨剑
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click after a slash to perform a thrust, granting immunity on hit
-		Hold UP and left-click to grow the blade, release while grounded to deliver a leaping slash
-		The blade will break after enough strikes, with a 15 second cooldown before it can be used again
-		Right-click to perform a parry that covers the user's front
-		Parrying will instantly recover the sword's durability and grant an extended Striking Moment
-		''' */
-	/* Lore:
+		挥砍之后按住左键进行突进，命中时获得免伤
+		同时按住上键和左键可以伸长刀刃，落地时松开即可打出跳劈
+		剑刃攻击次数达到上限后会碎裂，需要等待 15 秒冷却才能再次使用
+		右键可以进行覆盖角色正面的格挡
+		格挡成功会立刻恢复武器耐久，并且延长打击瞬间
 		'''
-		'Erstwhile sword of King Gareth the Gentle, the final king of Ryoga.
-		The original blade was shattered in combat by Dylith, and was replaced by a powerful emerald blade.'
-		''' */
+	Lore:
+		'''
+		“仁慈的国王加雷斯曾持有的佩剑，他是雷欧加最后的君王。
+		原刃在战斗中被迪利斯击碎，之后替换成了这把威力强大的翡翠刃。”
+		'''
 }
 
 EvergoldDagger: {
 	DisplayName: 亘金匕首
-	// Tooltip: Stabbed enemies drop more coins upon death
+	Tooltip: 被匕首刺中的敌人死后掉更多金币
 }
 
 StrungGemstones: {
 	DisplayName: 连心宝石
-	/* Tooltip:
+	Tooltip:
 		'''
-		Shatters into deadly Gemstone minions on hit, lasting 30 seconds
-		The whip cannot be used while the minions are present
-		'An ancient relic cherished by Dylith. Each gemstone represents the favorite stone of a close friend he's lost.'
-		''' */
+		命中后碎裂成危险的宝石仆从，持续 30 秒
+		仆从存在期间无法使用这条鞭子
+		“这是迪利斯珍视的远古遗物。每一颗宝石，都代表着他逝去挚友最喜爱的晶石。”
+		'''
 }
 
 WaraxeFragment1: {
 	DisplayName: 破碎的斧柄
-	// Tooltip: "'A piece of a heavy weapon...'"
+	Tooltip: “一件重型武器的残片……”
 }
 
 WaraxeFragment2: {
 	DisplayName: 破碎的斧刃
-	// Tooltip: "'A piece of a heavy weapon...'"
+	Tooltip: “一件重型武器的残片……”
 }
 
 WaraxeOfGabra: {
 	DisplayName: 加布拉战斧
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hitting enemies causes bones to fly out of them
-		Increased chance to decapitate skeletons, guaranteeing skull drops
-		Deals 50% more damage to skeletons
-		''' */
-	/* Lore:
+		击中敌人会打出碎骨
+		对骷髅敌人斩首概率提升，必定掉落头骨
+		对骷髅造成的伤害提高50%
 		'''
-		'A heavy weapon and tool from Gathuram's western neighbour, Gabra.
-		Gabric smiths traditionally meld the bones of slain Undead into their creations,
-		a filthy far-cry from Gathuram's pure metal-work.'
-		''' */
+	Lore:
+		'''
+		“一把来自加图拉姆西部邻国加布拉的重型武器和工具。
+		加布拉的工匠习惯将被击杀亡灵的骸骨熔铸进器物之中，这种做法与加苏拉姆纯净的金属工艺相比显得异常污秽。”
+		'''
 }
 
 FoolBarrier: {
@@ -8576,26 +8573,26 @@ Blinky: {
 
 AdamantiteChisel: {
 	DisplayName: 精金凿子
-	// Tooltip: After your Spirit Level increases, the following swing inflicts Cracked
+	Tooltip: 在你的灵魂等级提升后，接下来的挥砍会对敌人造成龟裂减益
 }
 
 AntlerAthame: {
 	DisplayName: 鹿角仪式刀
-	/* Tooltip:
+	Tooltip:
 		'''
-		Slashes from this weapon linger in place for a short duration
-		Produces fewer spirits than other sacrificial knives on hit
-		''' */
+		这把武器的挥砍会在原地短暂留存
+		相比其他献祭之刃，命中时产出的灵魂更少
+		'''
 }
 
 AccretionBlade: {
 	DisplayName: 吸积之刃
-	// Tooltip: Strikes inflict Dilation
+	Tooltip: Strikes 施加时间膨胀效果
 }
 
 CobaltKama: {
 	DisplayName: 钴蓝卡玛镰
-	// Tooltip: Slashes rapidly, producing less spirits per strike
+	Tooltip: 快速挥砍，每次挥砍生成少量灵魂
 }
 
 LihzahrdSpade: {
@@ -8605,186 +8602,186 @@ LihzahrdSpade: {
 
 Mistilteinn: {
 	DisplayName: 米斯特汀
-	// Tooltip: After your Spirit Level increases, the following hit conjures six holy daggers around the target
+	Tooltip: 当你的灵魂等级提升后，接下来的攻击会在目标周围召唤六把神圣匕首
 }
 
 MythrilAthame: {
 	DisplayName: 秘银仪式刀
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-clicking drains 2 Spirit Levels to increase ritual damage by 40% for 10 seconds
-		Resets the Spirit Gauge when debuff runs out
-		''' */
+		右键消耗2级灵魂等级，使仪式伤害提高40%，持续10秒
+		当减益效果结束时重置灵魂值
+		'''
 }
 
 OrichalcumSpork: {
 	DisplayName: 山铜叉勺
-	// Tooltip: After your Spirit Level increases, the following swing creates a burst of petals
+	Tooltip: 灵魂等级提升后，下一次挥砍会喷发出一阵花瓣
 }
 
 OverclockOperandi: {
 	DisplayName: 超频运行
-	// Tooltip: Hold right-click to significantly drain the user's health in exchange for Spirit Gauge
+	Tooltip: 按住右键持续消耗自身生命值，换取灵魂值
 }
 
 PalladiumMisericorde: {
 	DisplayName: 钯金慈悲刃
-	// Tooltip: Hitting targets with the blade's tip will guarantee a critical strike and yield more spirits
+	Tooltip: 用刀尖命中目标必定暴击，并且产出更多灵魂
 }
 
 PirateHook: {
 	DisplayName: 海盗手钩
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-click to fire the hook out, allowing the user to grapple onto both tiles and enemies
-		The user does not take contact damage from the grappled enemy until after the user releases the hook
-		''' */
+		右键发射钩索，可以勾住方块和敌人
+		在松开钩索之前，不会受到钩住的敌人的碰撞伤害
+		'''
 }
 
 SageSlasher: {
 	DisplayName: 斩圣刀
-	/* Tooltip:
+	Tooltip:
 		'''
-		Does a 3-swing combo, with the final swing dealing double damage
-		Every 10th strike grants the ability to dodge
-		''' */
+		进行三段连击，最后一击造成双倍伤害
+		每攻击十次，获得一次闪避机会
+		'''
 }
 
 SpectralAthame: {
 	DisplayName: 幽灵仪式刀
-	// Tooltip: Right-click to fire a powerful spectre, at the cost of 1 Spirit Level
+	Tooltip: 右键消耗1级灵魂等级，发射强力幽影
 }
 
 TitaniumScalpel: {
 	DisplayName: 钛金手术刀
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-clicking drains 3 Spirit Levels to inflict a short buff onto the user
-		The buff causes enemy hits to instead restore the user's life by the amount of damage it would have dealt
-		1 minute cooldown
-		''' */
+		右键消耗3级灵魂等级，为自己施加短时增益
+		该增益效果下，敌人对你造成的攻击会转为恢复生命值，回复量等于原本的伤害值
+		冷却时间1分钟
+		'''
 }
 
 XenomiteSecespita: {
 	DisplayName: 异辉刑祭匕
-	// Tooltip: Stabs leave a lingering xenomite crystal
+	Tooltip: 刺击会留下滞留的异辉水晶
 }
 
 EvilEye: {
 	DisplayName: 邪恶之眼
-	/* Tooltip:
+	Tooltip:
 		'''
-		On use, an evil eye orbits around the user, dissipating upon completing a full rotation
-		Left-click while the evil eye is out to fire a laser
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: The laser gains the ability to pierce up to three enemies
-	// SpiritLevel3: The eye orbits thrice before dissipating, increasing speed of the orbit and laser power per cycle
-	// SpiritLevel4: Upgrades laser into a continuous beam that drains Spirit Level for rapid damage
+		使用时，一个邪眼会围绕使用者旋转，旋转一整圈后消散
+		在邪眼出现时左击以发射激光
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel2: 激光可以穿透最多三名敌人
+	SpiritLevel3: 邪眼旋转三圈后消散，每一圈旋转速度和激光威力都提升
+	SpiritLevel4: 将激光升级为连续光束，消耗灵魂等级进行快速伤害
 }
 
 SoulUrn: {
 	DisplayName: 灵魂瓮
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fires a soul bomb
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: Explosion creates 3 spiralling souls
-	// SpiritLevel3: Explosion radius is doubled, and creates 5 spiralling souls
+		发射灵魂炸弹
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel2: 爆炸产生3个旋转的灵魂
+	SpiritLevel3: 爆炸范围加倍，并产生5个旋转的灵魂
 }
 
 WickerMan: {
 	DisplayName: 柳条人
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fires flaming souls from behind the user that rebound towards the cursor
-		Flaming souls pass through blocks if the cursor is in your line of sight
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: Flaming souls explode on hit, dealing {0} damage
-	// SpiritLevel3: Missed flaming souls turn into lingering ember
+		从使用者身后发射燃烧灵魂，灵魂会反弹向光标位置
+		如果光标在你的视野中，燃烧灵魂可以穿过方块
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel2: 燃烧灵魂命中后爆炸，造成{0}伤害
+	SpiritLevel3: 未命中的燃烧灵魂会变成滞空余烬
 }
 
 LightningQuartzBreastplate: {
 	DisplayName: 雷击石战甲
-	/* Tooltip:
+	Tooltip:
 		'''
-		15% increased ranged damage
-		12% increased ranged critical strike chance
-		''' */
+		远程伤害提高15%
+		远程暴击率提高12%
+		'''
 }
 
 LightningQuartzLeggings: {
 	DisplayName: 雷击石护腿
-	/* Tooltip:
+	Tooltip:
 		'''
-		15% increased ranged critical strike chance
-		35% increased movement speed
-		''' */
+		远程暴击率提高15%
+		移动速度提高35%
+		'''
 }
 
 LightningQuartzVisor: {
 	DisplayName: 雷击石面甲
-	/* Tooltip:
+	Tooltip:
 		'''
-		20% increased ranged damage
-		10% increased ranged critical strike chance
-		''' */
+		远程伤害提高20%
+		远程暴击率提高10%
+		'''
 }
 
 EmpyreanUrn: {
 	DisplayName: 九重天瓮
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to make the urn suck up nearby items and damage enemies
-		Release to shoot out a cloud
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: Sucks cloud particles from enemies, adding up to 3 clouds shot
-	// SpiritLevel3: Shoots up to 6 clouds at once
-	// SpiritLevel4: Shoots up to 9 clouds at once, with increased suction power and range
-	// SpiritLevel5: Shoots up to 12 clouds at once with increased suction power of enemies
+		按住左键让瓮吸取附近的物品并对敌人造成伤害
+		松开左键射出一团云雾
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel2: 从敌人身上吸取云粒，最多可积攒三团云雾用于发射
+	SpiritLevel3: 一次最多射出六团云雾
+	SpiritLevel4: 一次最多射出九团云雾，吸附力与吸附范围提高
+	SpiritLevel5: 一次最多射出十二团云雾，对敌人的吸附力提高
 }
 
 RenderCard: {
 	DisplayName: 撕裂者符卡
-	/* Tooltip:
+	Tooltip:
 		'''
-		Throws a holy card that decelerates short time after
-		The holy card accompanies sword rotating around itself
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: The card stays longer before it returns
-	// SpiritLevel3: The holy card accompanies 2 swords rotating around itself
-	// SpiritLevel4: The card stays a bit longer before it returns
-	// SpiritLevel5: The swords become larger
+		投掷一张神圣卡牌，飞行一小段时间后减速
+		神圣卡牌会伴随一把剑旋转
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel2: 神圣卡牌在返回前的停留时间延长
+	SpiritLevel3: 神圣卡牌会伴随着两把剑旋转
+	SpiritLevel4: 神圣卡牌在返回前的停留时间延长
+	SpiritLevel5: 剑的体型变大
 }
 
 DevilsPact: {
 	DisplayName: 恶魔契约
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fires a demon saw 45 degrees downwards that stops in place upon hitting an enemy or terrain
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: The demon saw can travel across terrain
-	// SpiritLevel3: Increased armor penetration by 5 and cuts 3 extra times before dissipating
-	// SpiritLevel4: Fires an extra demon saw 45 degrees upwards
-	// SpiritLevel5: The demon saw launches at nearby enemies while travelling across terrain
+		向下45°射出恶魔锯，命中敌人或地形后停在原地
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel2: 恶魔锯可以沿地形滑行
+	SpiritLevel3: 盔甲穿透提高五点，恶魔锯在消散前会额外切割3次
+	SpiritLevel4: 向上45度额外发射一个恶魔锯
+	SpiritLevel5: 恶魔锯在沿地形移动时，会弹射向附近敌人
 }
 
 WaterSconce: {
 	DisplayName: 水烛台
-	/* Tooltip:
+	Tooltip:
 		'''
-		While held, a small water orb will follow the user
-		Left-click to fire out a short-ranged watery bolt that curves towards the enemy
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: Shoots two bolts at once
-	// SpiritLevel3: Bolts pierce through 5 enemies with increased velocity
-	// SpiritLevel4: Shoots three bolts at once
+		当持有时，一个小水球会跟随玩家
+		左键点击发射一枚短距水弹，水弹会自动向敌人偏转
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel2: 一次发射两枚水弹
+	SpiritLevel3: 水弹可穿透 5 名敌人，提高水弹的飞行速度
+	SpiritLevel4: 一次发射三枚水弹
 }
 
 SquirrelStatue: {
@@ -8794,37 +8791,37 @@ SquirrelStatue: {
 
 ButterflyKnife: {
 	DisplayName: 蝴蝶刀
-	/* Tooltip:
+	Tooltip:
 		'''
-		Successful strikes plant butterfly scales onto the enemy
-		Upon your Spirit Level increasing, all butterfly scales explode into lingering clouds of dust
-		The dust clouds damage enemies that come into contact with them
-		''' */
+		命中敌人后会在其身上留下蝴蝶鳞粉
+		灵魂等级提升时，所有蝴蝶鳞粉会爆炸，生成滞留粉尘云
+		粉尘云对接触到的敌人造成伤害
+		'''
 }
 
 UnicornShank: {
 	DisplayName: 独角兽柄
-	// Tooltip: Increased range, damage, and spirit extraction based on the user's velocity
+	Tooltip: 根据使用者的移动速度提升射程、伤害以及灵魂获取量
 }
 
 BrainDigger: {
 	DisplayName: 掘脑之刃
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-click to prepare a lunge, costing half a Spirit Level
-		Getting hit while preparing cancels it
-		Once prepared, the user lunges in the direction of the cursor, granting immunity frames
-		Upon hitting an enemy while lunging, holo-knives strike the target, inflicting Vlitched
-		''' */
+		右键蓄力突进，消耗半级灵魂等级
+		蓄力期间受到攻击会取消该动作
+		蓄力完成后向光标方向突刺，获得无敌帧
+		突刺命中敌人时，全息匕首会攻击目标，施加伏里契侵染效果
+		'''
 }
 
 GrimKris: {
 	DisplayName: 残酷短匕
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-click to fire a devastating shadesoul, at the cost of 1 Spirit Level
-		Shadesouls inflict Spooked
-		''' */
+		右键消耗1级灵魂等级，发射威力强大的影魂
+		影魂会施加恐惧效果
+		'''
 }
 
 SonicScrewdriver: {
@@ -8839,126 +8836,126 @@ XeniumScalpel: {
 
 GlassPrism: {
 	DisplayName: 玻璃棱镜
-	/* Tooltip:
+	Tooltip:
 		'''
-		Shoots homing prismatic bolts
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel3: Fires extra lightmass
-	// SpiritLevel4: Ethereal Lances manifest around the user, firing in straight lines in random directions, dealing 4x damage
-	// SpiritLevel5: The Ethereal Lances target the nearest enemy from the cursor before traveling straight forward
-	// SpiritLevel6: Terraprismas slash rapidly at the cursor, dealing 8x damage
+		发射追踪棱镜光束
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel3: 额外发射光束
+	SpiritLevel4: 以太长矛在使用者周围显现，以随机方向直线射出，造成4倍伤害
+	SpiritLevel5: 以太长矛矛在直线射出之前优先锁定光标附近最近的敌人
+	SpiritLevel6: 泰拉棱镜在光标处快速挥砍，造成8倍伤害
 }
 
 TrickOTreater: {
 	DisplayName: 捣蛋讨糖罐
-	/* Tooltip:
+	Tooltip:
 		'''
-		Randomly spreads boiled sweets that bounce off blocks
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel3: Increased velocity of the candies
-	// SpiritLevel4: Candy curves toward the enemy
-	// SpiritLevel5: Each candy deals {0} element damage and inflicts shadowflame, hellfire and frostburn depending on its color
-	// SpiritLevel6: Candy explodes on hit
+		随机抛出糖果，糖果可以在方块上反弹
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel3: 提高糖果飞行速度
+	SpiritLevel4: 糖果会自动偏向敌人
+	SpiritLevel5: 每颗糖果造成{0}属性伤害，并根据自身颜色施加诅咒狱火、狱炎与霜冻效果
+	SpiritLevel6: 糖果在击中后爆炸
 }
 
 MoonflareLantern: {
 	DisplayName: 月辉灯笼
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a lantern that can absorb spirit
-		The lantern expends an amount of spirits to make a pulse of light around it, damaging enemies
-		Spirit Level increases the pulse's damage
-		''' */
+		召唤一个可以吸收灵魂的灯笼
+		灯笼消耗一定量的灵魂发出光脉冲，伤害周围的敌人
+		灵魂等级越高，脉冲伤害越高
+		'''
 }
 
 WanderingSoulHood: {
 	DisplayName: 游魂兜帽
-	/* Tooltip:
+	Tooltip:
 		'''
-		10% increased ritual damage
-		3% increased spirit extraction scale
-		''' */
+		仪式伤害提高10%
+		灵魂获取倍率提高3%
+		'''
 }
 
 WanderingSoulLeggings: {
 	DisplayName: 游魂护腿
-	/* Tooltip:
+	Tooltip:
 		'''
-		8% increased ritual critical strike chance
-		3% increased spirit extraction scale
-		''' */
+		仪式暴击率提高8%
+		灵魂获取倍率提高3%
+		'''
 }
 
 WanderingSoulTabard: {
 	DisplayName: 游魂罩袍
-	/* Tooltip:
+	Tooltip:
 		'''
-		8% increased ritual damage
-		3% increased spirit extraction scale
-		''' */
+		仪式伤害提高8%
+		灵魂获取倍率提高3%
+		'''
 }
 
 WispChestplate: {
 	DisplayName: 幽光胸甲
-	/* Tooltip:
+	Tooltip:
 		'''
-		5% increased ritual damage
-		10% increased ritual critical strike chance
-		''' */
+		仪式伤害提升5%
+		仪式暴击率提升10%
+		'''
 }
 
 WispHead: {
 	DisplayName: 幽光头甲
-	/* Tooltip:
+	Tooltip:
 		'''
-		10% increased ritual damage
-		5% increased ritual critical strike chance
-		''' */
+		仪式伤害提升10%
+		仪式暴击率提升5%
+		'''
 }
 
 WispLeggings: {
 	DisplayName: 幽光护腿
-	/* Tooltip:
+	Tooltip:
 		'''
-		5% increased ritual damage
-		5% increased ritual critical strike chance
-		10% increased movement speed
-		Hold UP to decrease fall speed
-		''' */
+		仪式伤害提升5%
+		仪式暴击率提升5%
+		移动速度提升10%
+		按住上方向键降低下落速度
+		'''
 }
 
 BlackholeBreastplate: {
 	DisplayName: 黑洞风衣
-	/* Tooltip:
+	Tooltip:
 		'''
-		28% increased ritual damage
-		Your crushing pressure causes attackers to take 400% the damage they deal to you
-		''' */
+		仪式伤害提升28%
+		你的毁灭性压制会让攻击者受到其输出伤害400%的反伤
+		'''
 }
 
 BlackholeHead: {
 	DisplayName: 黑洞头盔
-	// Tooltip: 26% increased ritual critical strike chance
+	Tooltip: 仪式暴击率提高26%
 }
 
 BlackholeLeggings: {
 	DisplayName: 黑洞护腿
-	/* Tooltip:
+	Tooltip:
 		'''
-		15% increased spirit extraction scale
-		15% increased movement speed
-		''' */
+		灵魂获取倍率提高15%
+		移动速度提高15%
+		'''
 }
 
 DevilishHorns: {
 	DisplayName: 魔鬼角盔
-	/* Tooltip:
+	Tooltip:
 		'''
-		7% increased ritual damage
-		7% increased ritual critical strike chance
-		''' */
+		仪式伤害提高7%
+		仪式暴击率提高7%
+		'''
 }
 
 DevilishRobes: {
@@ -8968,22 +8965,22 @@ DevilishRobes: {
 
 DevilishTreads: {
 	DisplayName: 魔鬼裤
-	// Tooltip: 4% increased spirit extraction scale
+	Tooltip: 灵魂获取倍率提高4%
 }
 
 GraveKeeperGarment: {
 	DisplayName: 守墓人外套
-	// Tooltip: +2 increased ritual damage
+	Tooltip: 仪式伤害+2
 }
 
 GraveKeeperLeggings: {
 	DisplayName: 守墓人护腿
-	// Tooltip: 6% increased ritual critical strike chance
+	Tooltip: 仪式暴击率提高6%
 }
 
 GraveKeeperVeil: {
 	DisplayName: 守墓人面纱
-	// Tooltip: 8% increased ritual critical strike chance
+	Tooltip: 仪式暴击率提高8%
 }
 
 SkirmishPotion: {
@@ -9002,111 +8999,111 @@ ShadowflameMantle: {
 
 ShadowflameTalisman: {
 	DisplayName: 暗影焰护符
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a miniature Shadowflame Apparition to orbit around the user, dealing damage on contact
-		An additional apparition will orbit the user for every other Spirit Level
-		Slightly increases spirit grab range
-		12% increased {0} and {1} elemental resistances
-		''' */
+		召唤小型暗影焰幻灵环绕自身，接触敌人时造成伤害
+		每提升两级灵魂等级，额外生成一只幻灵
+		小幅提升灵魂拾取范围
+		{0}与{1}属性抗性提升12%
+		'''
 }
 
 ThermalBattery: {
 	DisplayName: 热能电池
-	/* Tooltip:
+	Tooltip:
 		'''
-		Grants the ability to graze hostile projectiles
-		Whenever the user grazes a projectile, Spirit Gauge will increase based on its damage
-		Slightly increases spirit grab range
-		''' */
+		获得擦弹敌方弹幕的能力
+		每当使用者擦弹时，灵魂值会根据弹幕伤害增加
+		略微增加灵魂拾取范围
+		'''
 }
 
 WarFireLantern: {
 	DisplayName: 战火灯笼
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a lantern that can absorb spirit
-		The lantern expends an amount of spirits to make a pulse of light around it
-		Damages enemies caught in the pulse and fires powerful embers
-		Increases ritual damage by 10% while inside the pulse
-		10% increased {0} elemental damage
-		''' */
+		召唤一盏可以吸收灵魂的灯笼
+		灯笼消耗一定灵魂，在自身周围释放光脉冲
+		对脉冲范围内的敌人造成伤害，并发射强力火焰
+		身处脉冲内时，仪式伤害提升10%
+		{0} 属性伤害提升10%
+		'''
 }
 
 BloodBag: {
 	DisplayName: 血袋
-	/* Tooltip:
+	Tooltip:
 		'''
-		Causes every 5th hit taken to fill your Spirit Gauge fully
-		8% increased {0} elemental resistance
-		''' */
+		每受到第五次攻击时，灵魂值直接充满
+		{0}属性抗性提升 8%
+		'''
 }
 
 Kapala: {
 	DisplayName: 迦钵罗碗
-	/* Tooltip:
+	Tooltip:
 		'''
-		The Kapala will appear over the user's head
-		Killing enemies or dealing a percentage of a boss's health will cause them to gush out blood that the Kapala can collect
-		After enough blood is collected, the user will automatically gain a Spirit Level
-		The amount of blood required increases exponentially for each Spirit Level
-		''' */
+		迦钵罗碗会出现在使用者的头上
+		击杀敌人或造成Boss一定百分比的伤害会让他们喷出血液，迦钵罗碗可以收集这些血
+		收集到足够的血后，使用者会自动提高一个灵魂等级
+		每提高一个灵魂等级所需的血量呈指数增长
+		'''
 }
 
 AscensionPotion: {
 	DisplayName: 飞升药水
-	// Tooltip: Increases your minimum Spirit Level by 1
+	Tooltip: 你的灵魂等级下限+1
 }
 
 SoulStealerPotion: {
 	DisplayName: 窃魂者药水
-	// Tooltip: Increases the range of collecting spirits for ritualists
+	Tooltip: 增加魂仪师的灵魂收集范围
 }
 
 GravitationalLens: {
 	DisplayName: 引力透镜
-	/* Tooltip:
+	Tooltip:
 		'''
-		Detonates into a short-lived singularity that pulls in non-boss enemies and items
-		Only one singularity can be active at a time
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel3: Upon dissipating, the singularity spews a number of lasers based on how much damage the singularity itself dealt
-	// SpiritLevel4: Two singularities can be active at a time
-	// SpiritLevel5: Strong astrophysical jets shoot down nearby enemies
-	// SpiritLevel6: Three singularities can be active at a time
+		引爆成短暂存在的奇点，牵引非Boss敌人与物品
+		同一时间只能存在一个奇点
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel3: 奇点消散时，会根据奇点造成的总伤害发射若干道激光
+	SpiritLevel4: 同一时间可以存在两个奇点
+	SpiritLevel5: 强力的天体喷流击落附近敌人
+	SpiritLevel6: 同一时间可以存在三个奇点
 }
 
 BoundlessAstrolabe: {
 	DisplayName: 无际星盘
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to control an unstable star that explodes after 3 seconds or when enemy disturbs its medium
-		Star leaves behind a short-lived damaging spark
-		The flash's radius is increased based on player's Spirit Level
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel5: The medium spreads much further
-	// SpiritLevel6: Spreads 5 mini-stars on detonation
-	// SpiritLevel7: Mini-stars leaves deadly sparks upon exploding
+		按住左键操控一颗不稳定恒星，3秒后或被敌人干扰到它的介质时爆炸
+		恒星会留下短暂的伤害火花
+		爆炸闪光范围随玩家灵魂等级提升而扩大
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel5: 介质扩散范围大幅增加
+	SpiritLevel6: 爆炸时扩散出5颗小星星
+	SpiritLevel7: 小星星爆炸时会留下致命火花
 }
 
 WeightOfRegrets: {
 	DisplayName: 遗恨千钧
-	// Tooltip: Slamming the ground or enemy will cause {0} echos to appear and fight for you
+	Tooltip: 重击地面或敌人时，会召唤{0}个回响为你作战
 }
 
 CriesOfGrief: {
 	DisplayName: 哀恸哭嚎
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to fire stream of aggressive shadesouls from the urn
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel4: Upon your Spirit Level decreasing, a condensed soul is launched on release
-	// SpiritLevel5: Fires out spirits further
-	// SpiritLevel6: Fires out spirits in greater numbers
-	// SpiritLevel7: Upon your Spirit Level decreasing, homing soulless energy is launched on release, draining Spirit Level entirely
+		按住左键，从瓮中持续射出攻击性影魂
+		用匕首击中敌人来提升灵魂等级
+		'''
+	SpiritLevel4: 灵魂等级下降时，会释放一枚浓缩灵魂
+	SpiritLevel5: 灵魂的发射距离提高
+	SpiritLevel6: 射出的灵魂数量更多
+	SpiritLevel7: 灵魂等级下降时，一次性耗尽全部灵魂等级并释放出追踪敌人的失魂能量。
 }
 
 WaterfowlEgg: {
@@ -9123,12 +9120,12 @@ WaterfowlEgg: {
 
 EchoOfDismay: {
 	DisplayName: 颓丧回响
-	/* Tooltip:
+	Tooltip:
 		'''
-		Stakes can pierce up to 10 enemies, sticking onto the 11th
-		Once stuck into the ground or an enemy, they engulf into white flames and ignite nearby enemies
-		Right-click to fire a burst of stakes that immediately explode on hit
-		''' */
+		钉刺最多穿透 10 个敌人，命中第 11 个时会钉在目标上
+		钉在地面或敌人身上后，会燃起白焰，引燃附近敌人
+		右键发射一阵钉刺雨，命中后立刻爆炸
+		'''
 }
 
 HikariteDagger: {
@@ -9137,7 +9134,7 @@ HikariteDagger: {
 }
 
 TravelersKnife: {
-	// DisplayName: Travelers Knife
+	DisplayName: 旅行者匕首
 	// Tooltip: ""
 }
 
@@ -9153,37 +9150,36 @@ GodslayerChest: {
 
 GodslayerKey: {
 	DisplayName: 弑神钥匙
-	// Tooltip: Unlocks a chest in the Blazing Bastion
+	Tooltip: 可以开启炽焰要塞的宝箱
 }
 
 CruxCardDemons: {
-	// DisplayName: Crux Card: Infernal Legion
-	/* Tooltip:
+	DisplayName: 魂符：炼狱军团
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the infernal spirits of 4 Demons and a Red Devil
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		90 second total cooldown
-		[c/99D4FF:'A swarm of demons from the island's depths. Their spirits]
-		[c/99D4FF:use shadowflame magic to devastating effect. The leader, a]
-		[c/99D4FF:Red Devil, will stand firm even after its brethren falls.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤四只恶魔和一只红恶魔的炼狱灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		90秒冷却时间
+		[c/99D4FF:“一群来自岛屿深处的恶魔。它们的灵魂]
+		[c/99D4FF:以暗影焰魔法造成毁灭性打击。为首的那一只，那个]
+		[c/99D4FF:红恶魔，即使同伴倒下也会屹立不倒。”]
+		'''
 }
 
 CruxCardRaveyard: {
-	// DisplayName: Crux Card: Raveyard
-	/* Tooltip:
+	DisplayName: 魂符：骷髅派对
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirits of 2 Epidotran Skeletons; 3 Assassins; 2 Wanderers & Duelists;
-		a Warden, Flagbearer, and Noble; and Asher
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		106 second total cooldown
-		[c/99D4FF:'A party of skeletons jam-packed with offensive power. To describe the mess of spirits]
-		[c/99D4FF:that lie in this card would be too great a challenge.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤2只埃庇多特骷髅、3只骷髅刺客、2只骷髅游荡者与决斗者、一只典狱长、旗手、贵族，以及阿什卡的灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		106秒冷却时间
+		[c/99D4FF:“一支攻势凌厉的骷髅小队。要详细描述]
+		[c/99D4FF:这张魂符里混乱繁多的灵魂实在是太难了。”]
+		'''
 }
 
 WardenBag: {
@@ -9193,7 +9189,7 @@ WardenBag: {
 
 TacticalKnife: {
 	DisplayName: 战术匕首
-	// Tooltip: Hitting on the tip of the slash will yield more spirits
+	Tooltip: 用挥砍的尖端命中敌人时，会产出更多灵魂。
 }
 
 WardenAltar: {
@@ -9203,17 +9199,17 @@ WardenAltar: {
 
 CosmicLocket: {
 	DisplayName: 星宇挂坠
-	/* Tooltip:
+	Tooltip:
 		'''
-		Wear at a special shrine during nightfall to summon its owner
-		Nature Boons from the {0} elemental bonus grant increased life regeneration
-		12% increased {0} elemental damage and resistance
-		8% increased {1} elemental damage and resistance
-		'An ornate locket left by an unknown figure, inserted is a stone imbued with celestial magic.
-		Despite its cold appearance, it's warm to the touch and instills a lively vigor upon its wearer'
-		''' */
-	// SummonP1: Left-click to summon Nebuleus instantly
-	// SummonP2: Right-click to summon Nebuleus' first form instantly
+		在黄昏时戴在特殊的神社中以召唤其主人
+		来自{0}元素加成的自然祝福提供额外生命回复
+		提高12%的{0}元素伤害和抗性
+		提高8%的{1}元素伤害和抗性
+		‘一位不知名的身影留下的华丽怀表，内嵌一块注入天界魔法的宝石。
+		尽管外表冰冷，触感却温暖，并赋予佩戴者蓬勃生机。’
+		'''
+	SummonP1: 按下左键可立即召唤涅布琉斯
+	SummonP2: 按下右键可立即召唤涅布琉斯的第一阶段
 }
 
 DreamRose: {
@@ -9243,11 +9239,11 @@ PetrifiedWoodLegs: {
 
 PureIronBow: {
 	DisplayName: 钢铁联邦弓
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fired arrows grant {0} elemental bonus and leave lingering mist to chill enemies
-		Lights wooden arrows with frostburn
-		''' */
+		射出的箭矢附带{0}属性加成，并留下缓慢消失的迷雾来冰冻敌人
+		使木箭附带霜冻效果
+		'''
 }
 
 ShadestoneBigBrickWall: {
@@ -9257,34 +9253,34 @@ ShadestoneBigBrickWall: {
 
 GoldenOfferingADD: {
 	DisplayName: 金门贡品
-	/* Tooltip:
+	Tooltip:
 		'''
-		Bring to a gateway in the far reaches of the sky
-		'His axe head...'
-		''' */
+		把它带到天空深处的大门
+		“他的斧刃……”
+		'''
 }
 
 GoldenOfferingPZ: {
 	DisplayName: 金门贡品
-	/* Tooltip:
+	Tooltip:
 		'''
-		Bring to a gateway in the far reaches of the sky
-		'His broken glasses...'
-		''' */
+		把它带到天空深处的大门
+		“他碎裂的眼镜……”
+		'''
 }
 
 GoldenOfferingWarden: {
 	DisplayName: 金门贡品
-	/* Tooltip:
+	Tooltip:
 		'''
-		Bring to a gateway in the far reaches of the sky
-		'His candle snuffer...'
-		''' */
+		把它带到天空深处的大门
+		“他的灭烛器”
+		'''
 }
 
 CrimsonXrosLoader: {
-	// DisplayName: Crimson Xros Loader
-	// Tooltip: Summons a chibi Gumdramon
+	DisplayName: 绯红数码暴龙机
+	Tooltip: 召唤一只迷你胶龙兽
 }
 
 TerraBombaCore: {
@@ -9313,7 +9309,7 @@ TerraBombaCorruption: {
 		'''
 		[c/b883d8:腐化]
 		大范围转化腐化之地
-		'乡村路，带我回家…'
+		“乡村路，带我回家…”
 		'''
 }
 
@@ -9323,7 +9319,7 @@ TerraBombaCrimson: {
 		'''
 		[c/d88383:猩红]
 		大范围转化猩红之地
-		'乡村路，带我回家…'
+		“乡村路，带我回家…”
 		'''
 }
 
@@ -9333,7 +9329,7 @@ TerraBombaGlowingMushroom: {
 		'''
 		[c/4561d7:发光蘑菇]
 		大范围转化发光蘑菇地
-		'乡村路，带我回家…'
+		“乡村路，带我回家…”
 		'''
 }
 
@@ -9343,7 +9339,7 @@ TerraBombaHallow: {
 		'''
 		[c/7de4e8:神圣]
 		大范围转化神圣之地
-		'乡村路，带我回家…'
+		“乡村路，带我回家…”
 		'''
 }
 
@@ -9353,7 +9349,7 @@ TerraBombaPurity: {
 		'''
 		[c/87d883:纯净]
 		大范围净化环境
-		'乡村路，带我回家…'
+		“乡村路，带我回家…”
 		'''
 }
 
@@ -9363,7 +9359,7 @@ TerraBombaDirt: {
 		'''
 		[c/BFA17A:森林]
 		大范围转化森林
-		'乡村路，带我回家…'
+		“乡村路，带我回家…”
 		'''
 }
 
@@ -9373,7 +9369,7 @@ TerraBombaSand: {
 		'''
 		[c/F7DE9E:沙漠]
 		大范围转化沙漠
-		'乡村路，带我回家…'
+		“乡村路，带我回家…”
 		'''
 }
 
@@ -9383,33 +9379,33 @@ TerraBombaSnow: {
 		'''
 		[c/D9E0EE:雪地]
 		大范围转化雪地
-		'乡村路，带我回家…'
+		“乡村路，带我回家…”
 		'''
 }
 
 EarthenHeart: {
 	DisplayName: 大地之心
-	/* Tooltip:
+	Tooltip:
 		'''
-		Permanently increases maximum life by 50
-		Becomes purely cosmetic if a Medic Kit or Blackened Heart has already been used
-		Can only be used if the max amount of life fruit has been consumed
-		''' */
+		最大生命值永久增加50
+		若已经使用过医疗包或黑化之心，则仅保留外观效果
+		仅在使用最大数量的生命果后才可使用
+		'''
 }
 
 BlackBouquet: {
 	DisplayName: 黑色花束
-	// Tooltip: Summons a wittle Warden
+	Tooltip: 召唤一只小典狱长
 }
 
 TormentorsMaul: {
 	DisplayName: 折磨者重锤
-	/* Tooltip:
+	Tooltip:
 		'''
-		Tosses the hammer in a slow but powerful arc, bouncing off of enemies
-		Catching the hammer before it hits the ground will instantly charge the next throw
-		Each successful catch increases damage, up to 400%
-		''' */
+		以缓慢但有力的弧线投掷锤子，击中敌人后反弹
+		在锤子落地前接住它会立即为下一次投掷充能
+		每次成功接住都会增加伤害，最高可达400%
+		'''
 }
 
 OmegaSlayerRelic: {
@@ -9528,12 +9524,12 @@ BlackholeFragmentBlock: {
 }
 
 CavernBiomeKey: {
-	// DisplayName: Cavern Key
-	// Tooltip: Unlocks a Cavern Chest in the dungeon
+	DisplayName: 洞窟钥匙
+	Tooltip: 打开地牢里的洞窟箱
 }
 
 CavernBiomeChest: {
-	// DisplayName: Cavern Chest
+	DisplayName: 洞窟箱
 	// Tooltip: ""
 }
 
@@ -9558,28 +9554,28 @@ HairyCloak: {
 
 HydraCorrosionPotion: {
 	DisplayName: 九头蛇酸蚀药水
-	/* Tooltip:
+	Tooltip:
 		'''
-		Causes {0} elemental weapons to inflict Hydra Acid
-		Hydra Acid reduces defense and removes Robotic targets' resistance against {0} damage
-		'Strangely, it tastes like water'
-		''' */
+		使 {0} 属性武器施加九头蛇酸
+		九头蛇酸会降低防御，并且移除机械目标对{0}伤害的抗性
+		“奇怪，它尝起来像水”
+		'''
 }
 
 EmeraldDance: {
 	DisplayName: 翡翠之舞
-	/* Tooltip:
+	Tooltip:
 		'''
-		Deflects most projectiles
-		Slashes bounce you off spinning buzzsaws and cogs
-		[c/FFFFA0:Necessary for navigating the Ruined Kingdom's Keep]
-		''' */
-	/* Lore:
+		偏转大多数射弹
+		挥砍可以让你从旋转的电锯和齿轮上弹开
+		[c/FFFFA0:探索破败王国主堡所必需]
 		'''
-		A sword gifted to the knight Alrok as a reward for saving the King's life. It is made out of the finest emerald,
-		thought to be unbreakable. Although the shine of the blade has long since been lost, the sword itself survives
-		long past the kingdom that made it.
-		''' */
+	Lore:
+		'''
+		这把剑是授予骑士阿尔罗克的奖赏，用以表彰他救下国王性命。它由最上等的翡翠打造，
+		曾被认为坚不可摧。尽管剑身的光芒早已消散，但这把剑本身
+		依然比打造它的王国存续的更久。
+		'''
 }
 
 HeavyAutomatonRemains: {
@@ -9704,7 +9700,7 @@ VentWallSafe: {
 
 GreenLaserSafe: {
 	DisplayName: 绿色激光块
-	// Tooltip: Blocks passage
+	Tooltip: 阻挡通行
 }
 
 PrisonBarsSafe: {
@@ -9714,17 +9710,17 @@ PrisonBarsSafe: {
 
 RedLaserSafe: {
 	DisplayName: 红色激光块
-	// Tooltip: Disintegrates players in seconds
+	Tooltip: 几秒内就能将玩家瓦解
 }
 
 CuckooStaff: {
 	DisplayName: 布谷鸟法杖
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a stationary clock that causes a shockwave every xx:00
-		Every hour chime timestops enemies and hostile projectiles in the radius
-		Whipping the clock will increase the ticking speed for a second, can be stacked
-		''' */
+		召唤一座固定时钟，每到整点触发冲击波
+		每小时的报时会暂停范围内敌人与敌方射弹
+		用鞭子抽打时钟可以短暂加快走时速度，效果可叠加
+		'''
 }
 
 UkonRuno: {
@@ -9768,32 +9764,32 @@ SkullDiggerTrophy: {
 
 ShadeCandle: {
 	DisplayName: 堕影蜡烛
-	// Tooltip: Holding this may cause shadesouls to appear from slain enemies
+	Tooltip: 持有此物时，击杀敌人有概率生成影魂
 }
 
 RaveyardBox: {
 	DisplayName: 音乐盒（骷髅狂欢）
-	// Tooltip: PeriTune - Spook3
+	Tooltip: PeriTune - Spook3
 }
 
 BlackholeWings: {
 	DisplayName: 黑洞翅膀
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.FlightAndSlowfall}
-		10% increased {0} elemental resistance
-		10% increased {1} elemental resistance
-		''' */
+		{0}属性抗性提升10%
+		{1}属性抗性提升10%
+		'''
 }
 
 CreationWings: {
 	DisplayName: 创世翅膀
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.FlightAndSlowfall}
-		10% increased {0} elemental resistance
-		10% increased {1} elemental resistance
-		''' */
+		{0}属性抗性提升10%
+		{1}属性抗性提升10%
+		'''
 }
 
 CreatorBody: {
@@ -9813,71 +9809,71 @@ CreatorLegs: {
 
 DeepSpaceBox: {
 	DisplayName: 音乐盒（深空）
-	// Tooltip: MaestroVGM - Dusk's Edge
+	Tooltip: MaestroVGM - Dusk's Edge（黄昏边界）
 }
 
 Criticade: {
 	DisplayName: 暴击特饮
-	/* Tooltip:
+	Tooltip:
 		'''
-		Guarantees ritual critical strikes upon filling the Spirit Gauge to maximum capacity (Level 7)
-		Regular critical strike chance is transformed into increased damage while the effect is active
-		Spirit Gauge will not drain while effect is active, but resets to 0 once the effect is depleted
-		Consuming more than 6 level at once immediately depletes the effect
-		''' */
+		当灵魂值充满到最大容量（等级7）时，仪式攻击必定暴击
+		效果生效期间，普通暴击率转化为伤害提升
+		效果生效时灵魂值不会消耗，但效果消失后灵魂值会重置为0
+		一次性消耗超过6级灵魂值会立即终止该效果
+		'''
 }
 
 InvisibilityCloak: {
 	DisplayName: 隐形斗篷
-	/* Tooltip:
+	Tooltip:
 		'''
-		Grants invisibility and lowers the spawn rate of enemies
-		15% increased {0} elemental resistance
-		''' */
+		获得隐身效果，降低敌人生成概率
+		{0}属性抗性提升15%
+		'''
 }
 
 AlrokRelic: {
-	// DisplayName: Alrok Relic
+	DisplayName: 阿尔洛克圣物
 	// Tooltip: ""
 }
 
 AlrokTrophy: {
-	// DisplayName: Alrok Trophy
+	DisplayName: 阿尔洛克纪念章
 	// Tooltip: ""
 }
 
 WickedGrimoire: {
 	DisplayName: 邪恶魔典
-	/* Tooltip:
+	Tooltip:
 		'''
-		Flaming hands sweep at the cursor, with a wider arc the further away the cursor is
-		An additional ring of close-ranged hands protect you
-		''' */
+		召唤一个火焰之手挥向光标位置，光标距离越远，挥动的弧度越大。
+		在近距离另外召唤一圈火焰之手来保护自身。
+		'''
 }
 
 RKBox: {
 	DisplayName: 音乐盒（失落王国）
-	// Tooltip: musicman - The Ruined Kingdom
+	Tooltip: musicman - The Ruined Kingdom（破败王国）
 }
 
 RKKeepBox: {
 	DisplayName: 音乐盒（主堡）
-	// Tooltip: musicman - Tears of Ryoga
+	Tooltip: musicman - Tears of Ryoga（雷欧加之泪）
 }
 
 RKMinesBox: {
-	// DisplayName: Music Box (Ruined Mines)
-	// Tooltip: musicman - Deep Red
+	DisplayName: 音乐盒（废弃矿坑）
+	Tooltip: musicman - Deep Red（深红）
 }
 
 RKMinibossBox: {
-	// DisplayName: Music Box (Ruined Kingdom Minibosses)
-	// Tooltip: Yuri O - Soul Extraction
+	DisplayName: 音乐盒（破败王国小Boss）
+	Tooltip: Yuri O - Soul Extraction（灵魂提炼）
 }
 
 ElderWoodCrossbow: {
 	DisplayName: 遗落十字弩
-	// Tooltip: Fires bolts that split into shards on impact
+	Tooltip: 发射能量弹，命中后碎裂成碎片
 }
 
 OnyxwoodBarrel: {
@@ -10012,12 +10008,12 @@ AetherianPlatemail: {
 
 WardenBox: {
 	DisplayName: 音乐盒（典狱长）
-	// Tooltip: TYESKI - Crushing Emptiness
+	Tooltip: TYESKI - Crushing Emptiness（碾碎虚无）
 }
 
 WardenBox2: {
 	DisplayName: 音乐盒（典狱长二阶段）
-	// Tooltip: TYESKI - UNMASKED
+	Tooltip: TYESKI - UNMASKED（真容毕露）
 }
 
 SpaceBeacon: {
@@ -10032,20 +10028,20 @@ ShadeLute: {
 
 SludgeSpoon: {
 	DisplayName: 污泥勺
-	/* Tooltip:
+	Tooltip:
 		'''
-		Tosses a bunch of ooze blobs that don't take up minion slots
-		Amount is based on how many minions you can summon
-		''' */
+		抛出一堆不占用仆从栏位的污泥泡
+		数量取决于你可召唤的仆从数量
+		'''
 }
 
 FerrymansLantern: {
 	DisplayName: 摆渡人提灯
-	/* Tooltip:
+	Tooltip:
 		'''
-		Left-click to swing the lantern, granting an above average amount of Spirits
-		Right-click to fire homing purple souls, dealing more damage from hitting enemies with the lantern
-		''' */
+		左键挥动提灯，可获得高于平均数量的灵魂
+		右键发射追踪紫色灵魂，用提灯击中敌人后会造成更高伤害
+		'''
 }
 
 OozeBlobItem: {
@@ -10055,11 +10051,11 @@ OozeBlobItem: {
 
 DruidEssence: {
 	DisplayName: 德鲁伊精华
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increased pickup range of Nature Boons from the {0} elemental bonus
-		10% increased {0} elemental damage
-		''' */
+		增加{0}元素加成掉落自然恩惠的拾取范围
+		增加10%{0}元素伤害
+		'''
 }
 
 BloodAmalgamBanner: {
@@ -10079,26 +10075,26 @@ BloodSkeletonBanner: {
 
 MarionetteMetacarpus: {
 	DisplayName: 提线木偶掌骨
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a marionette cross that hovers above another active minion
-		The puppeted minion has increased contact damage and releases homing shadesouls on contact with a tagged enemy
-		''' */
+		召唤一个提线木偶十字架，悬浮在另一个仆从上方
+		被操控的仆从接触伤害提高，接触带有标记的敌人时释放追踪堕影之魂
+		'''
 }
 
 SpiritRealmBox: {
 	DisplayName: 音乐盒（灵域）
-	// Tooltip: Yuri O - Spectral Interloper
+	Tooltip: Yuri O - Spectral Interloper（幽灵入侵者）
 }
 
 EmeraldCutter: {
 	DisplayName: 翡翠切割刃
-	/* Tooltip:
+	Tooltip:
 		'''
-		Striking foes does not grant spirit
-		Instead, it launches a bouncing emerald that can be struck back into the air with the dagger
-		The emerald will max out Spirit Level with each strike
-		''' */
+		攻击敌人不会产生灵魂
+		改为发射一枚弹跳的翡翠，可用匕首将其击回空中
+		翡翠每次命中都会将灵魂等级充满
+		'''
 }
 
 OcStatue: {
@@ -10172,7 +10168,7 @@ MercenarysLeggings: {
 
 HauntedChains: {
 	DisplayName: 闹鬼链条
-	// Tooltip: Summons Alrok's floating head
+	Tooltip: 召唤阿尔洛克的浮空头颅
 }
 
 CloudCallersTalisman: {
@@ -10196,27 +10192,27 @@ ShadesteelLever2: {
 
 OmegaTechBlaster: {
 	DisplayName: 欧米茄科技爆破枪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Builds heat through consecutive hits, loses heat by missing shots
-		Right-click while heated to consume 10 Energy and spawn orbitals that zap nearby enemies
-		Right-click at max heat to consume 10 Energy and fire an Obliteration Beam
-		The Obliteration Beam drains your Energy while firing
-		''' */
+		连续命中会积累热量，未击中则会损失热量
+		热量未满时，右键消耗10点能量生成环绕浮游炮，电击附近敌人
+		热量达到最大值时，右键消耗10点能量发射歼灭光束
+		发射歼灭光束期间会持续消耗你的能量
+		'''
 }
 
 CruxCardBloodSkeletons: {
 	// DisplayName: Crux Card: Bleeding Bones
-	/* Tooltip:
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirits of 2 Blood Skeletons and a Blood Amalgam
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		80 second total cooldown
-		[c/99D4FF:'A group of bone monstrosities. The skeletal spirits charge mindlessly,]
-		[c/99D4FF:bringing fear into the hearts of their foes.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤2只血骷髅与1只鲜血融合体的灵魂
+		右键可使这些灵魂回到你的位置
+		同时只能使用一张魂符
+		80秒总冷却时间
+		[c/99D4FF:“一群骷髅怪物。这些骷髅灵魂会横冲直撞，]
+		[c/99D4FF:令敌人心生恐惧”]
+		'''
 }
 
 UlrythsSpearhead: {
@@ -10231,7 +10227,7 @@ Transitioner3x3: {
 
 OmegaMagnetDrone: {
 	DisplayName: 欧米茄磁能无人机
-	// Tooltip: Whipping the drone converts the impact into a sustained laser beam
+	Tooltip: 鞭打无人机会将攻击转化为持续激光束
 }
 
 KeepStardashTablet: {
@@ -10241,20 +10237,20 @@ KeepStardashTablet: {
 
 DarkLightChakram: {
 	DisplayName: 暗光环刃
-	/* Tooltip:
+	Tooltip:
 		'''
-		Tosses orbiting chakrams that leave behind damaging afterimages
-		Right-click to toss the chakram out, launching all afterimages towards your cursor
-		''' */
+		掷出环绕自身旋转的环刃，留下具有伤害的残影
+		右键将环刃掷出，同时将所有残影射向光标位置
+		'''
 }
 
 ToyCog: {
 	DisplayName: 玩具齿轮
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a toy Automaton
-		'Batteries not included'
-		''' */
+		召唤一个玩具自动机
+		“不附赠电池”
+		'''
 }
 
 GarethsJournal: {
@@ -10274,17 +10270,17 @@ Wardbreaker: {
 
 MortalCoil: {
 	DisplayName: 电网的喧嚣
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to generate an unstable electric current that drains Spirit Gauge
-		The Electric current ricochets on hit up to 5 nearby targets
-		Ignores 10 points of enemy Defense
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: Electric current goes further and ricochets up to 10 targets
-	// SpiritLevel3: Electric current can ricochet further target
-	// SpiritLevel4: Electric current ignores 25 points of enemies Defense
-	// SpiritLevel5: Electric current causes a small circular spark on hit
+		长按左键产生不稳定的电流，同时消耗灵魂值
+		电流命中后会在最多5个附近目标之间弹射
+		无视敌人10点防御值
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel2: 电流穿透力更强，可弹跳击中多达10个目标
+	SpiritLevel3: 电流可以弹跳到更远的目标
+	SpiritLevel4: 电流无视敌人防御力25点
+	SpiritLevel5: 电流击中时会产生一个小圆形火花
 }
 
 DreamroseTophat: {
@@ -10299,7 +10295,7 @@ DreamroseTricorn: {
 
 OmegaToilet: {
 	DisplayName: 欧米伽歼便者
-	Tooltip: "'这究竟是个马桶…还是个刑具？'"
+	Tooltip: “这究竟是个马桶…还是个刑具？”
 }
 
 WoodenBallista: {
@@ -10309,7 +10305,7 @@ WoodenBallista: {
 
 FowlEmperorBox: {
 	DisplayName: 音乐盒（鸡皇）
-	// Tooltip: MaestroVGM - Fowl Play
+	Tooltip: MaestroVGM - Fowl Play
 }
 
 JohnSlayerItem: {
@@ -10368,7 +10364,7 @@ LightningStone: {
 
 ClockworkWhirligig: {
 	DisplayName: 发条旋锯
-	// Tooltip: Right-click to launch the buzzsaw, sticking to tiles or enemies to slice them up
+	Tooltip: 右键发射圆锯，钉在物块或敌人身上持续切割
 }
 
 ShadeSpirit: {
@@ -10393,7 +10389,7 @@ NebuleusVanity2: {
 
 SacredDagger: {
 	DisplayName: 神圣匕首
-	// Tooltip: After your Spirit Level increases, the following hit conjures three holy daggers around the target
+	Tooltip: 灵魂等级提升后，下一次命中会在目标周围召唤三把神圣匕首
 }
 
 NebWings2: {
@@ -10434,12 +10430,12 @@ SpiderSerum: {
 
 Snaggletooth: {
 	DisplayName: 锯齿獠牙
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summon a giant tooth above of an enemy, damages multiple times
-		After your Spirit Level increases, the following hit conjures large teeth that instantly kills weakened enemy
-		Instantly killed enemies leave huge amount of rite spirit
-		''' */
+		在敌人上方召唤一颗巨牙，造成多次伤害
+		灵魂等级提升后，下一次命中会召唤巨牙，瞬间击杀虚弱的敌人
+		被瞬间击杀的敌人会留下大量仪式灵魂
+		'''
 }
 
 RoosterWinPainting: {
@@ -10449,36 +10445,36 @@ RoosterWinPainting: {
 
 NozasWhip: {
 	DisplayName: 苦痛驯服者
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.Whips}
-		Hitting with the edge of the whip guarantees critical strike
-		''' */
+		用鞭子末端命中敌人必定暴击
+		'''
 }
 
 PrisonKeyring: {
 	DisplayName: 监狱钥匙串
-	/* Tooltip:
+	Tooltip:
 		'''
-		Used to open gates in the Soulless Caverns
-		Holds collected prison keys
-		''' */
+		用于打开失魂洞窟中的大门
+		收纳已收集的监狱钥匙
+		'''
 }
 
 SpectralOil: {
 	DisplayName: 幽灵油瓶
-	/* Tooltip:
+	Tooltip:
 		'''
-		Used to fuel Spectral Lanterns in the Shadow Forest
-		Holds collected spectral oil
-		''' */
-	// OilCount: Currently contains {0} drop(s) of Spectral Oil
-	// OilName: Spectral Oil
+		用于为暗影森林中的幽灵灯笼补充燃料
+		收纳已收集的幽灵油
+		'''
+	OilCount: 现在共有{0}滴幽灵油
+	OilName: 幽灵油
 }
 
 SilverwoodHourglass: {
 	DisplayName: 时间操纵者的沙漏
-	// Tooltip: Halves respawn time
+	Tooltip: 使重生时间减半
 }
 
 MoonflareCandle: {
@@ -10503,38 +10499,38 @@ RyoganLadyRemains: {
 
 LadyAutomatonRemains: {
 	// DisplayName: Old Lady's Automaton
-	// Tooltip: Can only be placed in a safe location of the Ruined Kingdom
-	// PlaceLine: She does not wish to be placed at this location
+	Tooltip: 只能放置在失落王国中的安全位置
+	PlaceLine: 她不想被放在这个位置
 }
 
 BrokenSword: {
 	DisplayName: 破碎的剑
-	// Tooltip: "'Will crumble to dust in a single swing'"
+	Tooltip: “一挥便会化为尘土”
 }
 
 EmptyBauble: {
 	DisplayName: 空魂珠
-	// Tooltip: "'An abandoned soul container'"
+	Tooltip: “一个被遗弃的灵魂容器”
 }
 
 MantlePotion: {
 	DisplayName: 地幔药水
-	/* Tooltip:
+	Tooltip:
 		'''
-		5% to 15% increased damage reduction based on how low your health is
-		20% to 80% increased knockback resistance based on how low your health is
-		Additionally grants 5% increased {0} elemental resistance
-		''' */
+		生命值越低，伤害减免越高（5%至15%）
+		生命值越低，击退抗性越高（20%至80%）
+		额外增加5%{0}元素抗性
+		'''
 }
 
 BlessingOfTheDepths: {
 	DisplayName: 深渊的祝福
-	/* Tooltip:
+	Tooltip:
 		'''
-		You will respawn at max life at Angel of the Depths statues
-		Being near Angel of the Depths statues will grant extreme life regeneration for 1 minute
-		Permenantly increases {0} elemental resistance by 2%
-		''' */
+		你将在深渊天使雕像处以满生命值重生
+		靠近深渊天使雕像时，获得1分钟极强生命回复
+		永久增加2%{0}元素抗性
+		'''
 }
 
 FoldedShotgun: {
@@ -10557,13 +10553,13 @@ AldersStaff: {
 }
 
 RikisJournal: {
-	// DisplayName: Riki's Journal
+	DisplayName: 利基的日记
 	// Tooltip: ""
 }
 
 BlightedClaw: {
 	DisplayName: 枯萎之爪
-	// Tooltip: After your Spirit Level increases, the following swing executes a claw dance
+	Tooltip: 灵魂等级提升后，下一次挥击会施展利爪之舞
 }
 
 KalevanPuukko: {
@@ -10573,35 +10569,35 @@ KalevanPuukko: {
 
 CruxCardAlrok: {
 	// DisplayName: Crux Card: Emerald Knight
-	/* Tooltip:
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the great spirit of Alrok, Emerald Knight
-		Right-click to return the spirit back to your position
-		Can only use one Crux Card at a time
-		3 minute cooldown
-		[c/99D4FF:'A solemn knight capable of resurrecting after one death.]
-		[c/99D4FF:Alrok's spirit stands stationary, hopping towards sighted]
-		[c/99D4FF:foes to deliver decisive slashes with his unbreakable blade.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤翡翠骑士阿尔洛克的高等灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		3分钟冷却时间
+		[c/99D4FF:“一位肃穆的骑士，纵死亦能复生。]
+		[c/99D4FF:阿尔洛克之魂伫立不动，向目之所及的敌人跃去，]
+		[c/99D4FF:以坚不可摧的利刃施以决绝斩击。”]
+		'''
 }
 
 GrandMagnet: {
-	DisplayName: 华丽磁铁
-	/* Tooltip:
+	DisplayName: 宏伟磁石
+	Tooltip:
 		'''
-		Permanently increases pickup range for all items
-		Greatly increases coin pickup range
-		''' */
+		永久增加所有物品的拾取范围
+		大幅增加钱币拾取范围
+		'''
 }
 
 SkeletalRemains_Assassin: {
-	DisplayName: 遗骸(刺客)
+	DisplayName: 遗骸（刺客）
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
 SkeletalRemains_CommonGuard: {
-	DisplayName: 遗骸 (共同卫兵)
+	DisplayName: 遗骸（共同卫兵）
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
@@ -10611,7 +10607,7 @@ SkeletalRemains_Druid: {
 }
 
 SkeletalRemains_OldMan: {
-	DisplayName: 遗骸(加苏男人)
+	DisplayName: 遗骸（加苏男人）
 	// Tooltip: "{$Mods.Redemption.SpecialTooltips.Unbreakable5000}"
 }
 
@@ -10652,56 +10648,56 @@ TheatreCurtains2: {
 
 StarryNight: {
 	DisplayName: 星月夜
-	/* Tooltip:
+	Tooltip:
 		'''
-		Casts down meteors from the sky
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel4: Meteors explode into volatile chunks
-	// SpiritLevel5: Smaller meteors fall during the cast
-	// SpiritLevel6: Increased casting speed
-	// SpiritLevel7: Meteors are replaced by a massive {0} Kuunvalo
+		从天空召唤陨石
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel4: 陨石爆炸成易爆碎片
+	SpiritLevel5: 使用时会有较小的流星落下
+	SpiritLevel6: 增加使用速度
+	SpiritLevel7: 陨石被一束巨大的{0}月光所取代
 }
 
 MaskOfSorrows: {
 	DisplayName: 哀恸面具
-	/* Tooltip:
+	Tooltip:
 		'''
-		Reduces enemy aggro and vision range
-		Avoiding damage for 10 seconds while in combat summons a stationary soulless figure a short distance away
-		The figure will draw enemy aggro, and inflict Confusion on all nearby enemies on death
-		Cannot aggro mindless enemies
-		''' */
+		降低敌人的仇恨与视野范围
+		战斗中连续10秒未受到伤害时，会在不远处召唤一个静止的失魂人影
+		该人影会吸引敌人仇恨，死亡时使附近所有敌人陷入困惑
+		无法吸引无意识敌人的仇恨
+		'''
 }
 
 ArtifactFragment1: {
 	DisplayName: 器物残片
-	// Tooltip: "'A broken lyre..?'"
+	Tooltip: “一把断裂的里拉琴……？”
 }
 
 ArtifactFragment2: {
 	DisplayName: 器物残片
-	// Tooltip: "'A caged soul..?'"
+	Tooltip: “被囚禁的灵魂……？”
 }
 
 ArtifactFragment3: {
 	DisplayName: 器物残片
-	// Tooltip: "'A dagger handle..?'"
+	Tooltip: “一截匕首握柄……？”
 }
 
 ArtifactFragment4: {
 	DisplayName: 器物残片
-	// Tooltip: "'A gold piece..?'"
+	Tooltip: “一枚金币……？”
 }
 
 ArtifactFragment5: {
 	DisplayName: 器物残片
-	// Tooltip: "'A sapphire gem..?'"
+	Tooltip: “一颗蓝宝石……？”
 }
 
 ArtifactFragment6: {
 	DisplayName: 器物残片
-	// Tooltip: "'Old music sheets..?'"
+	Tooltip: “陈旧的乐谱……？”
 }
 
 RestrainedRemains: {
@@ -10721,17 +10717,17 @@ SlateBugItem: {
 
 HoloWrench: {
 	DisplayName: 全息扳手
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-clicking drains a Spirit Level to construct a turret
-		Hit the turret with this wrench to boost it
-		Can construct up to 4 turrets at a time
-		''' */
-	/* Lore:
+		右键消耗1级灵魂等级建造一座炮塔
+		用这把扳手敲击炮塔可将其强化
+		同时最多可建造4座炮塔
 		'''
-		"You all knocked it out of the park with the Hardlight Wrench,
-		but for the love of god can somebody tell me where the drones come from?"
-		''' */
+	Lore:
+		'''
+		“你们把强光扳手做得实在太出色了
+		但看在上帝的份上，谁能告诉我那些无人机到底是从哪儿冒出来的？”
+		'''
 }
 
 RubyWaltz: {
@@ -10741,16 +10737,16 @@ RubyWaltz: {
 
 LastLight: {
 	DisplayName: 最后的余光
-	/* Tooltip:
+	Tooltip:
 		'''
-		Life regeneration power stores spiritual charge inside the deer plushie
-		After storing 300 spiritual charge, the next hit you take will be ignored
-		10% increased {0} elemental resistance
-		{1} weapons deal increased damage to Guard Points
-		'A bespoke stuffed animal, crafted by a father who couldn't return.
-		The voice of a spirit long lost resides in this heirloom.'
-		''' */
-	// SpiritWalkLine: The voice of the spirit can be faintly heard
+		生命回复效果会在小鹿玩偶中储存灵力充能
+		储存300点灵力充能后，你受到的下一击将被无视
+		增加10%{0}元素抗性
+		{1}武器对格挡值造成更高伤害
+		“一件定制的毛绒玩偶，由一位未能归来的父亲亲手缝制。
+		久已失落的魂灵之声，栖居在这件遗物中。”
+		'''
+	SpiritWalkLine: 栖居其中的灵魂的声音依稀可闻
 }
 
 UlrythTomb: {
@@ -10760,17 +10756,17 @@ UlrythTomb: {
 
 CruxCardPicket: {
 	// DisplayName: Crux Card: Last Defense
-	/* Tooltip:
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirit of a Keep Guardian and 2 Picket Automatons
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		2 minute total cooldown
-		[c/99D4FF:'Among the corpses of flesh and alloy, this trio persevered.]
-		[c/99D4FF:Sturdy and strong, the walking fortress is deadly in close-quarters.]
-		[c/99D4FF:Agile and tough, the pickets will snipe foes from a safe distance.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤一名主堡守卫与2台哨兵自动机的灵魂
+		右键可使这些灵魂回到你的位置
+		同时只能使用一张魂符
+		2分钟总冷却时间
+		[c/99D4FF:“于血肉与合金的尸山之中，这三者坚守至今。]
+		[c/99D4FF:行走的堡垒坚固而强壮，在近身战中致命无比。]
+		[c/99D4FF:哨兵敏捷而坚韧，能从安全距离狙击敌人。”]
+		'''
 }
 
 BloodGooberBanner: {
@@ -10780,81 +10776,81 @@ BloodGooberBanner: {
 
 CruxCardTheCoffin: {
 	// DisplayName: Crux Card: The Coffin
-	/* Tooltip:
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the great spirit of The Coffin
-		Right-click to return the spirit back to your position
-		Can only use one Crux Card at a time
-		3 minute cooldown
-		[c/99D4FF:'A hulking death trap. This unit will grab small foes and stuff]
-		[c/99D4FF:them inside its coffin. After taking enough damage, it will spew]
-		[c/99D4FF:out the spirits of Blood Creepers to distract enemies.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤the coffin的高等灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		3分钟冷却时间
+		[c/99D4FF:“一台笨重的死亡陷阱。它会抓起体型较小的敌人]
+		[c/99D4FF:塞进自己的棺中。承受足够伤害后，它会喷出]
+		[c/99D4FF:鲜血爬行者的灵魂来分散敌人的注意力。”]
+		'''
 }
 
 ThornBox: {
-	DisplayName: 音乐盒 (荆棘)
-	Tooltip: musicman - Every Rose...（每一束玫瑰...）
+	DisplayName: 音乐盒（荆棘）
+	Tooltip: musicman - Every Rose...（每一束玫瑰……）
 }
 
 OpenFacedDefibrillator: {
 	DisplayName: 开放式除颤器
-	/* Tooltip:
+	Tooltip:
 		'''
-		Generates a electric field towards the cursor with a wind-up
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel4: Generates an extra electric field significantly stronger
-	// SpiritLevel5: Radius of large electric field increases
-	// SpiritLevel6: Wind up is shorten by half
-	// SpiritLevel7: Electric fields generate chain lightning on hit, each up to 5 and 10
-	// Lore: '''"To whichever genius came up with the Defibrillator that vaporizes its target on contact, expect a call from corporate soon to discuss a pay raise."'''
+		蓄力后朝光标方向生成一片电场
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel4: 额外生成一片电场，威力显著更强
+	SpiritLevel5: 大电场的范围扩大
+	SpiritLevel6: 蓄力时间减半
+	SpiritLevel7: 电场命中时释放连锁闪电，分别最多5道与10道
+	Lore: “致那位发明出‘接触即令目标汽化’除颤器的天才：公司高层很快就会来电，跟你谈谈加薪的事。”
 }
 
 ViisaanKantele: {
 	DisplayName: 智者之琴
-	/* Tooltip:
+	Tooltip:
 		'''
-		Playable Instrument
-		'The Just, Old, Shaman sang his poems and rhymes...'
-		''' */
+		可演奏的乐器
+		“公正而年迈的萨满吟唱着他的诗篇与歌谣……”
+		'''
 }
 
 HauntedSkull: {
 	DisplayName: 幽怨颅骨
-	/* Tooltip:
+	Tooltip:
 		'''
-		Breathes a stream of intense fire, which loses strength after being held out for too long
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel4: Damage penalty reduced from 50% to 75%
-	// SpiritLevel5: Breathes extra fireballs that deal higher damage
-	// SpiritLevel6: Damage falloff is inverted, instead gaining strength the longer it fires
-	// SpiritLevel7: Fireballs become {0}, skull releases a focused beam instead of fire breath
+		喷吐一道炽烈火焰，持续喷射过久后威力会衰减
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel4: 伤害衰减减轻：伤害保留由50%提升至75%
+	SpiritLevel5: 额外喷吐火球，造成更高伤害
+	SpiritLevel6: 伤害衰减反转，喷射越久威力反而越强
+	SpiritLevel7: 火球变为{0}，颅骨不再喷吐火焰，而是释放一道聚焦光束
 }
 
 SanguineShell: {
 	DisplayName: 血红螺壳
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fires a high powered, sharpened jet of blood that pierces 3 times
-		Blood stream increases its velocity as it continues along its path, dealing more damage the further blood travels
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: Creates blood orbs along the path that explode into 3 blood drops
-	// SpiritLevel3: Blood stream ricochets between enemies and pierces 5 times
-	// SpiritLevel4: Increased blood stream acceleration, the stream explodes into 5 small blood drops
+		发射一道高压锋锐的血流，可穿透3次
+		血流前进时速度会不断提升，飞行越远造成的伤害越高
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel2: 沿路径生成血球，爆炸并分裂为3滴血滴
+	SpiritLevel3: 血流会在敌人之间弹射，并可穿透5次
+	SpiritLevel4: 血流加速度提高，血流会爆炸并分裂为5滴小血滴
 }
 
 VVBox: {
-	// DisplayName: Music Box (Void Ventriloquist)
-	// Tooltip: musicman - Strings Attached
+	DisplayName: Music Box（虚空腹语师）
+	Tooltip: musicman - Strings Attached（提线牵缚）
 }
 
 VVRelic: {
-	// DisplayName: Void Ventriloquist Relic
-	// Tooltip: ""
+	DisplayName: 虚空腹语师圣物
+	Tooltip: ""
 }
 
 AquaWallScribbles: {
@@ -10879,18 +10875,18 @@ SongbookOfHymnsPlaceable: {
 
 SongbookOfHymns: {
 	DisplayName: 赞美诗集
-	/* Tooltip:
+	Tooltip:
 		'''
-		Releases ochestral instruments based on user's Spirit Level on use
-		Empties out Spirit Gauge completely
-		At least 1 Spirit Level needs to be consumed to use
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel3: String : Cast a note that launches towards enemy shortly after
-	// SpiritLevel4: Woodwind : Cast a breath towards user's cursor that deals {0} damage
-	// SpiritLevel5: Brass : Occasionally makes a noble sound that increases every nearby player's attack speed by 20%
-	// SpiritLevel6: Keyboard : Cast a note that chases enemy
-	// SpiritLevel7: Percussion : Make a grand vibration that damages broad radius
+		使用时根据你的灵魂等级释放管弦乐器
+		完全清空灵魂值
+		至少需要消耗1级灵魂等级才能使用
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel3: 弦乐：施放一枚音符，短暂延迟后射向敌人
+	SpiritLevel4: 木管：朝光标方向吐出一道气息，造成{0}伤害
+	SpiritLevel5: 铜管：偶尔奏出庄严乐音，使附近所有玩家的攻击速度提高20%
+	SpiritLevel6: 键盘：施放一枚追踪敌人的音符
+	SpiritLevel7: 打击乐：引发宏大震动，对较大范围造成伤害
 }
 
 AntiJohnSnailCage: {
@@ -10965,33 +10961,33 @@ HookedDaggerfish: {
 
 PandorasPot: {
 	DisplayName: 潘多拉之锅
-	/* Tooltip:
+	Tooltip:
 		'''
-		Releases phantasmal minions based on user's Spirit Level on use
-		Empties out Spirit Gauge completely
-		At least 1 Spirit Level needs to be consumed to use
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel3: Launches 6 phantasmal eyes that penetrate enemy infinitely
-	// SpiritLevel4: Launches 12 phantasmal eyes that penetrate enemy infinitely
-	// SpiritLevel5: Summons 1 true eye of cthulhu, fires a deathray that follows your cursor
-	// SpiritLevel6: Summons 2 true eye of cthulhu, fires a deathray that follows your cursor
-	// SpiritLevel7: Summons 3 true eye of cthulhu, fires a deathray that follows your cursor
+		使用时根据你的灵魂等级释放幻影仆从
+		完全清空灵魂值
+		至少需要消耗1级灵魂等级才能使用
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel3: 发射 6 只可无限穿透敌人的幻影眼
+	SpiritLevel4: 发射 12 只可无限穿透敌人的幻影眼
+	SpiritLevel5: 召唤 1 个克苏鲁真眼，发射跟随光标移动的死亡射线
+	SpiritLevel6: 召唤 2 个克苏鲁真眼，发射跟随光标移动的死亡射线
+	SpiritLevel7: 召唤 3 个克苏鲁真眼，发射跟随光标移动的死亡射线
 }
 
 CruxCardSunkenCaptain: {
 	// DisplayName: Crux Card: Sunken Captain
-	/* Tooltip:
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirit of a Sunken Captain
-		Right-click to return the spirit back to your position
-		Can only use one Crux Card at a time
-		40 second cooldown
-		[c/99D4FF:'A cursed captain of a nameless pirate crew. He will hover towards]
-		[c/99D4FF:his foes, emitting fog in his wake. The captain is nothing special]
-		[c/99D4FF:alone, but will summon the spirits of his crew endlessly.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤沉没船长的灵魂
+		右键可使该灵魂回到你的位置
+		同时只能使用一张魂符
+		40秒冷却时间
+		[c/99D4FF:“一位无名海盗船上的受诅船长。他会飘向敌人，]
+		[c/99D4FF:身后逸散出雾气。船长孤身一人时并无特别之处，]
+		[c/99D4FF:但他会无休止地召唤船员的灵魂。”]
+		'''
 }
 
 ForretBanner: {
@@ -11011,7 +11007,7 @@ AnglonicLongsword: {
 
 ElderKey: {
 	DisplayName: 远古钥匙
-	// Tooltip: Used to open a locked chest in an ancient structure
+	Tooltip: 用于打开远古建筑中的上锁宝箱
 }
 
 RagnosGoodieBag: {
@@ -11021,17 +11017,17 @@ RagnosGoodieBag: {
 
 DAVEPainting: {
 	// DisplayName: DAVE
-	Tooltip: "'改编自Waasephi'"
+	Tooltip: “改编自Waasephi”
 }
 
 WaterRelicFragment1: {
 	DisplayName: 神圣长柄碎片
-	// Tooltip: "'A piece of an angelic weapon...'"
+	Tooltip: “天使武器的一片碎片……”
 }
 
 WaterRelicFragment2: {
 	DisplayName: 神圣柄首碎片
-	// Tooltip: "'A piece of an angelic weapon...'"
+	Tooltip: “天使武器的一片碎片……”
 }
 
 LockedElderWoodChest: {
@@ -11041,37 +11037,37 @@ LockedElderWoodChest: {
 
 WaterRelicWeapon: {
 	DisplayName: 漩涡切割者，游漓
-	/* Tooltip:
+	Tooltip:
 		'''
-		Holding left-click will do a 4-hit combo, ending with a spin
-		Right-click to perform a parry
-		After a successful parry, the quarterstaff gains water blades for 10 seconds, dealing [i:Redemption/Slash][c/FFC896:Slash] damage
-		''' */
+		长按左键可进行四段连击，以旋转收尾
+		右键进行格挡
+		成功格挡后，长棍获得水刃，持续10秒，造成[i:Redemption/Slash][c/FFC896:斩击]伤害
+		'''
 }
 
 WaterRelicWeapon_Hydrophobic: {
 	DisplayName: 漩涡切割者，游漓（疏水共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
-		Holding left-click will do a 4-hit combo, ending with a spin
-		Right-click to perform a parry
-		[c/FFD09C:Hydrophobic Attunement: Removed all traces of water; Increased range]
-		''' */
+		长按左键可进行四段连击，以旋身斩收尾
+		右键进行格挡
+		[c/FFD09C:疏水共鸣：移除所有水的元素；增加攻击距离]
+		'''
 }
 
 CruxCardUndeadMages: {
 	// DisplayName: Crux Card: Undead Mages
-	/* Tooltip:
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirits of 3 Moonflare Casters and Corpse-Walker Priests
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		90 second total cooldown
-		[c/99D4FF:'A powerful group of magic users. The casters will force enemies away]
-		[c/99D4FF:with a strong blast, while the priests fire long-ranged sparks that can]
-		[c/99D4FF:damage foes and heal allies']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤3名月辉法师与行骸祭司的灵魂
+		右键可使这些灵魂回到你的位置
+		同时只能使用一张魂符
+		90秒总冷却时间
+		[c/99D4FF:“一支强大的法师队伍。法师以强力冲击波震退敌人，]
+		[c/99D4FF:而祭司则发射远程火花，既能伤害敌人，]
+		[c/99D4FF:又能治疗盟友。”]
+		'''
 }
 
 CyberBathtub: {
@@ -11171,7 +11167,7 @@ TreeBugCage: {
 
 PuppeteerGlove: {
 	DisplayName: 傀儡师的手套
-	// Tooltip: Summons a ventriloquist's hand to control you
+	Tooltip: 召唤一只腹语师之手来操控你
 }
 
 VentriloquistTrophy: {
@@ -11181,7 +11177,7 @@ VentriloquistTrophy: {
 
 LegoPistol: {
 	DisplayName: 仓促组装的手枪
-	Tooltip: "'我只需要一个回合'"
+	Tooltip: “我只需要一个回合”
 }
 
 HardenedAsh: {
@@ -11191,7 +11187,7 @@ HardenedAsh: {
 
 ClockworkTuningFork: {
 	DisplayName: 发条音叉
-	// Tooltip: Alternates fork and screw on use
+	Tooltip: 使用时交替发动叉击与螺旋钻击
 }
 
 BalvathBanner: {
@@ -11211,13 +11207,13 @@ TentBlock: {
 
 AnglonicHalberd: {
 	DisplayName: 贵族长戟（焕新共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-click to thrust the halberd like a {0}
-		Deals less damage if the hit misses the blade
-		'One of the primary weapons used by Anglon's Common Guard'
-		[c/FFD09C:Pristine Attunement: Increased range and usability]
-		''' */
+		右键像{0}一样刺出长戟
+		若命中部位不是戟刃，则伤害降低
+		“安格隆共同卫兵的主要武器之一”
+		[c/FFD09C:焕新共鸣：增加攻击距离与手感]
+		'''
 }
 
 BlueTent: {
@@ -11287,19 +11283,19 @@ WoodPew: {
 
 TentMarker: {
 	DisplayName: 帐篷标桩
-	// Tooltip: "'A marker for the Templars to plot their tents... whenever they arrive.'"
+	Tooltip: “圣殿骑士用来规划帐篷位置的标记……不管他们何时抵达。”
 }
 
 EaglecrestEffigy: {
 	DisplayName: 鹰冠人偶
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons up to 6 rockpiles that charge into enemies
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: The rockpiles fling pebbles upon breaking
-	// SpiritLevel3: The rockpiles can shoot eye lasers, dealing {0} and {1} damage
-	// SpiritLevel4: The rockpiles are infused with the power of {2}!
+		最多召唤6个岩儡，向敌人发起冲锋
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel2: 岩儡碎裂时会投掷卵石
+	SpiritLevel3: 岩儡能够发射眼部激光，造成 {0} 与 {1} 点伤害
+	SpiritLevel4: 岩儡被灌注了{2}的力量！
 }
 
 GathicStoneHead: {
@@ -11329,38 +11325,38 @@ WispBugBottle: {
 
 EmeraldJavelin: {
 	DisplayName: 翡翠标枪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to charge the javelin, release to throw
-		Charged throws will rain emerald meteors on their target
-		Charged throws will create a pillar of lava upon hitting the ground, dealing additional {0} damage
-		''' */
+		长按左键为标枪蓄力，松开投掷
+		蓄力投掷会在目标处降下翡翠流星雨
+		蓄力投掷命中地面时会生成熔岩柱，额外造成{0}伤害
+		'''
 }
 
 DigestiveVat: {
 	DisplayName: 消化槽
-	/* Tooltip:
+	Tooltip:
 		'''
-		Emits toxic gas that floats upwards
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: Inflicts defense-decreasing toxic bile
-	// SpiritLevel3: Increased gas duration
-	// SpiritLevel4: The gas will home in on nearby enemies
-	// SpiritLevel5: The gas ignores tiles
+		释放向上飘浮的毒气
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel2: 施加可降低防御力的剧毒胆汁
+	SpiritLevel3: 毒气持续时间延长
+	SpiritLevel4: 毒气会追踪附近的敌人
+	SpiritLevel5: 毒气无视物块
 }
 
 SpectralUrn: {
 	DisplayName: 幽灵瓮
-	/* Tooltip:
+	Tooltip:
 		'''
-		Launch a spectral missile that scatters into 3 bombs
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel3: The missile scatters into 5 bombs
-	// SpiritLevel4: Increased explosion radius and velocity of the missile
-	// SpiritLevel5: The missile scatters into 7 bombs
-	// SpiritLevel6: Launch missiles twice as fast, but drains extra Spirit Gauge
+		发射一枚幽灵导弹，分裂成3枚炸弹
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel3: 导弹分裂为5枚炸弹
+	SpiritLevel4: 提高导弹的爆炸范围与飞行速度
+	SpiritLevel5: 导弹分裂为7枚炸弹
+	SpiritLevel6: 导弹发射速度翻倍，但额外消耗灵魂槽
 }
 
 FoolOsakaPainting: {
@@ -11390,16 +11386,16 @@ BrokenHellstoneBallista: {
 
 DivorceLetter: {
 	// DisplayName: Divorce Letter
-	// Tooltip: "'It's not you, it's me. etc etc.'"
+	Tooltip: “不是你的问题，是我的。诸如此类。”
 }
 
 RedHotSpice: {
 	// DisplayName: Red Hot Spice
-	/* Tooltip:
+	Tooltip:
 		'''
-		Can be given to a lone imp at the other end of the underworld
-		'The perfect ingredient for a devilish stew'
-		''' */
+		可以交给地狱另一端一只落单的小鬼
+		“烹制恶魔炖菜的绝佳食材”
+		'''
 }
 
 FireBouquet: {
@@ -11419,31 +11415,31 @@ CalaviaRelic: {
 
 DeviousStew: {
 	// DisplayName: Devious Stew
-	/* Tooltip:
+	Tooltip:
 		'''
-		Not consumable
-		Reduces damage from touching lava
-		12% increased {0} elemental damage
-		8% increased {1} elemental damage
-		''' */
+		不可消耗
+		降低接触熔岩时受到的伤害
+		增加12%{0}元素伤害
+		增加8%{1}元素伤害
+		'''
 }
 
 CruxCardPack: {
 	DisplayName: 魂符包
-	/* Tooltip:
+	Tooltip:
 		'''
-		Permanently allows spirits to imbue Crux Cards without having any in your inventory
-		'They're all in mint condition'
-		''' */
+		即使物品栏中没有魂符，灵魂也能永久对其灌注力量。
+		“它们全都完好如新”
+		'''
 }
 
 SafetyPillow: {
 	DisplayName: 防护枕
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hitting enemies with physical melee attacks push you away from the target
-		More effective on enemies with high knockback resistance
-		''' */
+		用物理近战攻击命中敌人时，会将你推离目标
+		对高击退抗性的敌人效果更明显
+		'''
 }
 
 BrokenBlueTent: {
@@ -11473,18 +11469,18 @@ GloomMushroomBlock: {
 
 ClockworkSpringbot: {
 	DisplayName: 齿轮棘轮
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a trio of Springbots that'll explode after a short time
-		Hold left-click to crank the ratchet, increasing lifetime of the Springbots
-		The trio uses a sword to {0}, a sawblade to slice, and a bow to shoot
-		Uses no minion slots
-		''' */
+		召唤三台弹簧机器人，短暂时间后爆炸
+		长按左键转动棘轮，延长弹簧机器人的存在时间
+		三台分别用剑{0}、用锯刃切割、用弓射击
+		不占用仆从栏位
+		'''
 }
 
 TemplarCampBox: {
-	// DisplayName: Music Box (Templar Camp)
-	// Tooltip: musicman - Templar Camp
+	DisplayName: Music Box（圣殿骑士营地）
+	Tooltip: musicman - Templar Camp（圣殿骑士营地）
 }
 
 SpiritExtractor: {
@@ -11493,25 +11489,25 @@ SpiritExtractor: {
 }
 
 CrackedDrillHead: {
-	// DisplayName: Cracked Drill Head
-	/* Tooltip:
+	DisplayName: 破碎的钻头
+	Tooltip:
 		'''
-		Increases armor penetration by 50
-		Striking enemies has a chance to summon a spirit Drill Head that bores into enemies
-		Launches toward the nearest enemy for high damage once the target is killed
-		Stunning enemies with the {0} bonus will always summon a spirit Drill Head
-		Only one Drill Head can exist at a time
-		''' */
+		增加50点护甲穿透
+		攻击敌人时有概率召唤一个灵魂钻头，钻入敌人体内
+		目标死亡后，会射向最近的敌人造成高额伤害
+		用{0}加成眩晕敌人时，必定召唤灵魂钻头
+		同时只能存在一个钻头
+		'''
 }
 
 SilverwoodScepter: {
 	DisplayName: 银木节杖
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to create a mechanically-enhanced silverwood tree at cursor point
-		The tree's roots are tipped with controllable drill heads
-		The drill heads explode all at once upon releasing left-click or after some time
-		''' */
+		长按左键在光标位置生成一棵经机械强化的银木树
+		树根末端装有可操控的钻头
+		松开左键或经过一段时间后，所有钻头会同时爆炸
+		'''
 }
 
 ArchpriestsStaffTileItem: {
@@ -11521,13 +11517,13 @@ ArchpriestsStaffTileItem: {
 
 ArchpriestsStaff: {
 	DisplayName: 大祭司杖
-	/* Tooltip:
+	Tooltip:
 		'''
-		Conjures six holy feathers that stick into enemies
-		If an enemy is pierced by six feathers, six angelic hands will be created
-		The six hands will cast holy beams at their target
-		'Six are the hands of an angel. Their arms hold us so...'
-		''' */
+		召唤六根圣羽，钉入敌人体内
+		若敌人被六根羽毛刺穿，将生成六只天使之手
+		六只手会向目标发射圣光束
+		“天使有六只手。它们的臂膀就这样托举着我们……”
+		'''
 }
 
 HikariteHolySword: {
@@ -11582,12 +11578,12 @@ SilverwoodSword: {
 
 OnyxwoodBow: {
 	DisplayName: 玛瑙木弓
-	// Tooltip: Fires a stream of three arrows
+	Tooltip: 连续射出三支箭
 }
 
 SilverwoodBow: {
 	DisplayName: 银木弓
-	// Tooltip: Fires a stream of three arrows
+	Tooltip: 连续射出三支箭
 }
 
 BigCasinoTable1: {
@@ -11687,12 +11683,12 @@ BlazingThroneSafe: {
 
 RenounceDarkness: {
 	DisplayName: 弃暗投明
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to convert your {0} weapons into {1} weapons
-		10 minute duration
-		1 minute cooldown
-		''' */
+		长按左键将你的{0}武器转化为{1}武器
+		持续10分钟
+		1分钟冷却时间
+		'''
 }
 
 InnerSewerGate: {
@@ -11757,47 +11753,47 @@ TemplarRemains_Soulful: {
 
 TemplarSpiritRemains: {
 	// DisplayName: Spirit Templar's Remains
-	// Tooltip: Can only be placed where the spirit wishes
-	// PlaceLine: He does not wish to be placed at this location
+	Tooltip: 只能放置在灵魂所愿之处
+	PlaceLine: 他不想被放在这里
 }
 
 CruxCardBalvath: {
 	// DisplayName: Crux Card: Demon Gladiators
-	/* Tooltip:
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the infernal spirits of 3 Balvaths
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		90 second total cooldown
-		[c/99D4FF:'While most are unwillingly sent into the ring, there are some]
-		[c/99D4FF:that enjoy the thrill of the fight. These Balvaths can wield a]
-		[c/99D4FF:wide variety of weaponry to crush their foes to dust.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤3名巴尔瓦兹的狱火之魂
+		右键可使这些灵魂回到你的位置
+		同时只能使用一张魂符
+		90秒总冷却时间
+		[c/99D4FF:“尽管大多数人是被迫送上擂台的，但也有少数]
+		[c/99D4FF:享受战斗快感之辈。这些巴尔瓦兹能驾驭]
+		[c/99D4FF:各式各样的武器，将敌人碾作尘埃。”]
+		'''
 }
 
 CruxCardTemplar: {
 	// DisplayName: Crux Card: Grace's Chosen
-	/* Tooltip:
+	Tooltip:
 		'''
-		Consumes {0} [i:Redemption/LostSoul]Lost Souls on use
-		Summons the spirits of 3 Anglonic Templars
-		Right-click to return the spirits back to your position
-		Can only use one Crux Card at a time
-		75 second total cooldown
-		[c/99D4FF:'Righteous warriors wielding a wide variety of holy weaponry.]
-		[c/99D4FF:From swords to hammers to staves to crossbows, there is no]
-		[c/99D4FF:shortage of skill with these men.']
-		''' */
+		使用时消耗{0}个[i:Redemption/LostSoul]迷失灵魂
+		召唤3名安格隆圣殿骑士的灵魂
+		右键可使这些灵魂回到你的位置
+		同时只能使用一张魂符
+		75秒总冷却时间
+		[c/99D4FF:“正义的战士，手持种类繁多的神圣武器。]
+		[c/99D4FF:从剑、战锤、法杖到弩，]
+		[c/99D4FF:这些人的武艺毫不匮乏。”]
+		'''
 }
 
 SpiritLinkedBauble: {
 	// DisplayName: Spirit-Linked Bauble
-	/* Tooltip:
+	Tooltip:
 		'''
-		Left-click in the right spot to break it
-		Can only be broken on the surface
-		''' */
+		在正确的位置左键点击即可将其打破
+		只能在地表打破
+		'''
 	// PlaceLineTooClose: The spirit inside tells you to back away from the Command Tent...
 	// PlaceLineInSight: The spirit inside tells you to get away from the templars' sight...
 	// PlaceLineTooFar: The spirit inside tells you to get closer to the Command Tent...
@@ -11805,21 +11801,21 @@ SpiritLinkedBauble: {
 
 TemplarBattlePlans: {
 	// DisplayName: Eymen's Battle Plans
-	// Tooltip: Noza would love to have these
+	Tooltip: 诺扎一定会很想得到这些
 }
 
 BastionCasinoBox: {
 	DisplayName: 音乐盒（要塞赌场）
-	// Tooltip: MaestroVGM - Devil's Den
+	Tooltip: MaestroVGM - Devil's Den（恶魔巢穴）
 }
 
 Tanto: {
 	DisplayName: 短刀
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to prepare a lunging slice
-		Damage and spirit extraction is doubled on backstabs
-		''' */
+		按住左键，蓄力准备一记突刺斩击
+		背刺时，伤害与灵魂提取量翻倍
+		'''
 }
 
 WarImpBanner: {
@@ -11848,14 +11844,14 @@ SilverwoodHamaxe: {
 }
 
 JungleTotem: {
-	DisplayName: 亡者牌匾
-	/* Tooltip:
+	DisplayName: 死亡牌匾
+	Tooltip:
 		'''
-		Effects from gaining Spirit Levels will also occur from losing Spirit Levels
-		8% increased {0} elemental damage
-		8% increased {1} elemental damage
-		'A sculpture depicting an ancient God of the Dead'
-		''' */
+		获得灵魂等级时的效果，在失去灵魂等级时也会触发
+		增加8%{0}元素伤害
+		增加8%{1}元素伤害
+		“一尊描绘古代死亡之神的雕塑”
+		'''
 }
 
 JungleStatuette: {
@@ -11870,12 +11866,12 @@ GuiltyGutter: {
 
 WallReplacer: {
 	// DisplayName: Wall Replacer
-	/* Tooltip:
+	Tooltip:
 		'''
-		Replaces wall at cursor with the first wall item in your inventory
-		(Nearest wall item to the top)
-		If you have no walls, it will delete walls instead
-		''' */
+		用物品栏中最靠前的墙壁物品替换光标处的墙
+		（最靠近物品栏顶部的墙壁物品）
+		若你没有墙壁物品，则会改为删除墙
+		'''
 }
 
 SlateBigBrickWall: {
@@ -11884,135 +11880,135 @@ SlateBigBrickWall: {
 }
 
 SpiritBanjo: {
-	// DisplayName: Soulful Banjo
-	/* Tooltip:
+	DisplayName: 灵魂班卓琴
+	Tooltip:
 		'''
-		Your crux spirits will be accompanied by a spirit of Joe
-		Joe will play inspiring tunes that grant nearby spirits random buffs
-		Effects of the buff include:
-		- 15% increased [c/FF7F7F:damage], [c/7F92FF:defense], or [c/A0A0A0:damage reduction]
-		- +300 increased [c/A5FF7F:life regen]
-		- 50% increased [c/7FFFFF:movement speed]
-		''' */
+		你的魂符灵魂将有一名乔的灵魂相伴
+		乔会演奏激昂的乐曲，为附近的灵魂提供随机增益
+		增益效果包括：
+		- 增加15%[c/FF7F7F:伤害]、[c/7F92FF:防御值]或[c/A0A0A0:伤害减免]
+		- 增加300点[c/A5FF7F:生命回复]
+		- 增加50%[c/7FFFFF:移动速度]
+		'''
 }
 
 ShadowflameWickerMan: {
 	DisplayName: 柳条女巫
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fires flaming souls from behind the user that rebound towards the cursor
-		Inherits every effect of Wicker Man
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: Flaming soul pierces through blocks
-	// SpiritLevel3: Static flame chases down nearby enemy
-	// SpiritLevel4: Flaming soul has higher velocity
-	// SpiritLevel5: Homing radius and speed of static flame increased
+		从你身后发射燃烧的灵魂射向光标
+		继承柳条人的所有效果
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel2: 燃烧的灵魂可穿透物块
+	SpiritLevel3: 静滞火焰会追击附近的敌人
+	SpiritLevel4: 燃烧的灵魂飞行速度提高
+	SpiritLevel5: 静滞火焰的追踪范围与速度提高
 }
 
 Lavagna: {
-	// DisplayName: Lavagna
-	/* Tooltip:
+	DisplayName: 拉瓦尼亚
+	Tooltip:
 		'''
-		Summons a tiny volcano golem to light your way!
-		'Noza's ultimate weapon'
-		''' */
+		召唤一个迷你火山魔像为你照亮前路！
+		“诺扎的终极武器”
+		'''
 }
 
 PlagueSurgeonHood: {
 	DisplayName: 疫医兜帽
-	/* Tooltip:
+	Tooltip:
 		'''
-		6% increased ritual damage
-		4% increased ritual critical strike chance
-		''' */
+		增加6%仪式伤害
+		增加4%仪式暴击率
+		'''
 }
 
 PlagueSurgeonVest: {
 	DisplayName: 疫医背心
-	/* Tooltip:
+	Tooltip:
 		'''
-		6% increased ritual damage
-		6% increased ritual critical strike chance
-		''' */
+		增加6%仪式伤害
+		增加6%仪式暴击率
+		'''
 }
 
 PlagueSurgeonLeggings: {
 	DisplayName: 疫医护腿
-	/* Tooltip:
+	Tooltip:
 		'''
-		6% increased ritual damage
-		4% increased ritual critical strike chance
-		10% increased movement speed
-		''' */
+		增加6%仪式伤害
+		增加4%仪式暴击率
+		增加10%移动速度
+		'''
 }
 
 FlockLegs: {
 	DisplayName: 牧羊人护腿
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases your max number of minions by 2
-		Increases summon damage by 25%
-		30% increased movement speed
-		''' */
+		增加2个仆从栏位
+		增加25%召唤伤害
+		增加30%移动速度
+		'''
 }
 
 FlockHead: {
 	DisplayName: 牧羊人之角
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases summon damage by 20%
-		Increases whip range and speed by 30%
-		''' */
+		增加20%召唤伤害
+		增加30%鞭击距离与速度
+		'''
 }
 
 FlockHead2: {
 	DisplayName: 牧羊人之冠
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases your max number of minions by 2
-		Increases summon damage by 25%
-		''' */
+		增加2个仆从栏位
+		增加25%召唤伤害
+		'''
 }
 
 FlockBody: {
 	DisplayName: 牧羊人斗篷
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases your max number of minions by 2
-		Increases your max number of sentries by 1
-		Increases summon damage by 30%
-		''' */
+		增加2个仆从栏位
+		增加1哨兵数量上限
+		增加30%召唤伤害
+		'''
 }
 
 BalancedBlades: {
 	DisplayName: 均衡双刃
-	/* Tooltip:
+	Tooltip:
 		'''
-		Swings a {0} and {1} blade
-		One blade produces more spirits if you hit an enemy with the other
-		''' */
+		挥舞{0}与{1}双刃
+		若用其中一刃击中敌人，另一刃会产生更多灵魂
+		'''
 }
 
 VenomousFangs: {
 	DisplayName: 毒牙
-	// Tooltip: Right-click to increase your Spirit Level by 1 at the cost of inflicting yourself with venom
+	Tooltip: 右键提升1级灵魂等级，但会给自己施加酸性毒液
 }
 
 KeepAnvil: {
 	DisplayName: 远古主堡铁砧
-	// Tooltip: Used to craft items from evergold bars
+	Tooltip: 用于用亘金锭制作物品
 }
 
 ClockworkInfusionStaff: {
 	DisplayName: 发条注魔法杖
-	/* Tooltip:
+	Tooltip:
 		'''
-		Builds clockwork beetles that come to life with an offering of mana
-		The beetles will charge into enemies and stick to them with their mandibles
-		Inflicts Broken Armor, piercing through Guard Points
-		They will explode after a brief moment
-		''' */
+		制造发条甲虫，献上魔力即可使其活化
+		甲虫会冲向敌人，并用大颚死死咬住它们
+		施加破损盔甲，并穿透格挡值
+		片刻之后它们将会爆炸
+		'''
 }
 
 AncientSmelteryUnsafe: {
@@ -12042,21 +12038,21 @@ ReversedCrown: {
 
 DylithBox1: {
 	DisplayName: 音乐盒（愚者）
-	// Tooltip: musicman - Forgotten Gold
+	Tooltip: musicman - Forgotten Gold（遗忘的黄金）
 }
 
 DylithBox2: {
 	DisplayName: 音乐盒（埃庇多特的守护者）
-	// Tooltip: musicman - Heart of Epidotra
+	Tooltip: musicman - Heart of Epidotra（埃庇多特之心）
 }
 
 PocketClock: {
-	// DisplayName: Pocket Clock
-	/* Tooltip:
+	DisplayName: 怀钟
+	Tooltip:
 		'''
-		Lights you up with a timely aura
-		'It's time.'
-		''' */
+		以恰合时宜的光环照亮你
+		“时间到了。”
+		'''
 }
 
 FoolTrophy: {
@@ -12066,29 +12062,29 @@ FoolTrophy: {
 
 GarethsTome: {
 	DisplayName: 加雷斯之手
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$Mods.Redemption.GenericTooltips.AuraSentry}
-		Summons a holy aura at cursor position
-		All allies in the aura will recieve healing at the cost of reducing their damage by 50%
-		Healing rate scales with the caster's {0} elemental damage and resistance
-		Right-click to disable the sentry
-		''' */
+		在光标位置召唤一个神圣光环
+		光环内所有盟友会获得治疗，但造成的伤害降低50%
+		治疗量取决于施法者的{0}元素伤害与抗性
+		右键取消哨兵
+		'''
 }
 
 RikisTome: {
-	// DisplayName: Riki's Arcane Barrier
-	/* Tooltip:
+	DisplayName: 利基的奥术屏障
+	Tooltip:
 		'''
-		Hold left-click to maintain an unbreakable arcane shield, draining mana
-		The shield protects the user from most incoming projectiles and faces the cursor's direction
-		30% increased {0} elemental resistance while the shield is out
-		''' */
+		长按左键维持一面坚不可摧的奥术护盾，期间持续消耗魔力
+		护盾会朝光标方向展开，保护使用者免受大多数来袭弹幕的伤害
+		护盾存在期间增加30%{0}元素抗性
+		'''
 }
 
 SpaceMechRadar: {
 	DisplayName: 轨道装载雷达
-	// Tooltip: Calls an Orbital Loader Mk.II to your location
+	Tooltip: 召来一台轨道装载机Mk.II至你的位置
 }
 
 EymenRelic: {
@@ -12103,22 +12099,22 @@ NozaRelic: {
 
 SeabreezeStaff: {
 	DisplayName: 海风法杖
-	/* Tooltip:
+	Tooltip:
 		'''
-		Casts gusts of wind
-		Casts a seabreeze gust every 3 consecutive shots, gaining {0} damage
-		Seabreeze gusts cause water to spout from under grounded enemies
-		''' */
+		释放阵阵狂风
+		每连续射击3次释放一道海风，造成{0}伤害
+		海风会使地面上的敌人脚下喷出水柱
+		'''
 }
 
 BeetleBirdBanner: {
-	// DisplayName: Doci Longstrider Banner
-	// Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.BeetleBird.DisplayName}"
+	DisplayName: 长腿多希旗
+	Tooltip: "{$CommonItemTooltip.BannerBonus}{$Mods.Redemption.NPCs.BeetleBird.DisplayName}"
 }
 
 CragfishItem: {
-	// DisplayName: Cragfish
-	// Tooltip: ""
+	DisplayName: 岩石鱼
+	Tooltip: ""
 }
 
 EvergoldBugItem: {
@@ -12132,7 +12128,7 @@ FoolRelic: {
 }
 
 EvilCragfishItem: {
-	// DisplayName: Blood Cragfish
+	DisplayName: 血岩石鱼
 	// Tooltip: ""
 }
 
@@ -12153,21 +12149,21 @@ NozaTrophy: {
 
 CrystalMagnolia: {
 	DisplayName: 水晶玉兰
-	/* Tooltip:
+	Tooltip:
 		'''
-		Permanently increases maximum mana by 100
-		Can only be used if the max amount of mana crystals has been consumed
-		''' */
+		永久增加100点最大魔力值
+		只有在已使用最大数量的魔力水晶后才能使用
+		'''
 }
 
 EymenBox: {
 	DisplayName: 音乐盒（埃蒙）
-	// Tooltip: MaestroVGM - Divine Retribution
+	Tooltip: MaestroVGM - Divine Retribution（神罚）
 }
 
 NozaBox: {
 	DisplayName: 音乐盒（诺扎）
-	// Tooltip: Yuri O - Cage Match
+	Tooltip: Yuri O - Cage Match（困兽之斗）
 }
 
 SilverwoodAcorn: {
@@ -12222,27 +12218,27 @@ BastionLever: {
 
 BeyondSteelBox: {
 	DisplayName: 音乐盒（弑君者过载阶段）
-	// Tooltip: MaestroVGM - Beyond Steel
+	Tooltip: MaestroVGM - Beyond Steel（超越钢铁）
 }
 
 DemonMuralBox: {
 	// DisplayName: Music Box (Demon Mural)
-	// Tooltip: musicman - Something on the wall...
+	Tooltip: musicman - Something on the wall...（墙上的东西……）
 }
 
 HandymanBox: {
 	// DisplayName: Music Box (Soulless Chase)
-	// Tooltip: Sea of Aland - Horns
+	Tooltip: Sea of Aland - Horns（号角）
 }
 
 ShadowForestBox: {
 	// DisplayName: Music Box (Shadow Forest)
-	// Tooltip: boredguy9 - Last Light
+	Tooltip: boredguy9 - Last Light（最后的余光）
 }
 
 TemplarAmbushBox: {
 	// DisplayName: Music Box (Templar Ambush)
-	// Tooltip: musicman - Onslaught
+	Tooltip: musicman - Onslaught（猛攻）
 }
 
 DemonForgeTent: {
@@ -12272,17 +12268,17 @@ MoltenGolemPlush: {
 
 CursedStake: {
 	DisplayName: 诅咒尖锥与木槌
-	/* Tooltip:
+	Tooltip:
 		'''
-		Tosses a short ranged stake that sticks into the enemy
-		While stuck, attacking will throw the mallet
-		Hitting a staked enemy with the mallet deals extra damage and grants extra spirits
-		''' */
+		投出一枚短程尖锥，钉入敌人体内
+		尖锥钉住敌人期间，攻击会投出木槌
+		用木槌击中被钉住的敌人会造成额外伤害并产生更多灵魂
+		'''
 }
 
 AncientTrepinine: {
 	DisplayName: 远古穿颅匕
-	// Tooltip: Right-clicking drains 1 Spirit Level to self-trepanate, releasing homing spirits
+	Tooltip: 右键点击消耗1级灵魂等级，对自身施行颅钻术，释放追踪灵魂
 }
 
 CinderChurchPamphlet: {
@@ -12311,21 +12307,21 @@ EymenPortrait: {
 }
 
 BuzzsawRail: {
-	// DisplayName: Buzzsaw Rail
-	/* Tooltip:
+	DisplayName: 圆锯轨道
+	Tooltip:
 		'''
-		Can be hammered into an origin rail that spawns a buzzsaw
-		Triggering a wire through an origin rail will reset the buzzsaw's position
-		''' */
+		可用锤子敲起点轨道，生成一把圆锯
+		让电线触发起点轨道会重置圆锯的位置
+		'''
 }
 
 UndownerDialogue: {
 	DisplayName: 对话取消器
-	/* Tooltip:
+	Tooltip:
 		'''
-		Resets all dialogue-related data
-		Non-consumable
-		''' */
+		重置所有与对话相关的数据
+		不可消耗
+		'''
 }
 
 SkivixAnatomyPainting: {
@@ -12335,11 +12331,11 @@ SkivixAnatomyPainting: {
 
 PocketOpus: {
 	DisplayName: 口袋巨著
-	/* Tooltip:
+	Tooltip:
 		'''
-		Casts homing lightmass
-		The spell is strengthened by your good morality
-		''' */
+		释放追踪光雨
+		你的善行会强化此法术
+		'''
 }
 
 PocketOpusPlaceable: {
@@ -12383,7 +12379,7 @@ DemonDealerSkirt: {
 }
 
 TemplarTabard: {
-	// DisplayName: Templar Tabard
+	DisplayName: 圣殿骑士罩袍
 	// Tooltip: ""
 }
 
@@ -12404,16 +12400,16 @@ ChlorophyteDagger: {
 
 BranchOfRauni: {
 	DisplayName: 劳尼的树枝
-	/* Tooltip:
+	Tooltip:
 		'''
-		Casts a large amount of branches and acorns to float above the user
-		Release left-click to launch them at cursor point
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel4: Increased casting speed
-	// SpiritLevel5: The branches split into two pieces
-	// SpiritLevel6: The acorn bursts into creeping branches
-	// SpiritLevel7: The split branches chase damaged enemies
+		释放大量树枝与橡子悬浮在你上方
+		松开左键将其射向光标位置
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel4: 释放速度提高
+	SpiritLevel5: 树枝分裂成两截
+	SpiritLevel6: 橡子爆裂为蔓延的树枝
+	SpiritLevel7: 分裂后的树枝会追击受伤的敌人
 }
 
 AsherStatue: {
@@ -12423,25 +12419,25 @@ AsherStatue: {
 
 GroundcherrySeeds: {
 	DisplayName: 灯笼果种子
-	// Tooltip: Summons a ridable Doci Longstrider
+	Tooltip: 召唤一只可骑乘的长腿多希
 }
 
 HikariteSpiritWeapon: {
 	DisplayName: 天堂穿裂枪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Throw a heavenly spear that can stick into enemies
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel4: The spear inflicts Incandescence
-	// SpiritLevel5: The spear damages an extra time before dissipating
-	// SpiritLevel6: Last hit of the stuck spear turns into piercing light
-	// SpiritLevel7: The spear conjures {0} copies
+		投出一支可钉入敌人的天堂之枪
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel4: 长枪施加白炽减益
+	SpiritLevel5: 长枪在消散前会额外造成一次伤害
+	SpiritLevel6: 钉入的长枪最后一击会转化为穿透之光
+	SpiritLevel7: 长枪会召唤 {0} 个复制体
 }
 
 StitchedRags: {
 	DisplayName: 缝补破布
-	// Tooltip: "'A common offering to passing vagrants to keep them warm on their endless pilgrimage'"
+	Tooltip: “一份常见的施舍，送给路过的流浪者，让他们在无尽的朝圣途中保持温暖”
 }
 
 ClayStatuette: {
@@ -12475,7 +12471,7 @@ BalvathSash: {
 }
 
 BalvathSash2: {
-	// DisplayName: Balvath Sash (Red)
+	DisplayName: 巴尔瓦兹饰带（红）
 	// Tooltip: ""
 }
 
@@ -12485,7 +12481,7 @@ BalvathTunic: {
 }
 
 BalvathTunic2: {
-	// DisplayName: Balvath Tunic (Red)
+	DisplayName: 巴尔瓦兹束腰外衣（红）
 	// Tooltip: ""
 }
 
@@ -12495,7 +12491,7 @@ BalvathWraps: {
 }
 
 BalvathWraps2: {
-	// DisplayName: Balvath Wraps (Red)
+	DisplayName: 巴尔瓦兹裹布（红）
 	// Tooltip: ""
 }
 
@@ -12506,7 +12502,7 @@ SilverwoodBasket: {
 
 EvergoldenFishingRod: {
 	DisplayName: 亘金鱼竿
-	// Tooltip: Allows fishing in lava
+	Tooltip: 可以在熔岩中钓鱼
 }
 
 FisherAutomaton: {
@@ -12516,12 +12512,12 @@ FisherAutomaton: {
 
 VagrantsLantern: {
 	DisplayName: 游荡者灯笼
-	/* Tooltip:
+	Tooltip:
 		'''
-		Can be held
-		Summons a lantern that radiates warm light
-		Grants immunity to Chilled and Vagrant Spirits
-		''' */
+		可以手持
+		召唤一盏散发温暖光芒的灯笼
+		免疫寒冷与游荡灵魂
+		'''
 }
 
 AncientAlloyBrickWall: {
@@ -12551,21 +12547,21 @@ GildedSlateBrickWall: {
 
 Stethoscope: {
 	DisplayName: 听诊器
-	// Tooltip: Displays life regeneration per second
+	Tooltip: 显示每秒生命回复量
 }
 
 OuijaBoard: {
 	DisplayName: 通灵板
-	/* Tooltip:
+	Tooltip:
 		'''
-		Raises wandering spirits from below that roam near the cursor
-		Spirits tend to tease nearby target
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel3: Enrages when your Spirit Level decreases
-	// SpiritLevel4: Raises extra spirits that roam around the player
-	// SpiritLevel5: The spirits explode into a pulse on death
-	// SpiritLevel6: The spirits enrage before they expire; Increased pulse range
+		从下方唤起游荡灵魂，在光标附近徘徊
+		灵魂会戏弄附近的目标
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel3: 当你的灵魂等级下降时进入狂暴状态
+	SpiritLevel4: 唤起额外的灵魂，在玩家周围游荡
+	SpiritLevel5: 灵魂死亡时会爆裂并释放一道脉冲
+	SpiritLevel6: 灵魂在消散前会狂暴；脉冲范围扩大
 }
 
 CinderWitnessBanner: {
@@ -12585,7 +12581,7 @@ AshWoodBarrel: {
 
 BastionAnvil: {
 	DisplayName: 要塞铁砧
-	// Tooltip: Functions as a normal anvil
+	Tooltip: 功能与普通铁砧相同
 }
 
 AshWoodBarrelWide: {
@@ -12595,11 +12591,11 @@ AshWoodBarrelWide: {
 
 SewingMachine: {
 	DisplayName: 缝纫机
-	// Tooltip: Used for crafting cloth
+	Tooltip: 用于制作布料
 }
 
 CasinoChandelier: {
-	// DisplayName: Casino Chandelier
+	DisplayName: 赌场大吊灯
 	// Tooltip: ""
 }
 
@@ -12610,7 +12606,7 @@ DemonVIPHat: {
 
 UndownerGG: {
 	DisplayName: 黄金大门关闭器
-	// Tooltip: Resets Templar/Bastion content and Golden Gateway
+	Tooltip: 重置圣殿骑士/主堡内容与黄金大门
 }
 
 EymenGrave: {
@@ -12620,62 +12616,62 @@ EymenGrave: {
 
 HeavensCore: {
 	DisplayName: 天堂核心
-	// Tooltip: Causes the sky to glisten with Hikarite
+	Tooltip: 让天空闪耀着璨钢的光辉
 }
 
 HikaritePickaxe: {
 	DisplayName: 璨钢镐斧
-	// Tooltip: Can mine Hikarite
+	Tooltip: 可以开采璨钢
 }
 
 BloodBand: {
 	DisplayName: 血束带
-	/* Tooltip:
+	Tooltip:
 		'''
-		Slowly regenerates life
-		Taking damage boosts life regeneration
-		Causes every 5th hit taken to fill your Spirit Gauge fully
-		8% increased {0} elemental resistance
-		''' */
+		缓慢回复生命
+		受到伤害会提升生命回复
+		每受到第5次攻击时，灵魂值会直接充满
+		增加8%{0}元素抗性
+		'''
 }
 
 VampiresCross: {
 	DisplayName: 吸血鬼十字
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases length of invincibility after taking damage
-		Causes every 5th hit taken to fill your Spirit Gauge fully and heal 50 life
-		5% increased {1} elemental damage
-		12% increased {0} elemental resistance
-		''' */
+		延长受击后的无敌时间
+		每受到第5次攻击时，灵魂值会充满并恢复50点生命
+		增加5%{1}元素伤害
+		增加12%{0}元素抗性
+		'''
 }
 
 BleedingSun: {
 	DisplayName: 泣血之阳
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to conjure a tiny bleeding sun and charge it up, draining mana
-		Release once charged enough to launch at cursor position
-		'For the seekers of absolution, I will set the stage'
-		''' */
+		长按左键召唤一颗微小的泣血之阳并为其充能，期间持续消耗魔力
+		充能完毕后松开，将其射向光标位置
+		“为了那些寻求赦免之人，我将搭好舞台。”
+		'''
 }
 
 JudgementCross: {
 	DisplayName: 审判十字
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fires 4 lasers from the heavens that converge at cursor point
-		Damage is scaled by their convergence
-		''' */
+		从天空发射4道激光，在光标位置汇聚
+		伤害随激光的汇聚程度提高
+		'''
 }
 
 SickeningSlugStaff: {
 	DisplayName: 致病蛞蝓法杖
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons Rul'gon Parasites that feast their way into organic enemies
-		Penetrates through enemy defense while inside
-		''' */
+		召唤鲁尔冈寄生虫，钻入有机敌人体内饱餐
+		在敌人体内时会穿透其防御
+		'''
 }
 
 SlayerShipModel: {
@@ -12685,40 +12681,40 @@ SlayerShipModel: {
 
 CinderGazerStaff: {
 	DisplayName: 余烬合唱团法杖
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a small Cinder Witness to fight for you
-		Each witness uses 2 minion slots
-		''' */
+		召唤一个小型余烬见证者为你作战
+		每个见证者占用2个仆从栏位
+		'''
 }
 
 CinderGazerStaff_Anrthre: {
 	DisplayName: 余烬合唱团法杖（重型共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a small Cinder Witness to fight for you
-		Each witness uses 2 minion slots
-		[c/FFD09C:Heavy Attunement: Explosive fireballs; Witnesses will stay close]
-		''' */
+		召唤一个小型余烬见证者为你作战
+		每个见证者占用2个仆从栏位
+		[c/FFD09C:重型共鸣：爆裂火球；见证者会保持靠近]
+		'''
 }
 
 CinderGazerStaff_DemonSpirit: {
 	DisplayName: 余烬合唱团法杖（灵魂共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.Sentry}
-		Summons a small Cinder Witness to fight for you
-		[c/FFD09C:Spirit Attunement: Homing fireballs; Witnesses are now stationary sentries]
-		''' */
+		召唤一个小型余烬见证者为你作战
+		[c/FFD09C:灵魂共鸣：追踪火球；见证者变为固定哨兵]
+		'''
 }
 
 CinderGazerStaff_Yapper: {
 	DisplayName: 余烬合唱团法杖（轻型共鸣）
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a small Cinder Witness to fight for you
-		[c/FFD09C:Light Attunement: Charges at targets physically; Capable of critically striking]
-		''' */
+		召唤一个小型余烬见证者为你作战
+		[c/FFD09C:轻型共鸣：直接冲撞目标；可以暴击]
+		'''
 }
 
 DragonTooth: {
@@ -12728,7 +12724,7 @@ DragonTooth: {
 
 PureIronParryingDagger: {
 	DisplayName: 钢铁联邦格挡匕首
-	// Tooltip: Right-click to parry a physical hit
+	Tooltip: 右键格挡一次物理攻击
 }
 
 GiantGoldenChandelier: {
@@ -12738,47 +12734,47 @@ GiantGoldenChandelier: {
 
 TemplarSandwich: {
 	DisplayName: 圣殿骑士三明治
-	/* Tooltip:
+	Tooltip:
 		'''
-		Give to the friendly NPCs that requested the order
-		Grants improvements to all stats, life regen, and reduced shop prices if prepared well
-		''' */
+		交给订购了这份餐点的友好NPC
+		若制作得当，可提升所有属性与生命回复，并降低商店价格
+		'''
 }
 
 TemplarSalad: {
 	DisplayName: 圣殿骑士沙拉
-	/* Tooltip:
+	Tooltip:
 		'''
-		Give to the friendly NPCs that requested the order
-		Grants improvements to all stats, life regen, and reduced shop prices if prepared well
-		''' */
+		交给订购了这份餐点的友好NPC
+		若制作得当，可提升所有属性与生命回复，并降低商店价格
+		'''
 }
 
 TemplarStew: {
 	DisplayName: 圣殿骑士炖菜
-	/* Tooltip:
+	Tooltip:
 		'''
-		Give to the friendly NPCs that requested the order
-		Grants improvements to all stats, life regen, and reduced shop prices if prepared well
-		''' */
+		交给订购了这份餐点的友好NPC
+		若制作得当，可提升所有属性与生命回复，并降低商店价格
+		'''
 }
 
 CrystalSkull: {
 	DisplayName: 水晶头骨
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fires psychic beams at nearby enemies
-		Psychic orbs appear from slain enemies
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel2: Increased radius
-	// SpiritLevel3: Beams will pass through blocks
-	// SpiritLevel4: Psychic orbs now appear on hit, draining Spirit Gauge marginally
+		向附近敌人发射灵能光束
+		被击杀的敌人会掉落灵能球
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel2: 范围扩大
+	SpiritLevel3: 光束可穿透物块
+	SpiritLevel4: 现在命中时也会生成灵能球，并略微消耗灵魂槽
 }
 
 ScarletEye: {
 	DisplayName: 猩红之眼
-	// Tooltip: "'Something stirs beyond the bedrock...'"
+	Tooltip: “基岩之下，有什么东西正在蠢动……”
 }
 
 BloodBeckonerTileItem: {
@@ -12798,51 +12794,51 @@ InfectedEye: {
 
 BloodBeckoner: {
 	DisplayName: 血红招灾者
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons something giant...
-		Uses 9 minion slots
-		There is only one.
-		''' */
+		召唤某个巨大的存在……
+		占用9个仆从栏位
+		只有一个。
+		'''
 }
 
 BloodthirstyDagger: {
 	DisplayName: 渴血刃
-	/* Tooltip:
+	Tooltip:
 		'''
-		Sacrificial knives gain life-steal
-		Healing is based on the target's own damage
-		50% decreased damage to sacrificial knives
-		''' */
+		献祭匕首获得吸血效果
+		治疗量取决于目标自身的伤害
+		献祭匕首伤害降低50%
+		'''
 }
 
 SpiritualRemedy: {
 	DisplayName: 灵魂良药
-	// Tooltip: Collecting spirit restores life
+	Tooltip: 收集灵魂时会恢复生命
 }
 
 SoulSucker: {
 	DisplayName: 吸魂器-5000
-	// Tooltip: Vacuums spirit and souls over a long distance
+	Tooltip: 远距离吸取灵与灵魂
 }
 
 SolidSoulPotion: {
 	DisplayName: 钢铁意志药水
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increase defense by 12 upon your Spirit Level increasing
-		10 second boost duration
-		''' */
+		灵魂等级提升时，增加12点防御值
+		增益持续10秒
+		'''
 }
 
 SpectralBond: {
 	DisplayName: 幽魂纽带
-	// Tooltip: Increases defense and ritual critical strike chance based on your current Spirit Level
-	/* SpecialTooltip:
+	Tooltip: 根据你当前的灵魂等级提高防御值与仪式暴击率
+	SpecialTooltip:
 		'''
-		[c/D2BCFF:{0}] defense
-		[c/D2BCFF:{1}%] increased ritual critical strike chance
-		''' */
+		[c/D2BCFF:{0}] 防御值
+		[c/D2BCFF:{1}%] 增加仪式暴击率
+		'''
 }
 
 ShadeTempleBigWall: {
@@ -12861,13 +12857,13 @@ CloakedDuelistHood: {
 }
 
 CinderShiv: {
-	DisplayName: 余烬剃刀
-	/* Tooltip:
+	DisplayName: 余烬短刃
+	Tooltip:
 		'''
-		Throw a shiv that arcs towards your cursor, leaving embers in its wake
-		Control of the shiv is lost once it crosses your cursor
-		Increases damage of the shiv the longer it is controlled
-		''' */
+		掷出一把朝光标弧形飞行的短刃，沿途留下余烬
+		短刃越过光标后便不再受控
+		操控时间越长，短刃伤害越高
+		'''
 }
 
 AncientGoldGrassSeeds: {
@@ -12877,62 +12873,62 @@ AncientGoldGrassSeeds: {
 
 BannerDelta2: {
 	DisplayName: 主堡旗（德尔塔，绿）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 BannerFool2: {
 	DisplayName: 主堡旗（迪利斯，绿）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 BannerForge2: {
 	DisplayName: 主堡旗（锻造，绿）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 BannerSword2: {
 	DisplayName: 主堡旗（剑，绿）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 BannerTattered2: {
 	DisplayName: 残破的主堡旗（绿）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 SmallKeepBanner2: {
 	DisplayName: 小型主堡旗（绿）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 BannerDelta3: {
 	DisplayName: 主堡旗（德尔塔，蓝）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 BannerFool3: {
 	DisplayName: 主堡旗（迪利斯，蓝）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 BannerForge3: {
 	DisplayName: 主堡旗（锻造，蓝）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 BannerSword3: {
 	DisplayName: 主堡旗（剑，蓝）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 BannerTattered3: {
 	DisplayName: 残破的主堡旗（蓝）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 SmallKeepBanner3: {
 	DisplayName: 小型主堡旗（蓝）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 SilverwoodFence: {
@@ -12947,43 +12943,43 @@ TwistedSilverwoodFence: {
 
 RegalCarpet: {
 	DisplayName: 皇家地毯
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 RegalCarpetBlue: {
 	DisplayName: 皇家地毯（蓝）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 RegalCarpetGreen: {
 	DisplayName: 皇家地毯（绿）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 Sesshoseki: {
 	DisplayName: 杀生石
-	/* Tooltip:
+	Tooltip:
 		'''
-		Ignites an arcane ember on cursor position that inflicts Fox Fire
-		Successful hits empower the following explosion on release
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel3: Explosion causes fiery flames based on the number of embers landed
-	// SpiritLevel4: Explosion causes a flame wall, with duration based on the number of embers landed
-	// SpiritLevel5: Increased explosion radius
-	// SpiritLevel6: Instantly causes fully empowered explosions, draining extra Spirit
+		在光标位置点燃奥术余烬，施加狐火
+		成功命中会强化松开时引发的爆炸
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel3: 爆炸会依据命中的余烬数量产生烈焰
+	SpiritLevel4: 爆炸会形成火墙，持续时间取决于命中的余烬数量
+	SpiritLevel5: 爆炸范围扩大
+	SpiritLevel6: 立即引发完全强化的爆炸，但额外消耗灵魂值
 }
 
 SmolderingCenser: {
 	DisplayName: 熏烟香炉
-	/* Tooltip:
+	Tooltip:
 		'''
-		Conjures divine orbs from the censer, consuming spirits as a fuel
-		Strike enemies with daggers to build Spirit Level
-		''' */
-	// SpiritLevel5: The orb can penetrate twice but weakens afterwards
-	// SpiritLevel6: Weakened orbs roam nearby the target. Divine wrath arrives on enemies when more than 10 orbs are present
-	// SpiritLevel7: Doubled conjuring speed of divine orbs, draining extra Spirit
+		从香炉中召唤神圣法球，以灵魂为燃料
+		用匕首攻击敌人以积攒灵魂等级
+		'''
+	SpiritLevel5: 法球可穿透2次，但随后会弱化
+	SpiritLevel6: 弱化后的法球会在目标附近游荡。当场上存在超过10枚法球时，将对敌人降下神圣之怒
+	SpiritLevel7: 召唤神圣法球的速度翻倍，但额外消耗灵魂
 }
 
 AncientStatue_Angel: {
@@ -12993,17 +12989,17 @@ AncientStatue_Angel: {
 
 RegalBanner: {
 	DisplayName: 皇家旗
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 RegalBannerBlue: {
 	DisplayName: 皇家旗（蓝）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 RegalBannerGreen: {
 	DisplayName: 皇家旗（绿）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 LostSoulBottle: {
@@ -13018,11 +13014,11 @@ WeirdBloomPainting: {
 
 CogRail: {
 	DisplayName: 齿轮轨道
-	/* Tooltip:
+	Tooltip:
 		'''
-		Can be hammered into an origin rail that spawns a cog
-		Triggering a wire through an origin rail will reset the cog's position
-		''' */
+		可用锤子敲成起点轨道，生成一枚齿轮
+		让电线触发起点轨道会重置齿轮的位置
+		'''
 }
 
 AncientFlowerSeeds: {
@@ -13037,39 +13033,39 @@ TallAncientGrassSeeds: {
 
 SoullessKeeperBox: {
 	DisplayName: 音乐盒（失魂守夜人）
-	// Tooltip: Yuri O - Crushing Silence
+	Tooltip: Yuri O - Crushing Silence（碾碎寂静）
 }
 
 EpidotraMusicBox: {
-	DisplayName: 音乐盒(埃庇多特)
+	DisplayName: 音乐盒（埃庇多特）
 	Tooltip: musicman - 埃庇多特
 }
 
 LoversShrineBox: {
 	// DisplayName: Music Box (Lost Lover's Shrine)
-	// Tooltip: MaestroVGM - Lost Lover's Melody (Violin Only)
+	Tooltip: MaestroVGM - Lost Lover's Melody (Violin Only)（失落恋人的旋律（小提琴独奏））
 }
 
 LostLoversBox: {
 	// DisplayName: Music Box (Lost Lovers)
-	// Tooltip: MaestroVGM - Lost Lover's Melody
+	Tooltip: MaestroVGM - Lost Lover's Melody（失落恋人的旋律）
 }
 
 SoullessAqueductsBox: {
 	// DisplayName: Music Box (Soulless Aqueducts)
-	// Tooltip: TYESKI - ASPHYXIATION
+	Tooltip: TYESKI - ASPHYXIATION（窒息）
 }
 
 BustedZoneAccessPanel: {
-	DisplayName: 受损的实验室同行面板-0
-	// Tooltip: ""
-	/* Lore:
+	DisplayName: 受损的实验室通行面板-0
+	Tooltip: ""
+	Lore:
 		'''
-		"Oh dear, looks like that old thing's busted.
-		Conveniently, you'll need a very specific component that my brand new Prototype makes use of!
-		Just defeat the Prototype and you can fix that thing right up. Don't keep it waiting!"
-		''' */
-	// Viewer: There's a strange button and speaker attached [Hold Shift to Listen]
+		“哎呀，看来那老东西已经坏掉了。
+		巧的是，你需要一个非常特殊的组件，而我全新的原型机正好用得上它！
+		只要击败原型机，你就能把那东西修好。可别让它等太久！”
+		'''
+	Viewer: 这里有一个奇怪的按钮和扬声器，连接后[按住Shift键可收听]
 }
 
 ShadeTempleWindow: {
@@ -13089,22 +13085,22 @@ AncientStatue_BigGareth: {
 
 RegalBannerBig: {
 	DisplayName: 大型皇家旗
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 RegalBannerBigBlue: {
 	// DisplayName: Large Regal Banner (Blue)
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 RegalBannerBigGreen: {
 	DisplayName: 大型皇家旗（绿）
-	// Tooltip: Right Click while holding Shift to cycle through styles
+	Tooltip: 按住Shift并右键点击可轮换样式
 }
 
 FeatherOfLight: {
 	DisplayName: 光之羽
-	// Tooltip: The knife makes a lightspeed jump to slash the cursor position
+	Tooltip: 短刀以光速跃迁，斩击光标位置
 }
 
 HoneycombStaff: {
@@ -13174,11 +13170,11 @@ OmegaSlayerBag: {
 
 CorruptedSentryBase: {
 	DisplayName: 欧米茄哨兵支架
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.Sentry}
-		Summons a platform to place other sentries atop
-		''' */
+		召唤一个放置其他哨兵的平台
+		'''
 }
 
 HolyAllianceStatue: {
@@ -13238,26 +13234,26 @@ OmegaSlayerTrophy: {
 
 EmeraldPendant: {
 	DisplayName: 翡翠吊坠
-	/* Tooltip:
+	Tooltip:
 		'''
-		Dealing {0} elemental damage increases user's defense, up to 50
-		Charged up defense decreases by 10 on hit
-		''' */
+		造成{0}元素伤害会提高你的防御值，最多提高50点
+		蓄积的防御值在受击时减少10点
+		'''
 }
 
 OSBox: {
 	// DisplayName: Music Box (Final Omega Prototype)
-	// Tooltip: MaestroVGM - Betrayal of Steel
+	Tooltip: MaestroVGM - Betrayal of Steel（钢铁的背叛）
 }
 
 OSBox2: {
 	// DisplayName: Music Box (Final Omega Prototype 2)
-	// Tooltip: MaestroVGM - Rusted Heart
+	Tooltip: MaestroVGM - Rusted Heart（锈蚀之心）
 }
 
 OSBox3: {
 	// DisplayName: Music Box (Final Omega Prototype 3)
-	// Tooltip: TYESKI - The New Man
+	Tooltip: TYESKI - The New Man（新生之人）
 }
 
 EvergoldCrate: {
@@ -13276,25 +13272,25 @@ AkkaRoseSentry: {
 
 AncientCommanderStaff: {
 	DisplayName: 远古指挥官法杖
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.Sentry}
-		Summons a portal that shoots a barrage of arrows, daggers, and stalactites
-		''' */
+		召唤一道传送门，连射箭矢、匕首与钟乳石
+		'''
 }
 
 GaiaBoots: {
 	DisplayName: 盖亚之靴
-	/* Tooltip:
+	Tooltip:
 		'''
-		Allows flight, super fast running, and extra mobility in cobwebs and on sand
-		Flowers grow on the grass you walk on
-		Increases jump speed and allow auto-jump
-		Increases fall resistance
-		Grants immunity to Webbed
-		50% chance to ignore traps
-		10% increased {0} elemental resistance
-		''' */
+		允许飞行、极速奔跑，并在蛛网与沙地上获得额外机动性
+		你走过的草地上会长出花朵
+		提高跳跃速度并可自动跳跃
+		提高坠落抗性
+		免疫缠网
+		50%概率无视陷阱
+		增加10%{0}元素抗性
+		'''
 }
 
 SpiderBoots: {
@@ -13309,23 +13305,23 @@ SpiderBoots: {
 
 CreedRing: {
 	DisplayName: 信条之戒
-	/* Tooltip:
+	Tooltip:
 		'''
-		Consuming healing potions cause beams of light to stream down from the sky
-		The shorter total potion sickness cooldown, the more beams of light stream down
-		The beam's element and damage is relative to the user's strongest elemental resistance
-		''' */
+		饮用治疗药水时，天空会降下光束
+		药水疾病总冷却越短，降下的光束越多
+		光束的元素与伤害取决于你最高的元素抗性
+		'''
 }
 
 PotOfAshes: {
 	DisplayName: 强欲之壶
-	/* Tooltip:
+	Tooltip:
 		'''
-		Allows 2 Crux Cards to be active at once
-		Cannot summon more than one Great Spirit
-		Halves the cooldown of Crux Cards
-		Decreases your max number of minions by 3
-		''' */
+		允许同时激活2张魂符
+		无法召唤超过一位高等灵魂
+		使魂符冷却时间减半
+		你的仆从数量上限减少3
+		'''
 }
 
 EvergoldChest: {
@@ -13340,53 +13336,53 @@ EvergoldChestLocked: {
 
 EvergoldKey: {
 	DisplayName: 亘金钥匙
-	// Tooltip: Opens one Evergold Chest or Gate
+	Tooltip: 可开启一个亘金宝箱或大门
 }
 
 SkullOfBloodstone: {
 	DisplayName: 血石颅骨
-	/* Tooltip:
+	Tooltip:
 		'''
-		Deals {0} damage to every enemy in sight
-		Decreases luck by 0.5
-		''' */
+		对视野内每个敌人造成{0}伤害
+		降低0.5幸运值
+		'''
 }
 
 BeastFang: {
 	DisplayName: 巨兽獠牙
-	// Tooltip: Blood Loss from the {0} element restores 50 health to the user
+	Tooltip: "{0}元素造成的流血会为你恢复50点生命"
 }
 
 DragonheartAmulet: {
 	DisplayName: 龙心护身符
-	/* Tooltip:
+	Tooltip:
 		'''
-		10% increased {0} elemental damage
-		Increased critical strike chance equal to half of the user's bonus {0} damage
-		The user's bonus {0} damage is halved
-		''' */
+		增加10%{0}元素伤害
+		暴击率提高，数值等于你{0}元素伤害加成的一半
+		你的{0}元素伤害加成减半
+		'''
 }
 
 BewitchedFoxglove: {
 	DisplayName: 巫术毛地黄
-	/* Tooltip:
+	Tooltip:
 		'''
-		Every 4% of the user's {0} elemental damage is converted into a fairy, up to 20%
-		Each fairy assists on a successful hit, dealing {0} damage
-		The damage scales with total number of fairies
-		''' */
+		你的每4%{0}元素伤害会转化为一只仙灵，最多20%
+		每次成功命中时，每只仙灵都会协助攻击，造成{0}伤害
+		伤害随仙灵总数而提高
+		'''
 	// SpecialTooltip: "[c/D2BCFF:Fairy Count: {0}]"
 }
 
 BurningEyeRing: {
 	DisplayName: 炽目之环
-	/* Tooltip:
+	Tooltip:
 		'''
-		Marks the furthest onscreen enemy from user
-		Marked enemies take 10% more damage and create fireballs on death
-		The fireballs deals {0} and {1} elemental damage and move towards the user
-		10% increased {0} and {1} elemental damage
-		''' */
+		标记屏幕上距离你最远的敌人
+		被标记的敌人受到的伤害增加10%，死亡时生成火球
+		火球造成{0}与{1}元素伤害，并朝你飞来
+		增加10%{0}与{1}元素伤害
+		'''
 }
 
 SkeletalRemains_Zealot: {
@@ -13396,34 +13392,34 @@ SkeletalRemains_Zealot: {
 
 GoldPlatedChip: {
 	DisplayName: 镀金筹码
-	// Tooltip: "'That was so Gold!'"
+	Tooltip: “真是太金了！”
 }
 
 LuckyTalisman: {
 	DisplayName: 幸运法宝
-	// Tooltip: Permanently increases luck
+	Tooltip: 永久增加幸运值
 }
 
 IronfurAmulet: {
 	DisplayName: 铁髯护身符
-	/* Tooltip:
+	Tooltip:
 		'''
-		Every 2% of the user's {0} elemental resistance is converted into +1 defense, up to +20
-		12% increased {0} elemental resistance
-		''' */
-	// SpecialTooltip: "[c/D2BCFF:{0}] defense"
+		你的每2%{0}元素抗性会转化为+1防御值，最多+20
+		增加12%{0}元素抗性
+		'''
+	SpecialTooltip: "[c/D2BCFF:{0}] 防御值"
 }
 
 WinterhornAmulet: {
 	DisplayName: 冬角护身符
-	/* Tooltip:
+	Tooltip:
 		'''
-		8% increased {0} and {1} elemental resistance
-		Every 2% of the user's {0} elemental resistance is converted into +1 defense, up to +20
-		Every 4% of the user's {1} elemental damage is converted into a fairy, up to 20%
-		Each fairy assists on a successful hit, deals {1} damage
-		The damage scales with total number of fairies
-		''' */
+		增加8%{0}与{1}元素抗性
+		你的每2%{0}元素抗性会转化为+1防御值，最多+20
+		你的每4%{1}元素伤害会转化为一只仙女，最多20%
+		每次成功命中时，每只仙女都会协助攻击，造成{1}伤害
+		伤害随仙女总数而提高
+		'''
 }
 
 SmolderingCenserTileItem: {
@@ -13438,26 +13434,26 @@ CoolBouncerPainting: {
 
 BlessingOfAKing: {
 	// DisplayName: Blessing of a King
-	/* Tooltip:
+	Tooltip:
 		'''
-		A random Crux Card spirit will be crowned if they're in a group of 3 or more
-		Crowned spirits have 40% increased movement speed, 20% increased defense, and 10% increased damage
-		Permenantly increases {0} elemental resistance by 2%
-		''' */
+		当魂符灵魂数量达到3个或以上时，随机一位会被加冕
+		被加冕的灵魂增加40%移动速度、20%防御值与10%伤害
+		永久增加2%{0}元素抗性
+		'''
 }
 
 BlessingOfTwoLovers: {
 	// DisplayName: Blessing of Two Lovers
-	/* Tooltip:
+	Tooltip:
 		'''
-		Permanently lowers shop prices by 20% for residents who love where they live
-		Permenantly increases {0} elemental resistance by 2%
-		''' */
+		永久使喜爱自己居住环境的居民商店价格降低20%
+		永久增加2%{0}元素抗性
+		'''
 }
 
 KeepGuardianStatue: {
 	// DisplayName: Keep Guardian Statue
-	// Tooltip: "'May still be alive'"
+	Tooltip: “可能还活着”
 }
 
 RadianMask: {
@@ -13472,11 +13468,11 @@ GoldbellyFrogItem: {
 
 GoldLeafTea: {
 	DisplayName: 金叶茶
-	/* Tooltip:
+	Tooltip:
 		'''
-		Massive improvements to all stats
-		'For those who find regular tea too affordable'
-		''' */
+		所有属性显著提升
+		“献给那些嫌普通茶太便宜的人”
+		'''
 }
 
 SilverwoodShrub: {
@@ -13501,11 +13497,11 @@ BustedCyberTech: {
 
 BastionPylon: {
 	DisplayName: 要塞晶塔
-	/* Tooltip:
+	Tooltip:
 		'''
-		Teleport to another pylon
-		You can only place one per type and in the matching biome
-		''' */
+		传送到另一座晶塔
+		每种晶塔只能放置一座，且必须位于对应生物群落
+		'''
 }
 
 DocetGrubItem: {
@@ -13520,11 +13516,11 @@ DocetItem: {
 
 ScarletRib: {
 	DisplayName: 猩红缎带
-	/* Tooltip:
+	Tooltip:
 		'''
-		All {0} elemental weapons gain the {1} element
-		15% increased {1} elemental damage and resistance
-		''' */
+		所有{0}元素武器获得{1}元素
+		增加15%{1}元素伤害与抗性
+		'''
 }
 
 UglyCatPainting: {
@@ -13539,12 +13535,12 @@ UglyCatPainting2: {
 
 ClockworkSword: {
 	DisplayName: 发条剑
-	/* Tooltip:
+	Tooltip:
 		'''
-		Hold left-click to extend the blade's reach
-		Right-click to perform a parry
-		Clashing or parrying will grant the next swing greater range
-		''' */
+		按住左键，延伸刀刃的攻击距离
+		右键进行格挡
+		拼刀或格挡成功会使下一次挥击范围更大
+		'''
 }
 
 ArchclothBannerTattered: {
@@ -13554,13 +13550,13 @@ ArchclothBannerTattered: {
 
 ShadowGlare: {
 	DisplayName: 暗影怒视
-	/* Tooltip:
+	Tooltip:
 		'''
-		Slaying enemies will cause you to shoot eye beams at the nearest target
-		All {0} elemental weapons gain the {1} element
-		10% increased {1} elemental damage
-		10% increased {0} elemental resistance
-		''' */
+		击杀敌人时，你会向最近的目标准射眼部光束
+		所有{0}元素武器获得{1}元素
+		增加10%{1}元素伤害
+		增加10%{0}元素抗性
+		'''
 }
 
 SoullessAutomatonCorpse: {
@@ -13570,7 +13566,7 @@ SoullessAutomatonCorpse: {
 
 EntombedAutomatonStatue: {
 	// DisplayName: Entombed Automaton Statue
-	// Tooltip: "'May still be alive'"
+	Tooltip: “可能还活着”
 }
 
 EntombedAutomatonFigurine: {
@@ -13585,20 +13581,20 @@ InkEelItem: {
 
 TeleporterDrive: {
 	DisplayName: 传送器驱动
-	/* Tooltip:
+	Tooltip:
 		'''
-		Repairs a certain device
-		'A note on it reads - "Fate is in your hands now. No pressure."'
-		''' */
+		修复某个装置
+		“上面附着一张字条——‘命运如今掌握在你手中。别紧张。’”
+		'''
 }
 
 ChampionsHerald: {
 	DisplayName: 卫士传呼杖
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons Hikarite Champions to pierce your foes with arrows of light
-		Uses 2 minion slots
-		''' */
+		召唤璨钢卫士，以光之箭贯穿敌人
+		占用2个仆从栏位
+		'''
 }
 
 CogworkRemains: {
@@ -13608,45 +13604,45 @@ CogworkRemains: {
 
 OmegaTechPistols: {
 	DisplayName: 欧米茄双枪
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-click to toss one in the air, catching it gives a stackable fire rate boost
-		Missing the catch will cause you to only shoot one gun for 5 seconds
-		''' */
+		右键将一把枪抛向空中，接住后可获得可叠加的射速提升
+		未能接住则会在5秒内只能单枪射击
+		'''
 }
 
 HyperCleaver: {
 	DisplayName: 超级斩切刃
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-click to turn into a buzzsaw and launch yourself towards your cursor
-		Grants immunity frames while launched
-		''' */
+		右键变成圆锯，将自己射向光标位置
+		发射期间获得无敌帧
+		'''
 }
 
 SunderMaracas: {
 	DisplayName: 崩裂沙锤
-	// Tooltip: Bounces and creates fireworks on hit
+	Tooltip: 弹跳，命中时产生烟花
 }
 
 ChipLauncher: {
 	// DisplayName: Chip Launcher
-	/* Tooltip:
+	Tooltip:
 		'''
-		Uses Rune Chips for ammo
-		Increased armor penetration based on the value of chip, up to 125
-		Increased fire rate based on the value of the chip, up to 250%
-		''' */
+		以符文芯片为弹药
+		根据芯片价值提高护甲穿透，最多125
+		根据芯片价值提高射速，最多250%
+		'''
 }
 
 SuperZap: {
 	DisplayName: 超级冲击枪
-	// Tooltip: "'It might be broken'"
+	Tooltip: “它可能坏了”
 }
 
 OmegaZap: {
 	DisplayName: 欧米茄冲击枪
-	// Tooltip: "'It might be BROKEN'"
+	Tooltip: “它可能彻底坏了”
 }
 
 WoodenStake: {
@@ -13656,28 +13652,28 @@ WoodenStake: {
 
 CasinoCoupon: {
 	// DisplayName: Casino Coupon
-	// Tooltip: Exchange for prizes!
+	Tooltip: 可兑换奖品！
 }
 
 ObliteratorCannon: {
 	DisplayName: 歼灭者大炮
-	/* Tooltip:
+	Tooltip:
 		'''
-		Fires sweeping streams of bolts
-		Continuous fire will replace the bolts with sweeping hyperbeams
-		Right-click to charge up and shoot homing ball lightning
-		'Salvaged and weaponized from an Obliterator torso'
-		''' */
+		发射扫射的弹幕流
+		持续射击会将弹幕替换为扫射的超能光束
+		右键蓄力并射出追踪球状闪电
+		“从欧米伽歼灭者的躯干上拆解并武器化而成”
+		'''
 }
 
 TeslaCannon: {
 	DisplayName: 特斯拉大炮
-	// Tooltip: Charges up and shoots homing ball lightning
+	Tooltip: 蓄力并射出追踪球状闪电
 }
 
 OmegaGrenadeLauncher: {
 	DisplayName: X型轰炸者
-	// Tooltip: Fires a spread of bombs that explode into four beams
+	Tooltip: 发射一组分散的炸弹，爆炸后分裂成四道光束
 }
 
 DreamDye: {
@@ -13697,16 +13693,16 @@ EvergoldPortcullis: {
 
 SlotSword: {
 	DisplayName: 扑克
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-click to perform a parry
-		After a successful parry, roll a mini-slot machine for a bonus!
-		- [c/FF4838:Triple Seven: Jackpot!]
-		- [c/FF9245:Triple Orange: Instantly restores 200 life]
-		- [c/FFCC32:Triple Chest: Enemies spill gold coins for a short duration]
-		- [c/9CFF5E:Triple Smile: Greatly increased size and speed for a short duration]
-		- [c/8BEFEF:Triple Diamond: The next hit causes a magic explosion!]
-		''' */
+		右键进行格挡
+		成功格挡后，转动迷你老虎机以获得奖励！
+		- [c/FF4838:三个七：头奖！]
+		- [c/FF9245:三个橘子：立即恢复200点生命]
+		- [c/FFCC32:三个宝箱：敌人会在短时间内掉落金币]
+		- [c/9CFF5E:三个笑脸：短时间内大幅增大攻击距离并提高攻击速度]
+		- [c/8BEFEF:三个钻石：下一次命中会引发魔法爆炸！]
+		'''
 }
 
 EvergoldCogLever: {
@@ -13716,21 +13712,21 @@ EvergoldCogLever: {
 
 CogworkGauche: {
 	DisplayName: 齿轮格挡匕首
-	/* Tooltip:
+	Tooltip:
 		'''
-		Right-click to perform a parry
-		Successful parries increase your Spirit Level by 2
-		''' */
+		右键进行格挡
+		成功格挡会使你的灵魂等级提升2级
+		'''
 }
 
 ProtectorsDagger: {
 	DisplayName: 守护者的匕首
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases the size of melee weapons
-		Increases duration of parry windows
-		Striking Moment additionally grants a guaranteed critical strike
-		''' */
+		增大近战武器的尺寸
+		延长格挡判定窗口的持续时间
+		重击时刻额外附加一次必定暴击
+		'''
 }
 
 FoolBag: {
@@ -13740,8 +13736,8 @@ FoolBag: {
 
 BionicAugment: {
 	DisplayName: 仿生增幅器
-	// Tooltip: Permanently adds a new accessory slot for flight accessories
-	// WingSlotTooltip: ...but since Wing Slot mod already is enabled, this does nothing!
+	Tooltip: 永久增加一个用于飞行饰品的饰品栏
+	WingSlotTooltip: ……但由于已启用 Wing Slot 模组，此物品不会产生任何效果！
 }
 
 BloodThresherBody: {
@@ -13751,49 +13747,49 @@ BloodThresherBody: {
 
 BloodThresherHead: {
 	DisplayName: 鲜血鞭笞者颅骨
-	/* Tooltip:
+	Tooltip:
 		'''
-		40% increased ritual dagger damage
-		15% increased ritual critical strike chance
-		''' */
+		增加40%仪式匕首伤害
+		增加15%仪式暴击率
+		'''
 }
 
 BloodThresherLegs: {
 	DisplayName: 鲜血鞭笞者护腿
-	/* Tooltip:
+	Tooltip:
 		'''
-		12% increased ritual damage
-		15% increased ritual critical strike chance
-		''' */
+		增加12%仪式伤害
+		增加15%仪式暴击率
+		'''
 }
 
 BloodThresherHead2: {
 	DisplayName: 鲜血鞭笞者头甲
-	/* Tooltip:
+	Tooltip:
 		'''
-		15% increased ritual damage
-		15% increased ritual critical strike chance
-		''' */
+		增加15%仪式伤害
+		增加15%仪式暴击率
+		'''
 }
 
 BrokenMemoryChip: {
 	DisplayName: 破碎的记忆芯片
-	// Tooltip: "'The data is irrecoverable...'"
+	Tooltip: “数据已无法恢复……”
 }
 
 ModdedController: {
 	// DisplayName: Modded Controller
-	// Tooltip: Summons a Souvenir Radian to latch onto you
+	Tooltip: 召唤一只纪念品Radian附着在你身上
 }
 
 SpookyPopper: {
 	DisplayName: 惊魂拉炮
-	/* Tooltip:
+	Tooltip:
 		'''
-		Calls upon the Raveyard, ending at midnight
-		Only usable before midnight
-		'Dude don't scare me like that'
-		''' */
+		召来狂欢墓园，持续至午夜
+		仅可在午夜前使用
+		“哥们，别这样吓我”
+		'''
 }
 
 ForgeAutomaton: {
@@ -13803,66 +13799,66 @@ ForgeAutomaton: {
 
 KyrethasLock: {
 	// DisplayName: Kyretha's Lock
-	// Tooltip: Summons an ice bear to follow you
+	Tooltip: 召唤一只冰熊跟随你
 }
 
 DroneDeployer: {
 	DisplayName: 无人机部署装置
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a Teo-Chrome-issued Laboratory Drone to fight for you
-		The drone shoots chain lightning that ricochets between enemies on hit
-		''' */
+		召唤一架帝铬公司配发的实验室无人机为你作战
+		无人机会发射连锁闪电，命中后在敌人之间弹射
+		'''
 }
 
 EvergoldPauldron: {
 	DisplayName: 亘金肩甲
-	/* Tooltip:
+	Tooltip:
 		'''
-		Increases Striking Moment damage bonus by 50%
-		Reduces contact and weapon damage taken by 20%
-		''' */
+		惊人一刻的伤害加成提高50%
+		受到的接触伤害与武器伤害降低20%
+		'''
 }
 
 SeaAngelStaff: {
 	DisplayName: 海天使法杖
-	/* Tooltip:
+	Tooltip:
 		'''
-		Summons a sea angel to fight for you
-		The angel will imbue other minions with the {0} element
-		''' */
+		召唤一只海天使为你作战
+		海天使会为其他仆从附加{0}元素
+		'''
 }
 
 OmegaOverseerBody: {
 	DisplayName: 欧米茄监察者胸甲
-	/* Tooltip:
+	Tooltip:
 		'''
-		5% increased ritual damage
-		20% increased ritual dagger damage
-		''' */
+		增加5%仪式伤害
+		增加20%仪式匕首伤害
+		'''
 }
 
 OmegaOverseerHead: {
 	DisplayName: 欧米茄监察者头盔
-	/* Tooltip:
+	Tooltip:
 		'''
-		10% increased ritual damage
-		5% increased ritual critical strike chance
-		''' */
+		增加10%仪式伤害
+		增加5%仪式暴击率
+		'''
 }
 
 OmegaOverseerLeggings: {
 	DisplayName: 欧米茄监察者战靴
-	/* Tooltip:
+	Tooltip:
 		'''
-		5% increased ritual damage
-		10% increased movement speed
-		''' */
+		增加5%仪式伤害
+		增加10%移动速度
+		'''
 }
 
 ShadowForestChaseBox: {
 	// DisplayName: Music Box (Shadow Forest Chase)
-	// Tooltip: boredguy9 - No Face to Cover
+	Tooltip: boredguy9 - No Face to Cover（无面可遮）
 }
 
 ErthelFigurine: {
@@ -13882,21 +13878,21 @@ ObsidianWatcherFigurine: {
 
 DevilCake: {
 	DisplayName: 恶魔蛋糕
-	/* Tooltip:
+	Tooltip:
 		'''
-		Massive improvements to all stats
-		'Baked in the fiery pits of Demonhollow'
-		''' */
+		大幅提升所有属性
+		“在魔窟的烈焰深坑中烤制而成”
+		'''
 }
 
 ShadestoneShackle: {
 	DisplayName: 堕影钢镣铐
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$CommonItemTooltip.Whips}
-		Hitting with the edge of the shackle will snap it onto the enemy while left-click is held
-		Snapped enemies emit dark pulses
-		''' */
+		按住左键时，用镣铐顶端命中敌人会将其栓在敌人身上
+		被栓住的敌人会释放黑暗脉冲
+		'''
 }
 
 LeviPainting: {
@@ -13906,12 +13902,12 @@ LeviPainting: {
 
 RagnosMusicBox: {
 	// DisplayName: Music Box (Ragnos)
-	// Tooltip: boredguy9 - Mighty Cooperation
+	Tooltip: boredguy9 - Mighty Cooperation（强力合作）
 }
 
 KnightfallBox: {
 	// DisplayName: Music Box (Knightfall)
-	// Tooltip: musicman - Knightfall
+	Tooltip: musicman - Knightfall（骑士陨落）
 }
 
 ObsidianTomb: {
@@ -13921,21 +13917,21 @@ ObsidianTomb: {
 
 FireExtinguisher: {
 	DisplayName: 灭火器
-	/* Tooltip:
+	Tooltip:
 		'''
-		Converts the {0} element of your weapons into {1}
-		8% increased {0} elemental resistance
-		''' */
+		将你武器上的{0}元素转化为{1}
+		增加8%{0}元素抗性
+		'''
 }
 
 TranscendentBinds: {
 	DisplayName: 超凡束缚
-	/* Tooltip:
+	Tooltip:
 		'''
 		{$Mods.Redemption.Items.SpectralBond.Tooltip}
-		Increases pickup range for spirits
-		5% increased spirit extraction scale
-		''' */
+		增加灵魂的拾取范围
+		提高5%灵魂提取效率
+		'''
 }
 
 ObsidianWatcherMask: {
@@ -13955,7 +13951,7 @@ ObsidianWatcherTrophy: {
 
 RoseOfTheWatchers: {
 	// DisplayName: Rose of the Watchers
-	// Tooltip: Summons an armored fire imp to follow you
+	Tooltip: 召唤一只披甲火焰小鬼跟随你
 }
 
 BigObsidianVase: {
@@ -13965,12 +13961,12 @@ BigObsidianVase: {
 
 ForgottenSwordFragment1: {
 	DisplayName: 遗忘之剑剑柄
-	// Tooltip: "'A piece of a charred weapon...'"
+	Tooltip: “一把焦黑武器的碎片……”
 }
 
 ForgottenSwordFragment2: {
 	DisplayName: 遗忘之剑剑刃
-	// Tooltip: "'A piece of a charred weapon...'"
+	Tooltip: “一把焦黑武器的碎片……”
 }
 
 AncientStatue_TimeMother: {
@@ -13980,7 +13976,7 @@ AncientStatue_TimeMother: {
 
 TriheadBracelet: {
 	// DisplayName: Trihead Bracelet
-	// Tooltip: Crux Cards deal summon damage and benefit from whip tag effects
+	Tooltip: 魂符造成的伤害视为召唤伤害，并可获得鞭击标签效果
 }
 
 MoRTomorrowPainting: {
@@ -13991,4 +13987,18 @@ MoRTomorrowPainting: {
 ChummyChudPainting: {
 	// DisplayName: Chummy Chud
 	// Tooltip: "'M. John'"
+}
+
+DevilsPact_Blaze: {
+	// DisplayName: Devil's Pact (Blazing Attunement)
+	/* Tooltip:
+		'''
+		Fires a demon saw to shred enemies
+		{$Mods.Redemption.GenericTooltips.RiteTooltip}
+		[c/FFD09C:Blazing Attunement: Demon saws are replaced with blazing wheels]
+		''' */
+	// SpiritLevel2: The demon saw can travel across terrain
+	// SpiritLevel3: Increased armor penetration by 5 and cuts 3 extra times before dissipating
+	// SpiritLevel4: Fires an extra demon saw 45 degrees upwards
+	// SpiritLevel5: The demon saw launches at nearby enemies while travelling across terrain
 }

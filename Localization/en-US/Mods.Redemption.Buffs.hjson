@@ -1600,3 +1600,18 @@ WatcherImpPetBuff: {
 	DisplayName: Armored Fire Imp
 	Description: Clad in molten armor
 }
+
+AttunementBuff_DevilsPact: {
+	DisplayName: "{$Mods.Redemption.Buffs.AttunementTooltipBuff.DisplayName}"
+	Description: ""
+	Effect:
+		'''
+		{$Mods.Redemption.Buffs.AttunementTooltipBuff.Effect}
+		[i:Redemption/HintIcon][c/FFFFA0:"An ex-philosopher"]
+		'''
+}
+
+ScarletSkullDebuff: {
+	DisplayName: Scarlet Gaze
+	Description: Something is watching...
+}

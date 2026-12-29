@@ -49,6 +49,28 @@ RedeConfigClient: {
 		// Label: Disable Buff Tooltip Extensions
 		// Tooltip: Disables the extra tooltips for buffs in items.
 	}
+
+	Headers: {
+		// UI: UI
+		// Camera: Camera
+		// Visual: Visual
+		// Misc: Misc
+	}
+
+	LessHarshSpiritWalkerOverlay: {
+		// Label: Less Harsh Spirit Realm Overlay
+		// Tooltip: Darkens the Spirit Realm's screen overlay.
+	}
+
+	DisableSoullessCavernsHaze: {
+		// Label: Disable Soulless Caverns Haze
+		// Tooltip: Removes the subtle shaking effect of the Soulless Caverns. (Permanent Shadevision Potion effect)
+	}
+
+	DarkenShadowForestBG: {
+		// Label: Darker Shadow Forest Background
+		// Tooltip: Darkens the Soulless Cavern's Shadow Forest background.
+	}
 }
 
 RedeConfigServer: {

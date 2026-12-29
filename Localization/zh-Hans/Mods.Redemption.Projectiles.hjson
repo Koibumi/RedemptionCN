@@ -1435,16 +1435,12 @@ LabDroneMinion.DisplayName: 实验室无人机
 // WatcherImpPet.DisplayName: Watcher Imp Pet
 ObsidianWatcher_Fireball.DisplayName: 火球
 // TimeArtifact.DisplayName: Time Artifact
-// BlightedBoline_Slash.DisplayName: 枯萎巫匕
-// UkkoBarrier.DisplayName: 屏障
-// UkkoBarrierH.DisplayName: 屏障
-// OOBarrier.DisplayName: 屏障
-// OOBarrierH.DisplayName: 屏障
-// SlashFlashPro.DisplayName: 刀光
-// SlashPro1.DisplayName: 砍击
-// InfectiousGlaive_Shard.DisplayName: 感染裂片
-// ShootingStar.DisplayName: 流星
-// NoidanNuoli.DisplayName: Noidan Nuoli
-// Firebreak_Proj.DisplayName: Firebreak_ Proj
-// Twinklestar_Holdout.DisplayName: 烁星
-// GhastlyRecurve_Holdout.DisplayName: 惊魂反曲弓
+// HostileBloodBeckoner.DisplayName: Blood Beckoner
+// HostileBloodBeckonerMinion_Fist.DisplayName: Blood Beckoner Fist
+// HostileBloodBeckonerMinion_Tendril.DisplayName: Blood Beckoner Tendril
+// HostileBloodBeckonerTelegraph.DisplayName: Blood Beckoner Telegraph
+// HolyBible_Proj2.DisplayName: "{$Mods.Redemption.Projectiles.HolyBible_Proj.DisplayName}"
+// DevilsPact_Blaze_Proj.DisplayName: Blazing Wheel
+// CogworkSword_Slash.DisplayName: "{$Mods.Redemption.Items.ClockworkSword.DisplayName}"
+// PiercingNebula_Proj.DisplayName: "{$Mods.Redemption.Items.PiercingNebulaWeapon.DisplayName}"
+// PiercingNebula_TinyStar.DisplayName: Tiny Star

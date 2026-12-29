@@ -951,13 +951,3 @@ ObsidianWatcher: {
 }
 
 AncientStatueTile_TimeMother_NPC.DisplayName: ……
-// DaerelUnconscious.DisplayName: 戴雷尔
-
-Noza_NPC: {
-	// DisplayName: 邪恶驯服者，诺扎
-	// ShortName: 诺扎
-}
-
-// TBotUnconscious.DisplayName: 亚当
-// ZephosUnconscious.DisplayName: 泽弗斯
-// HazmatZombie_SS.DisplayName: 防化服僵尸_ S S

@@ -1435,3 +1435,12 @@ FoolBoss_P2_Emerald_SlabF.DisplayName: "{$Mods.Redemption.Projectiles.FoolBoss_P
 WatcherImpPet.DisplayName: Watcher Imp Pet
 ObsidianWatcher_Fireball.DisplayName: Fireball
 TimeArtifact.DisplayName: Time Artifact
+HostileBloodBeckoner.DisplayName: Blood Beckoner
+HostileBloodBeckonerMinion_Fist.DisplayName: Blood Beckoner Fist
+HostileBloodBeckonerMinion_Tendril.DisplayName: Blood Beckoner Tendril
+HostileBloodBeckonerTelegraph.DisplayName: Blood Beckoner Telegraph
+HolyBible_Proj2.DisplayName: "{$Mods.Redemption.Projectiles.HolyBible_Proj.DisplayName}"
+DevilsPact_Blaze_Proj.DisplayName: Blazing Wheel
+CogworkSword_Slash.DisplayName: "{$Mods.Redemption.Items.ClockworkSword.DisplayName}"
+PiercingNebula_Proj.DisplayName: "{$Mods.Redemption.Items.PiercingNebulaWeapon.DisplayName}"
+PiercingNebula_TinyStar.DisplayName: Tiny Star

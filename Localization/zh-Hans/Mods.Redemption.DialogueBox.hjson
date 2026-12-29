@@ -127,10 +127,6 @@ SpiritWalkerMan: {
 	C0: 死亡之铃？
 	C1: 死亡之铃的用法？
 	Tophat: 请求注入旧礼帽魂符
-	// 1: 灵魂行走？
-	// 2: 死亡之铃？
-	// 3: 迷失与游荡的灵魂？
-	// 4: 死亡之铃的用法？
 }
 
 SpiritNiricLady: {
@@ -145,10 +141,6 @@ SpiritNiricLady: {
 	// 7A: Use Empty Bauble
 	// 7B: Other Ideas?
 	// 7C: Accept Task
-	// 1: 新王国？
-	// 2: 你的尸体？
-	// 3: 尼林？
-	// 4: 灾难？
 }
 
 SpiritGathicMan: {
@@ -162,12 +154,6 @@ SpiritGathicMan: {
 	// C2: Skull Digger's mission
 	// C3: Skull Digger is gone
 	Offer: 献上殒钢战斧
-	// 1: 古老废墟？
-	// 2: 腐烂之神？
-	// 3: 伪神？
-	// 4: 死亡之铃？
-	// 5: 掘颅者？
-	// 6: 他是怎么死的？
 }
 
 SpiritDruid: {
@@ -176,8 +162,6 @@ SpiritDruid: {
 	A2: 萨穆尔？
 	A3: 你是怎么来到这里的？
 	Offer: 献上大自然的恩赐
-	// 1: 萨穆尔？
-	// 2: 你是怎么来到这里的？
 }
 
 SpiritCommonGuard: {
@@ -190,9 +174,6 @@ SpiritCommonGuard: {
 	// D1: He has returned
 	// D2: Templars' Discovery
 	Offer: 献上贵族长戟
-	// 1: 安格隆？
-	// 2: 里克萨？
-	// 3: 恶魔？
 }
 
 SpiritAssassin: {
@@ -204,10 +185,6 @@ SpiritAssassin: {
 	// C0: Bor'othan?
 	// C1: He has returned
 	Offer: 献上3株黯夜花
-	// 1: 啥？
-	// 2: 加苏拉姆？
-	// 3: 哥德里昂？
-	// 4: 恶魔？
 }
 
 Fallen: {
@@ -307,10 +284,6 @@ KS3: {
 	4: 埃庇多特？
 	// 5: Adam's Homeworld?
 	6: 数据日志？
-	// 0: 你为什么在这里？
-	// 7: 埃庇多特？
-	// 8: 其他世界？
-	// 9: 数据日志？
 }
 
 Volt: {
@@ -343,10 +316,6 @@ Janitor: {
 	C0: MACE工程？
 	// D0: "{$Mods.Redemption.DialogueBox.Volt.19}"
 	// E0: "{$Mods.Redemption.DialogueBox.Volt.10}"
-	// 1: 最近怎么样？
-	// 2: 其他T-机器人？
-	// 3: 守卫者伏特？
-	// 4: MACE工程？
 }
 
 Nebuleus: {
